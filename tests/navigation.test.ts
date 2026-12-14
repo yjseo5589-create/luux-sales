@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {menuItems,moveMenu,normalizeMenuOrder} from '../src/navigation-order.ts';
+const initial=menuItems.map(item=>item.id);
+const previous=['tasks','customers','resources','deals','meetings'];
+assert.deepEqual(normalizeMenuOrder(previous),[...previous,'newsroom']);
+assert.equal(moveMenu(initial,'newsroom','customers')[0],'newsroom');
+assert.deepEqual(normalizeMenuOrder(null),initial);
+assert.deepEqual(normalizeMenuOrder(['resources','dashboard','resources','unknown']),['resources','customers','deals','tasks','meetings','newsroom']);
+assert.deepEqual(moveMenu(initial,'resources','customers'),['resources','customers','deals','tasks','meetings','newsroom']);
+assert.deepEqual(moveMenu(initial,'customers','resources',true),['deals','tasks','meetings','resources','customers','newsroom']);
+assert.deepEqual(moveMenu(initial,'tasks','deals'),['customers','tasks','deals','meetings','resources','newsroom']);
+assert.deepEqual(moveMenu(initial,'dashboard','resources'),initial);
+assert.deepEqual(moveMenu(initial,'tasks','dashboard'),initial);
+const moved=moveMenu(initial,'resources','customers');
+assert.deepEqual(normalizeMenuOrder(JSON.parse(JSON.stringify(moved))),moved);
+assert.equal(new Set(moved).size,initial.length);
+assert.equal(menuItems.find(item=>item.id==='tasks')?.label,'업무 관리');
+console.log('PASS: fixed dashboard, menu moves in both directions, saved order normalization, duplicates/invalid entries and business label');

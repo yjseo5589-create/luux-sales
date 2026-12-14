@@ -1,0 +1,127 @@
+/* Shared type scale. Form fields and tap targets retain their original size. */
+html[data-appearance] {
+  --text-sm: .84375rem;
+  --text-label: .875rem;
+  --text-md: .9375rem;
+  --text-row: 1rem;
+  --text-panel: 1.09375rem;
+  --text-section: 1.125rem;
+  --text-xl: 1.34375rem;
+  --text-2xl: 1.5625rem;
+  --text-3xl: 1.875rem;
+}
+html[data-appearance="light"] {
+  color-scheme: light;
+  --color-paper: #fff;
+  --color-paper-2: #f2f4f7;
+  --color-paper-3: #eff1f4;
+  --color-ink: #1c1f25;
+  --color-ink-2: #434b57;
+  --color-muted: #646f7e;
+  --color-secondary: #56606e;
+  --color-rule: #e9edf1;
+  --color-rule-strong: #dde3ea;
+  --color-accent: #1764d3;
+  --color-blue-button: #2371e7;
+  --color-blue-soft: #e3eeff;
+  --color-blue-hover: #d4e5ff;
+  --color-grey-button: #eef1f5;
+  --color-faint: #f2f4f7;
+  --color-pale: #f7f9fc;
+  --color-hover: #195fc9;
+  --color-elevated: #fff;
+  --color-wash: #eaf1fb;
+  --color-nav-glass: rgb(255 255 255 / 92%);
+  --color-nav-active: #eaf2ff;
+  --color-nav-edge: rgb(31 49 77 / 7%);
+  --color-danger-dim: #ffebeb;
+  --color-danger-rule: #ffd3d6;
+  --color-error: #be3246;
+  --color-success: #097b60;
+  --color-indicator: #b6bfcb;
+  --color-field: #d6dce3;
+  --color-search: #fff;
+  --color-search-active: #fff;
+  --color-search-hint: #728095;
+  --color-search-icon: #748196;
+  --color-search-caret: #246fe6;
+  --color-entry-edge: #dfe5eb;
+  --color-select-edge: #e3e7ed;
+  --color-directory-edge: #e5e9f0;
+  --color-focus-halo: rgb(58 78 104 / 6%);
+  --color-focus: #7689a4;
+  --color-chip: #edf1f6;
+  --color-disclosure: #909dad;
+  --shadow-floating: 0 6px 28px rgb(32 56 88 / 10%);
+  --surface-veil: rgb(26 36 52 / 36%);
+  --surface-shadow: 0 2px 7px rgb(22 42 75 / 2%);
+  --overlay-shadow: 0 18px 68px rgb(31 48 70 / 14%);
+  --night-glow: rgb(144 192 255 / 31%);
+  --snow-powder: #c5dfff;
+  --snow-rim: rgb(135 185 248 / 68%);
+}
+[data-appearance="light"] .app {
+  --rail-bg: var(--paper);
+  color: var(--ink);
+  color-scheme: light;
+}
+[data-appearance="light"] .app :is(input,textarea,select):not([type=checkbox]) { color-scheme: light; }
+[data-appearance="light"] .app .brand img { filter: brightness(0) opacity(.87); }
+[data-appearance="light"] .app .sidebar nav .nav.active,
+[data-appearance="light"] .app .sidebar nav .nav.active svg { color: var(--accent); }
+[data-appearance="light"] .app .search-back { color: var(--ink); }
+[data-appearance="light"] .app .searchbox { border: var(--rule-hair) solid var(--color-rule); }
+[data-appearance="light"] .app .task-entry input { background: var(--paper); }
+[data-appearance="light"] .app .btn.primary:hover:enabled { color: var(--color-bright); background: var(--hover); }
+/* Registration sits directly over the sky, outside the white cards. */
+[data-appearance="light"] .app .page-heading .btn.primary:enabled {
+  background: var(--accent);
+  color: var(--color-bright);
+  border-color: transparent;
+}
+[data-appearance="light"] .app .page-heading .btn.primary:enabled:hover { background: var(--navy); }
+[data-appearance="light"] .app .page-heading .btn.primary:enabled:is(:active, [aria-expanded="true"]) {
+  background: color-mix(in srgb, var(--navy) 82%, var(--ink));
+}
+[data-appearance="light"] .app .page-heading .btn.primary:disabled {
+  background: var(--color-grey-button);
+  color: var(--muted);
+}
+[data-appearance="light"] ::selection { color: var(--ink); background: var(--color-blue-hover); }
+.app .appearance-switch {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--size-touch);
+  height: var(--size-touch);
+  color: var(--sub);
+  border-radius: var(--radius-pill);
+  transition: background-color var(--dur-short), transform var(--dur-micro);
+}
+.app .appearance-switch:active { transform: scale(.94); }
+.app .appearance-switch:hover { background: var(--soft); }
+.starting { color: var(--muted); padding: var(--space-xl); text-align: center; }
+@media (min-width: 961px) {
+  .sidebar .appearance-switch { position: absolute; right: var(--space-md); top: var(--space-xl); }
+}
+@media (max-width: 960px) {
+  .app .sidebar .appearance-switch { order: 2; margin-right: calc(-1 * var(--space-xs)); }
+  [data-appearance="light"] .app .sidebar nav .nav.active svg.short-label path:nth-child(2) { stroke: var(--paper); }
+}
+@media (max-width: 760px) {
+  .app .page-heading h1 { font-size: 1.5rem; }
+  .app .project-page-heading h1 { font-size: clamp(var(--text-section), 5.8vw, var(--text-xl)); }
+  .app [data-page="dashboard"] .page-heading h1 { font-size: 1.625rem; }
+  .app .drawer .detail-header h2 { font-size: 1.4375rem; }
+  .app .project-drawer .detail-header h2 { font-size: var(--text-section); }
+  .app :is(.modal .modal-fields, .search-line, .task-entry, .task-edit) :is(input, select, textarea):not([type=checkbox]) { font-size: 1rem; }
+  [data-appearance="light"] .app .searchbox { border: 0; }
+}
+@media (min-width: 761px) {
+  .app .sidebar .nav { font-size: var(--text-label); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .appearance-switch svg { animation: mode-in 220ms var(--ease-out); }
+  .app, .sidebar, .app .directory, .app .agenda, .app .summary-band { transition: background-color 180ms ease-out, color 160ms ease-out; }
+}
+@keyframes mode-in { from { transform: rotate(-28deg) scale(.82); opacity: .3; } }

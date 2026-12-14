@@ -1,0 +1,283 @@
+/* Phone layouts share readable text, tap targets and safe areas. */
+@media (max-width: 960px) {
+  .app .sidebar nav {
+    bottom: max(var(--space-sm),env(safe-area-inset-bottom));
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--side-pad);
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .app .sidebar nav::-webkit-scrollbar { display: none; }
+  .app .sidebar nav[data-panning] { scroll-snap-type: none; }
+  .app .sidebar nav .nav {
+    flex: 0 0 calc(100% / var(--visible-tabs));
+    scroll-snap-align: start;
+    touch-action: pan-x pinch-zoom;
+    cursor: pointer;
+  }
+  .app .sidebar nav[data-panning] .nav { cursor: grabbing; }
+  .app .content { padding-bottom: calc(6.75rem + env(safe-area-inset-bottom)); }
+  .app :is(.modal,.task-create-form,.task-inline-form,.search-line) :is(input,textarea,select):not([type=checkbox]) {
+    font-size: 1rem;
+  }
+  .app .modal-overlay .modal { min-height: 0; }
+  .app .modal .modal-fields {
+    min-height: 0;
+    scroll-padding-block: var(--space-md);
+    overflow-x: hidden;
+  }
+  .app .modal .modal-fields > * { flex-shrink: 0; }
+  .app .modal-fields :is(.form-grid,.contact-editor,.project-party-editor,label,.select-control) {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .app .modal .modal-fields select { text-overflow: ellipsis; }
+  .app .modal .modal-fields textarea { line-height: 1.6; }
+  .app .modal-fields :is(input,textarea,select) { scroll-margin-block: var(--space-xs); }
+  .app .modal .modal-footer { flex-shrink: 0; }
+  .app :is(.drawer,.modal) .compact-action { min-height: var(--size-touch); }
+  .app .drawer .detail-header-actions .compact-action { color: var(--sub); }
+  .app .content .contact-list-toolbar .compact-action,
+  .app .agenda header button { min-height: var(--size-touch); }
+  .app .tasks-section .task-row .task-drag-handle {
+    width: var(--size-touch);
+    min-width: var(--size-touch);
+    height: var(--size-touch);
+  }
+  .app .modal .modal-head { padding-block: var(--space-md); }
+  .app .modal .modal-footer .delete-action,
+  .app .task-day-group .task-inline-form .task-edit-actions .btn {
+    height: calc(var(--size-touch) + var(--space-2xs));
+  }
+  .app .task-inline-form > input { min-height: calc(var(--size-touch) + var(--space-2xs)); }
+  .app .modal .modal-footer .btn, .app .task-inline-form .task-edit-actions .btn {
+    font-size: 1rem;
+  }
+  .app .drawer .log-body .icon-btn { width: var(--size-touch); height: var(--size-touch); }
+  .app .modal .modal-head, .app .modal .modal-footer { background: var(--paper); }
+  html[data-keyboard] .app .sidebar nav { visibility: hidden; pointer-events: none; }
+  html[data-keyboard] .app .modal-overlay {
+    top: var(--visible-top);
+    bottom: auto;
+    height: var(--visible-height);
+    padding-block: 0;
+  }
+  html[data-keyboard] .app .modal-overlay .modal {
+    max-height: calc(var(--visible-height) - var(--space-xs));
+  }
+  html[data-keyboard] .app .modal .modal-footer { padding-block: var(--space-xs); }
+  html[data-keyboard] .app .modal .modal-head { min-height: var(--size-touch); padding-block: var(--space-2xs); }
+  html[data-keyboard] .app .modal .modal-fields { padding-block: var(--space-sm); }
+  html[data-keyboard] .app .modal .modal-fields textarea {
+    /* Keep one editable line between the header and actions in landscape. */
+    --memo-height: clamp(3.25rem, calc(var(--visible-height) - 9rem), 7.25rem);
+    height: var(--memo-height);
+    min-height: var(--memo-height);
+  }
+  .app .activity-row :is(.activity-date,.activity-person small) { font-size: var(--caption); }
+  .app .activity-row .activity-content {
+    font-size: var(--text-label);
+    line-height: 1.65;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: var(--sub);
+  }
+}
+@media (max-width:760px) {
+  .app {
+    --text-sm: .875rem;
+    --text-label: .9375rem;
+    --text-row: 1rem;
+    --text-panel: 1.0625rem;
+    --phone-pad: clamp(var(--space-md),5vw,var(--space-row));
+    --card-pad: var(--phone-pad);
+  }
+  .app .content .page-heading h1 { line-height: 1.32; font-size: clamp(1.25rem,6.1vw,1.5rem); }
+  .app .content .page-heading .btn.primary { min-width: 7.75rem; }
+  .app .content .page-heading .btn { font-size: .875rem; flex-shrink: 0; white-space: nowrap; }
+  .app .content .page-heading:has(.search-line:not([data-searching])) {
+    row-gap: var(--space-sm);
+    padding-block: var(--space-sm) var(--space-md);
+  }
+  .app .content .page-heading .searchbox { min-height: var(--size-touch); }
+  .app .task-create-form { --control: var(--size-touch); }
+  .app .content .page-heading:has(.search-line[data-searching]) {
+    margin-inline: calc(-1 * var(--space-sm));
+    padding-inline: var(--space-row);
+  }
+  .app .content .page-heading:has(.search-line[data-searching])::before { inset-inline: 0; }
+  .app .content .page-heading .search-line[data-searching] .search-back {
+    left: calc(-1 * var(--space-xs));
+  }
+  .app .sidebar .sync-action { font-size: var(--caption); white-space: nowrap; }
+  .app .content :is(.list-toolbar,.project-toolbar) { min-height: 3.5rem; }
+  .app .content .directory-tabs { gap: clamp(var(--space-sm),4vw,var(--space-lg)); }
+  .app .content .directory-tabs button { font-size: var(--text-sm); white-space: nowrap; }
+  .app .directory .project-filters select { font-size: var(--text-sm); }
+  .app .directory .company-accordion > summary { padding-block: var(--space-md); min-height: 5rem; }
+  .app .directory .company-accordion[open] > summary { padding-bottom: var(--space-xs); }
+  .app .directory .company-accordion[open] > summary > b { color: var(--accent); }
+  .app .directory .company-contacts .contact-record { padding-block: var(--space-xs); margin: 0; }
+  .app .directory .contact-identity { gap: var(--space-2xs) var(--space-xs); }
+  .app .directory .contact-identity b { font-size: var(--text-label); }
+  .app .directory .contact-numbers { gap: 0; }
+  .app .directory .contact-numbers a {
+    line-height: 1.55;
+    color: var(--sub);
+    font-size: var(--text-sm);
+  }
+  .app .contact-numbers a small { min-width: 4rem; }
+  .app .directory .contact-list-toolbar button { color: var(--accent); font-weight: 580; }
+  .app .directory .project-row { min-height: 4.75rem; padding-block: var(--space-md); align-items: start; }
+  .app .directory .project-row .project-brief { font-size: var(--text-sm); }
+  .app .directory .project-row .project-stage { font-size: var(--caption); padding-block: var(--space-3xs); }
+  .app .agenda-row, .app .meeting-copy, .app .task-content, .app .directory .project-title b,
+  .app .company-accordion summary > b, .app .person-heading, .app .activity-person {
+    overflow-wrap: anywhere;
+    word-break: keep-all;
+    min-width: 0;
+  }
+  .app .agenda-row .entry, .app .agenda-row .entry-title { min-width: 0; grid-template-columns: minmax(0,1fr); }
+  .app .agenda-row .entry > span:not(.entry-title) { font-size: var(--caption); line-height: 1.55; }
+  .app .agenda-row .slot { font-size: var(--caption); }
+  .app .agenda header button { min-height: var(--size-touch); font-size: var(--caption); white-space: nowrap; }
+  .app .agenda h2 small { font-size: var(--caption); }
+  .app .activity-section .activity-row {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    gap: var(--space-xs);
+    padding-block: var(--space-md);
+  }
+  .app .activity-section .activity-date { grid-area: 1 / 2; font-variant-numeric: tabular-nums; }
+  .app .activity-section .activity-person { grid-area: 1 / 1; }
+  .app .activity-section .activity-person b { font-size: var(--text-row); }
+  .app .activity-section .activity-content { grid-column: 1/-1; }
+  .app .activity-section :is(.activity-columns,.activity-row > svg) { display: none; }
+  .app .resources-section .resource-row { min-height: 5.125rem; gap: var(--space-2xs) var(--space-sm); padding-block: var(--space-md); }
+  .app .resources-section .resource-purpose { line-height: 1.55; }
+  .app :is(.meeting-day,.task-day-group) > summary { min-height: 3.5rem; }
+  .app .meeting-items .meeting-row { gap: var(--space-xs); padding-block: var(--space-md); }
+  .app .meeting-items .meeting-time { font-size: var(--text-label); font-variant-numeric: tabular-nums; }
+  .app .meeting-title h3 { overflow-wrap: anywhere; }
+  .app .meeting-items .meeting-copy > .meeting-brief:not(:empty) { font-size: var(--caption); }
+  .app .action-sheet header .icon-btn { margin-right: 0; }
+  .app .tasks-section .task-row { gap: var(--space-xs); }
+  .app .tasks-section .task-row .task-title { font-size: var(--text-label); line-height: 1.55; }
+  .app .task-day-group .task-editing > :is(.task-drag-handle,.task-checkbox) { display: none; }
+  .app .task-day-group .task-editing .task-inline-form { width: 100%; grid-template-columns: minmax(0,1fr); gap: var(--space-sm); }
+  .app .task-inline-form .task-edit-actions { grid-area: auto / 1; }
+  .app .task-inline-form .task-edit-actions .btn { flex: 1 1 0; min-width: 0; padding-inline: var(--space-xs); min-height: var(--size-touch); }
+  .app .register-menu { padding: var(--space-2xs); }
+  .app .register-menu button { min-height: var(--size-touch); font-size: var(--text-sm); }
+  /* Detail actions stay visible while reading a long history. */
+  .app .overlay .drawer {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    grid-auto-rows: max-content;
+    align-content: start;
+    padding: 0 var(--space-sm) calc(var(--space-lg) + env(safe-area-inset-bottom));
+    scroll-padding-top: calc(4rem + env(safe-area-inset-top));
+    background: var(--canvas);
+  }
+  .app .drawer .detail-header, .app .drawer .project-detail-top { display: contents; }
+  .app .drawer .detail-header .detail-header-actions {
+    grid-row: 1;
+    position: sticky;
+    top: 0;
+    left: auto;
+    right: auto;
+    z-index: 3;
+    margin: 0 calc(-1 * var(--space-sm));
+    padding: calc(var(--space-xs) + env(safe-area-inset-top)) var(--space-sm) var(--space-xs) var(--space-xs);
+  }
+  .app .drawer[data-scrolled] .detail-header-actions { background: var(--canvas); }
+  .app .drawer .detail-header-actions .compact-action { padding-inline: var(--space-sm); border-radius: var(--radius-field); }
+  .app .drawer .detail-heading-copy, .app .drawer .detail-header > h2 {
+    margin: 0 var(--space-xs) var(--space-row);
+  }
+  .app .drawer .detail-header h2 {
+    font-size: 1.25rem;
+    word-break: keep-all;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .app .drawer .detail-header .muted { font-size: var(--text-sm); }
+  .app .drawer .project-detail-top > .muted { margin: 0 var(--space-xs) var(--space-2xs); }
+  .app .drawer .detail-contacts { margin: 0; border: none; }
+  .app .drawer :is(.person-summary,.project-detail-section,.project-info.project-parties-info) { padding: var(--phone-pad); }
+  .app .drawer .project-info.project-parties-info { grid-template-columns: minmax(0,1fr); }
+  .app .drawer .project-info.project-parties-info > div,
+  .app .drawer .project-campaign-info > div:not(.project-memo), .app .drawer .person-summary dl > div {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0,1fr);
+    gap: var(--space-xs);
+    align-items: baseline;
+  }
+  .app .drawer .project-info.project-parties-info dt { margin: 0; }
+  .app .drawer .project-info.project-parties-info dd, .app .drawer .project-campaign-info dd,
+  .app .drawer .person-summary dd, .app .drawer .log-body > .note {
+    font-size: var(--text-label);
+    line-height: 1.7;
+    word-break: normal;
+    overflow-wrap: anywhere;
+  }
+  .app .drawer .project-info.project-parties-info dd { word-break: keep-all; }
+  .app .drawer .project-detail-section + .project-detail-section { margin-top: 0; }
+  .app .drawer :is(.log-body .muted,.project-log-person,.project-party-contact,.person-heading > span) {
+    font-size: var(--caption);
+    line-height: 1.6;
+  }
+  .app .drawer .log-card { padding-block: var(--space-md); }
+  .app .drawer .log-body .note { margin-block: var(--space-xs); }
+  .app .drawer .person-summary dl { gap: var(--space-sm); }
+  .app .drawer .person-log-action { border-radius: var(--radius-field); padding-inline: var(--space-sm); }
+  .app .drawer .person-history > summary { min-height: var(--size-touch); }
+  /* Forms and secondary action sheets. */
+  .app .modal .modal-head { min-height: 4rem; padding-block: var(--space-xs); border-bottom: var(--rule-hair) solid var(--line); }
+  .app .modal .modal-head h2 { font-size: var(--text-section); }
+  .app .modal .modal-fields { padding-block: var(--space-row); }
+  .app .modal .modal-fields label { font-size: var(--text-sm); font-weight: 540; line-height: 1.45; }
+  .app .modal .modal-fields textarea { min-height: 7.25rem; height: 7.25rem; }
+  .app .modal .modal-fields :is(input,select,textarea):not([type=checkbox]) { font-size: 1rem; }
+  .app .modal .modal-fields .form-grid { gap: var(--space-md); }
+  .app .modal .modal-fields .contact-editor legend { font-size: var(--text-sm); }
+  .app .modal .modal-footer .btn.primary { font-weight: 650; }
+  .app .action-sheet > section { max-height: calc(100dvh - var(--space-xl)); overflow-y: auto; }
+  .app .action-sheet header { flex-shrink: 0; align-items: flex-start; }
+  .app .action-sheet header h2 { flex: 1; min-width: 0; margin-block: var(--space-xs); max-height: 30dvh; overflow: auto; }
+  .app .action-sheet .meeting-summary { min-height: 0; overflow-y: auto; gap: var(--space-xs); overscroll-behavior: contain; }
+  .app .action-sheet .meeting-summary > p { margin: 0; }
+  .app .action-sheet footer { flex-shrink: 0; }
+}
+@media (max-width:479px) {
+  .app .modal[data-record="deal"] .form-grid:has(.project-party-editor),
+  .app .modal[data-record="deal"] .project-party-editor { grid-template-columns: minmax(0,1fr); gap: var(--space-md); }
+}
+@media (max-width:360px) {
+  .app .agenda h2 { font-size: var(--text-row); }
+  .app .agenda h2 small { font-size: .75rem; }
+  .app .content .directory-tabs { gap: var(--space-sm); }
+  .app .directory .directory-tabs button { font-size: var(--caption); }
+  .app .content .page-heading .btn.primary { min-width: 7rem; }
+  .app .content .page-heading .btn { padding-inline: var(--space-xs); font-size: var(--caption); }
+  .app .modal-overlay .modal :is(.modal-head,.modal-fields,.modal-footer) { padding-inline: var(--space-md); }
+}
+@media (max-width:960px) and (max-height:500px) {
+  .app .modal-overlay { align-items: center; padding-block: 0; }
+  .app .modal-overlay .modal { max-height: 100dvh; border-radius: 0; }
+  .app .modal .modal-head { min-height: var(--size-touch); padding-block: var(--space-2xs); }
+  .app .modal .modal-footer { padding-block: var(--space-xs); }
+  .app dialog.action-sheet { max-height: 100dvh; }
+  .app .action-sheet header h2 { max-height: 4.5rem; }
+  .app .action-sheet > section { padding-block: var(--space-xs); gap: var(--space-xs); max-height: 100dvh; }
+}
+@media (max-width:370px) {
+  .app .sidebar nav { width: calc(100% - var(--space-2xs)); --side-pad: var(--space-3xs); }
+  .app .sidebar .nav .short-label { font-size: .6875rem; }
+}

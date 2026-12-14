@@ -1,0 +1,70 @@
+.overview > .quick-links {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: var(--dashboard-gap);
+}
+.shortcut {
+  isolation: isolate;
+  position: relative;
+  display: grid;
+  grid-template-columns: max-content minmax(0,1fr) auto;
+  align-content: center;
+  gap: var(--space-2xs) var(--space-xs);
+  padding-block: var(--space-row);
+  padding-inline: var(--card-pad);
+  min-width: 0;
+  min-height: 110px;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--paper);
+  color: var(--ink);
+  text-align: left;
+}
+.shortcut b, .shortcut strong { font-size: var(--text-panel); font-weight: 650; letter-spacing: -.02em; }
+.shortcut strong { color: var(--ink); }
+.shortcut small {
+  font-size: var(--text-label);
+  color: var(--muted);
+  grid-column: 1 / -2;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.app .shortcut .mark {
+  grid-column: -2 / -1;
+  grid-row: 1 / span 2;
+  align-self: center;
+  color: var(--muted);
+  pointer-events: none;
+}
+.app .shortcut:is(:focus-visible,:active) .mark { color: var(--accent); }
+@media (hover: hover) {
+  .app .shortcut:hover .mark { color: var(--accent); }
+}
+@media (min-width: 761px) and (max-width: 1060px) {
+  .shortcut { min-height: 94px; padding-block: var(--space-md); }
+}
+@media (max-width: 760px) {
+  .overview > .quick-links { gap: var(--space-sm); }
+  .shortcut {
+    grid-template-columns: minmax(0,1fr) auto;
+    row-gap: var(--space-3xs);
+    min-height: clamp(78px,21vw,94px);
+    padding-block: var(--space-sm);
+    border-radius: var(--radius-card);
+  }
+  .shortcut b, .shortcut strong { font-size: var(--text-row); line-height: 1.45; font-weight: 600; }
+  .shortcut small { display: none; }
+}
+@media (max-width: 372px) {
+  .shortcut { padding-left: var(--space-md); }
+  .shortcut b, .shortcut strong { font-size: var(--text-md); }
+}
+@media (max-width: 334px) {
+  .shortcut { padding-left: var(--space-sm); }
+  .shortcut b, .shortcut strong { font-size: var(--text-label); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shortcut .mark { transition: color var(--dur-short) var(--ease-out); }
+}

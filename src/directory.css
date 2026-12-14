@@ -1,0 +1,573 @@
+/* Shared reading order and column alignment for both directories. */
+.directory {
+  --directory-gap: clamp(12px, 1.6vw, 28px);
+  --directory-end: 108px 16px;
+  font-variant-numeric: tabular-nums;
+}
+.content:is([data-page='customers'], [data-page='deals'], [data-page='meetings'], [data-page='resources']) .page-heading {
+  margin-bottom: var(--space-md);
+}
+.directory .list-toolbar,
+.directory .project-toolbar {
+  padding: 0;
+  min-height: 66px;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+.directory .list-count {
+  font-size: var(--text-sm);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.directory .directory-tabs {
+  position: relative;
+  gap: var(--space-lg);
+  align-self: stretch;
+  overflow: visible;
+}
+.directory .directory-tabs button {
+  height: 100%;
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+.directory .directory-tabs .active:after {
+  display: none;
+}
+.directory-tabs:after {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  height: 2px;
+  background: var(--accent);
+  bottom: -1px;
+  left: 0;
+  width: 1px;
+  transform-origin: left center;
+  transform: translateX(var(--tab-position)) scaleX(var(--tab-width));
+}
+.directory .project-columns,
+.directory .project-row,
+.directory .company-columns,
+.directory .company-accordion > summary {
+  display: grid;
+  align-items: center;
+  gap: var(--directory-gap);
+  grid-template-columns: minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) 78px var(--directory-end);
+}
+.directory .company-columns,
+.directory .company-accordion > summary {
+  grid-template-columns: minmax(0,1.65fr) minmax(68px,.65fr) minmax(0,1.3fr) var(--directory-end);
+}
+.directory .company-columns,
+.directory .project-columns {
+  min-height: 48px;
+  padding: var(--space-sm) 0;
+  color: var(--muted);
+  font-size: var(--caption);
+  font-weight: 500;
+  border-bottom: var(--rule-hair) solid var(--color-rule-strong);
+}
+.directory .company-columns span:last-child,
+.directory .project-columns span:last-child,
+.directory .last-contact {
+  text-align: right;
+  white-space: nowrap;
+  color: var(--muted);
+}
+.directory .company-accordion,
+.directory .project-row {
+  border-color: var(--color-paper-3);
+}
+.directory .company-accordion > summary,
+.directory .project-row {
+  min-height: 72px;
+  padding: var(--space-md) 0;
+  font-size: var(--text-sm);
+  font-weight: 400;
+  color: var(--sub);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.directory .company-accordion > summary {
+  cursor: pointer;
+}
+.directory .company-accordion > summary > b,
+.directory .project-title b {
+  color: var(--ink);
+  font-size: var(--text-md);
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+.directory .lead-label,
+.directory .lead-count,
+.company-accordion[open] .lead-name {
+  display: none;
+}
+.company-accordion[open] .lead-count {
+  display: inline;
+}
+.directory .company-lead small,
+.directory .project-title small {
+  color: var(--muted);
+  font-size: var(--caption);
+  font-weight: 400;
+}
+.directory .company-lead small {
+  white-space: nowrap;
+}
+.directory .project-title small {
+  margin-top: var(--space-2xs);
+}
+.directory .company-accordion > summary > svg,
+.directory .project-row > svg {
+  width: 16px;
+  height: 16px;
+  justify-self: end;
+  color: var(--muted);
+}
+.directory .project-stage {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+.directory .project-party small {
+  display: none;
+}
+.history-rows,
+.directory .company-contacts {
+  display: flow-root;
+  padding: 0;
+}
+/* A company and its contacts share one surface and the same outer edges. */
+.directory .contacts-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--space-md);
+  padding-bottom: var(--space-md);
+}
+.directory .company-accordion[open] {
+  border-bottom: var(--rule-hair) solid var(--color-rule-strong);
+}
+.directory .contact-list-toolbar {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  min-height: 36px;
+}
+.directory .contact-list-toolbar button {
+  min-height: 36px;
+  color: var(--sub);
+  gap: var(--space-2xs);
+  padding-inline: var(--space-2xs);
+}
+.contact-people {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+.directory .contact-record {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2xs) var(--space-lg);
+  min-height: 36px;
+  border: 0;
+  padding: 0;
+  font-size: var(--text-sm);
+}
+.directory .contact-record + .contact-record {
+  margin-top: var(--space-xs);
+  padding-top: var(--space-xs);
+  border-top: var(--rule-hair) solid var(--color-paper-3);
+}
+.contact-numbers, .contact-identity {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-2xs) var(--space-xs);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.directory .contact-numbers {
+  gap: var(--space-2xs) var(--space-lg);
+  color: var(--sub);
+}
+.directory .contact-numbers:empty {
+  display: none;
+}
+.contact-numbers > a {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 32px;
+  gap: var(--space-xs);
+  overflow-wrap: anywhere;
+}
+.contact-numbers svg,
+.contact-numbers small,
+.contact-identity span,
+.no-contact {
+  flex: none;
+  color: var(--muted);
+  font-size: var(--caption);
+}
+.directory .contact-identity span {
+  flex: 0 1 auto;
+}
+.contact-identity b {
+  font-weight: 600;
+  font-size: 15px;
+}
+.no-contact {
+  line-height: 36px;
+}
+.directory .company-accordion:not([open]) > summary:hover,
+.directory .project-row:hover {
+  background: var(--pale);
+  box-shadow: 8px 0 var(--pale), -8px 0 var(--pale);
+}
+.directory :is(summary, .project-row):focus-visible {
+  outline-offset: -1px;
+  border-radius: var(--radius-card);
+}
+.drawer .detail-header h2 {
+  font-size: 22px;
+  font-weight: 650;
+}
+.drawer .person-heading h3,
+.drawer .project-detail-section h3 {
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+.drawer .person-heading > span,
+.drawer .person-summary dt,
+.drawer .project-info dt,
+.drawer .person-history > summary {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+.drawer .person-summary dd,
+.drawer .project-info dd {
+  font-size: 15px;
+  color: var(--ink);
+}
+.drawer .detail-heading-copy {
+  min-width: 0;
+}
+.drawer .person-history > summary {
+  cursor: pointer;
+  gap: var(--space-xs);
+}
+.drawer .person-history > summary > span {
+  color: var(--sub);
+}
+@media (min-width: 761px) and (max-width: 1120px) {
+  .directory {
+    --directory-end: 92px 14px;
+    --directory-gap: 12px;
+  }
+  .directory .last-contact {
+    font-size: var(--caption);
+  }
+  .directory .project-party {
+    display: block;
+    grid-column: auto;
+  }
+}
+.directory .directory-tabs button,
+.directory .company-accordion > summary,
+.directory .project-party,
+.directory .project-filters select,
+.directory .project-stage {
+  font-size: var(--text-label);
+}
+.directory .directory-tabs button.active {
+  font-weight: 700;
+}
+.directory .directory-tabs:after {
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+}
+.directory .company-accordion > summary > b,
+.directory .project-title b {
+  font-weight: 650;
+}
+/* Plain text and a chevron, with the original full-height native target. */
+.directory .project-filters label { width: fit-content; }
+.directory .project-filters select {
+  field-sizing: content;
+  width: auto;
+  min-height: var(--size-touch);
+  padding-inline: 0 var(--space-lg);
+  border: 0;
+  border-radius: var(--radius-field);
+  background: transparent;
+  font-weight: 500;
+  cursor: pointer;
+}
+.directory .project-filters .select-control > svg {
+  width: 1rem;
+  padding: 0;
+}
+.app .directory .project-filters select:focus { box-shadow: none; }
+.app .directory .project-filters select:focus-visible {
+  outline: var(--rule-hair) solid var(--ring);
+  outline-offset: var(--space-3xs);
+}
+.directory .project-title small {
+  font-size: var(--text-sm);
+}
+.directory .mobile-contact-date,
+.directory .project-title .project-brief {
+  display: none;
+}
+.directory .project-stage {
+  color: var(--sub);
+  font-weight: 550;
+}
+.directory .company-accordion[open] > summary {
+  border-bottom: 0;
+}
+.directory .contacts-inner {
+  padding-block: 0 var(--space-row);
+}
+.directory .company-accordion > summary > svg, .directory .project-row > svg {
+  color: var(--color-disclosure);
+}
+.directory .company-accordion:not([open]) > summary:hover,
+.directory .project-row:hover {
+  border-radius: var(--radius);
+}
+.contact-list-toolbar > small, .contact-missing { display: none; }
+@media (min-width: 761px) {
+  .directory .company-contacts { container: contacts / inline-size; }
+  .directory .contacts-inner {
+    --contact-cols: minmax(0,1fr) repeat(2,minmax(7.25rem,1fr)) minmax(0,1.55fr);
+    grid-template-columns: minmax(0,1fr);
+    gap: 0;
+    padding-bottom: var(--space-sm);
+  }
+  .directory .contact-list-toolbar, .directory .contact-record {
+    display: grid;
+    grid-template-columns: var(--contact-cols);
+    column-gap: var(--space-md);
+    align-items: center;
+  }
+  .directory .contact-list-toolbar {
+    grid-area: 1 / 1;
+    min-height: var(--size-touch);
+    border-block: var(--rule-hair) solid var(--line);
+    color: var(--muted);
+  }
+  .contact-list-toolbar > small {
+    display: block;
+    grid-row: 1;
+    font-size: var(--caption);
+    font-weight: 500;
+    white-space: nowrap;
+    justify-self: start;
+  }
+  .contact-list-toolbar > .contact-role-title { display: none; }
+  .directory .contact-list-toolbar button {
+    grid-area: 1 / -2;
+    justify-self: end;
+    margin: 0;
+    padding-right: 0;
+    font-size: var(--caption);
+  }
+  .contact-list-toolbar > small:last-of-type { grid-column: -2; }
+  .directory .contact-people { grid-area: 2 / 1; }
+  .directory .contact-record, .directory .contact-record + .contact-record {
+    margin: 0;
+    padding-block: var(--space-sm);
+    min-height: 3.5rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .directory .contact-identity {
+    display: grid;
+    align-content: center;
+    gap: var(--space-3xs);
+    word-break: keep-all;
+  }
+  .directory .contact-identity b { font-size: var(--text-label); }
+  .directory .contact-numbers { display: contents; }
+  .directory .contact-numbers > a { justify-self: start; }
+  .contact-numbers > a small, .contact-numbers > a svg { display: none; }
+  .contact-numbers .contact-missing {
+    display: block;
+    color: var(--muted);
+    font-style: normal;
+  }
+  .directory .contacts-inner:has(.no-contact) {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+  .directory .contacts-inner:has(.no-contact) .contact-list-toolbar {
+    grid-area: 1 / 2;
+    display: flex;
+    border: 0;
+  }
+  .directory .contacts-inner:has(.no-contact) .contact-people { grid-area: 1 / 1; }
+}
+@container contacts (min-width: 52rem) {
+  .directory .contacts-inner {
+    --contact-cols: minmax(0,.65fr) minmax(0,1.28fr) repeat(2,minmax(7.5rem,1fr)) minmax(0,1.6fr);
+  }
+  .directory .contact-identity { display: contents; }
+  .contact-list-toolbar > .contact-role-title, .contact-identity .contact-missing { display: block; }
+  .directory .contact-identity span, .contact-identity .contact-missing {
+    color: var(--sub);
+    font-size: var(--text-sm);
+    font-style: normal;
+  }
+}
+@media (min-width: 761px) {
+  .directory .project-title b { font-size: var(--text-label); }
+  .directory .project-row { padding-block: var(--space-sm); min-height: var(--space-2xl); }
+  .directory .project-party, .directory .project-filters select { font-size: var(--text-sm); }
+  .directory .project-title small { font-size: var(--caption); }
+}
+@media (max-width: 760px) {
+  .directory .project-columns,
+  .directory .company-columns,
+  .directory .project-row > svg,
+  .directory .project-row .project-party,
+  .directory .company-accordion .last-contact,
+  .directory .project-row .last-contact,
+  .directory .project-row .project-brand,
+  .directory .list-count {
+    display: none;
+  }
+  .directory .list-count {
+    /* Counts remain available to assistive technology without narrowing the tabs. */
+    display: block;
+    position: absolute;
+    height: 1px;
+    width: 1px;
+    margin: -1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+  .directory .project-toolbar .list-count,
+  .directory .list-toolbar:has(.directory-tabs button:last-child:nth-child(-n+4)) .list-count {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    margin: 0;
+    flex: none;
+    font-size: var(--text-sm);
+  }
+  .directory .list-toolbar, .directory .project-toolbar {
+    min-height: 64px;
+    gap: var(--space-xs);
+    flex-wrap: nowrap;
+    border-bottom-color: var(--line);
+  }
+  .directory .directory-tabs {
+    gap: clamp(var(--space-sm), 5vw, var(--space-lg));
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .directory .directory-tabs:after { bottom: 0; }
+  .directory .directory-tabs button {
+    min-height: var(--size-touch);
+    padding: 0;
+    font-size: var(--text-md);
+  }
+  .directory .company-accordion > summary,
+  .directory .project-row {
+    grid-template-columns: minmax(0,1fr) max-content 16px;
+    gap: var(--space-2xs) var(--space-sm);
+    align-items: center;
+    min-height: 92px;
+    padding: var(--space-row) 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .directory .company-accordion > summary > b,
+  .directory .project-title b {
+    font-size: var(--text-row);
+    line-height: 1.45;
+    font-weight: 650;
+  }
+  .directory .company-accordion > summary > svg {
+    grid-area: 1 / 3 / span 2;
+  }
+  .directory .company-lead {
+    grid-area: 2 / 1;
+    color: var(--muted);
+    font-size: var(--text-sm);
+  }
+  .directory .company-type {
+    grid-area: 1 / 2 / span 2;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--sub);
+    max-width: 26vw;
+  }
+  .directory .lead-label { display: inline; }
+  .directory .company-accordion[open] > summary { padding-bottom: var(--space-xs); }
+  .directory .contacts-inner {
+    align-items: center;
+    gap: var(--space-2xs) var(--space-xs);
+    padding-bottom: var(--space-xs);
+  }
+  .directory .contact-people { grid-area: 1 / 1 / 2 / -1; }
+  .directory .contact-record { display: block; font-size: var(--text-sm); }
+  .directory .mobile-contact-date {
+    display: block;
+    grid-area: 2 / 1;
+    margin: 0;
+    font-size: var(--caption);
+    color: var(--muted);
+  }
+  .directory .contact-identity { min-height: 32px; align-items: center; }
+  .directory .contact-numbers { display: grid; grid-template-columns: minmax(0,1fr); gap: 0; }
+  .directory .contact-numbers a { min-height: var(--size-touch); }
+  .directory .contact-list-toolbar { grid-area: 2 / 2; }
+  .directory .contact-list-toolbar .compact-action {
+    min-height: var(--size-touch);
+    font-size: var(--caption);
+    padding: 0;
+    margin: 0;
+    font-weight: 500;
+    gap: var(--space-3xs);
+    background: transparent;
+    color: var(--sub);
+  }
+  .directory .project-row {
+    grid-template-columns: minmax(0,1fr) auto;
+    gap: var(--space-2xs) var(--space-xs);
+    min-height: calc(var(--size-touch) + var(--space-lg));
+    padding-block: var(--space-sm);
+  }
+  .directory .project-stage {
+    grid-area: 1 / 2;
+    justify-self: end;
+    font-size: var(--text-sm);
+    font-weight: 550;
+    max-width: 7em;
+    color: var(--sub);
+  }
+  .directory .project-title { display: contents; }
+  .directory .project-title b { grid-area: 1 / 1; font-size: var(--text-md); line-height: 1.4; }
+  .directory .project-title .project-brief {
+    display: block;
+    grid-area: 2 / 1 / 3 / -1;
+    font-size: var(--caption);
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.55;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .directory .project-brief time { white-space: nowrap; }
+  .directory .project-filters select, .directory .project-toolbar .list-count { font-size: var(--caption); }
+}
+@media (max-width: 359px) {
+  .directory .project-title b { font-size: var(--text-label); }
+  .directory .directory-tabs button { font-size: var(--text-label); }
+  .directory .directory-tabs { gap: var(--space-sm); }
+}

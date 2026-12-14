@@ -1,0 +1,311 @@
+/* The highlight follows the saved menu order on either axis. */
+.sidebar nav {
+  isolation: isolate;
+}
+.sidebar nav:before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  background: var(--wash);
+  border-radius: var(--radius);
+  transition: transform 250ms cubic-bezier(.25,.7,.26,1);
+}
+@media (min-width: 961px) {
+  .sidebar nav {
+    position: relative;
+  }
+  .sidebar nav:before {
+    inset: 0 0 auto;
+    height: 44px;
+    transform: translateY(calc(var(--active-index) * 52px));
+  }
+}
+@media (max-width: 960px) {
+  .sidebar nav {
+    --side-pad: 8px;
+    --visible-tabs: min(5, var(--nav-count));
+  }
+  .sidebar nav:before {
+    inset: var(--space-2xs) auto auto var(--side-pad);
+    height: 56px;
+    width: calc((100% - var(--side-pad) * 2) / var(--visible-tabs));
+    background: var(--color-nav-active);
+    transform: translateX(calc(var(--active-index) * 100%)) scaleX(.94);
+  }
+}
+@media (max-width: 760px) {
+  .sidebar nav {
+    --side-pad: 2px;
+  }
+}
+.sidebar nav.navigation-dragging:before {
+  transition: none;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes panel-in {
+  from {
+    transform: translateX(64px);
+    opacity: 0.3;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes shade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes popup {
+  from {
+    transform: translateY(10px) scale(0.985);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .content > .page-heading,
+  .meetings-section > .page-heading,
+  .meetings-section .list-toolbar,
+  .content > :is(.tasks-section,.activity-section,.card,.resources-section,.projects-section),
+  .overview .shortcut,
+  .overview > .summary-band,
+  .overview > .agenda,
+  .register-menu,
+  .task-inline-form,
+  .meeting-note[open] > p {
+    animation: appear 320ms cubic-bezier(.24,.74,.24,1) backwards;
+  }
+  .overview .shortcut:nth-child(2) { animation-delay: 45ms; }
+  .overview > .summary-band { animation-delay: 65ms; }
+  .overview > .agenda:nth-of-type(2), .overview > .agenda:nth-of-type(3) {
+    animation-delay: 100ms;
+  }
+  .overview > .agenda:nth-of-type(n+4) { animation-delay: 150ms; }
+  .content > .card,
+  .content > .projects-section,
+  .content > .resources-section {
+    animation-delay: 40ms;
+  }
+  .overlay {
+    animation: shade-in var(--dur-short) ease-out;
+  }
+  .drawer {
+    animation: panel-in 320ms var(--ease-out);
+  }
+  .modal {
+    animation: popup 280ms var(--ease-out);
+  }
+  .toast {
+    animation: shade-in var(--dur-short) ease-out;
+  }
+  .task-day-group > summary > svg {
+    transition: transform var(--dur-short) var(--ease-out);
+  }
+  .task-day-group[data-closing] > summary > svg {
+    transform: rotate(0);
+  }
+  .task-day-group .task-content .task-title {
+    display: inline;
+    background: linear-gradient(currentColor, currentColor) left 53% / 0 1px no-repeat;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    transition: color 180ms, background-size 220ms var(--ease-out);
+  }
+  .task-day-group .task-done .task-content .task-title {
+    background-size: 100% 1px;
+    text-decoration: none;
+  }
+  .task-row {
+    transition: background-color var(--dur-micro), opacity var(--dur-micro);
+  }
+  .tabs button.active:after {
+    animation: shade-in var(--dur-short) ease-out;
+  }
+  .btn,
+  .nav,
+  .icon-btn,
+  .agenda-row,
+  .stages button,
+  .result-legend button,
+  .resource-row,
+  .activity-row,
+  .project-row,
+  .company-accordion summary,
+  .compact-action {
+    transition:
+      background-color var(--dur-micro),
+      color var(--dur-micro),
+      transform var(--dur-micro) ease-out;
+  }
+  .btn:enabled:active,
+  .icon-btn:enabled:active,
+  .compact-action:enabled:active,
+  .agenda-row:active,
+  .stages button:active,
+  .result-legend button:active {
+    transform: translateY(1px);
+  }
+  .project-row > svg,
+  .agenda header button svg,
+  .resource-row > .folder-arrow,
+  .nav > svg,
+  .stages strong,
+  .result-legend strong {
+    transition:
+      transform var(--dur-short) var(--ease-out),
+      color var(--dur-short);
+  }
+  @media (hover: hover) {
+    .nav:hover > svg,
+    .stages button:hover strong,
+    .result-legend button:hover strong {
+      transform: translateY(-2px);
+    }
+    .project-row:hover > svg,
+    .agenda header button:hover svg {
+      transform: translateX(3px);
+    }
+    .resource-row:hover > .folder-arrow {
+      transform: translate(2px, -2px);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .task-day-group .task-done .task-content .task-title {
+    text-decoration: line-through;
+  }
+}
+
+.overlay.overlay-exit {
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .directory-tabs:after {
+    transition: transform 265ms var(--ease-out);
+  }
+  .directory .company-accordion > summary > svg,
+  .drawer .person-history > summary > svg {
+    transition: transform 245ms var(--ease-out);
+  }
+  .company-accordion[data-closing] > summary > svg,
+  .drawer .person-history[data-closing] > summary > svg {
+    transform: rotate(0);
+  }
+  .directory .company-accordion > summary,
+  .directory .project-row {
+    transition: background-color var(--dur-micro), box-shadow var(--dur-micro);
+  }
+  .overlay.overlay-exit {
+    animation: fade-panel-out 180ms ease-in both;
+  }
+  .overlay.overlay-exit .meeting-modal {
+    animation: leave-meeting 170ms ease-in both;
+  }
+  .overlay.overlay-exit .drawer {
+    animation: leave-panel 180ms cubic-bezier(.4,0,.7,.3) both;
+  }
+}
+@keyframes fade-panel-out {
+  to { opacity: 0; }
+}
+@keyframes leave-panel {
+  to { transform: translateX(40px); }
+}
+
+@keyframes leave-meeting {
+  to { transform: translateY(6px) scale(.99); }
+}
+/* A quick change of section, a longer push for detail, and an anchored lift for editing. */
+@keyframes push-detail {
+  from { transform: translate3d(100%,0,0); }
+  to { transform: translate3d(0,0,0); }
+}
+@keyframes pop-detail { to { transform: translate3d(100%,0,0); } }
+@keyframes sheet-away { to { transform: translate3d(0,12%,0); opacity: 0; } }
+@keyframes press-in {
+  0% { transform: scale(.86); }
+  65% { transform: scale(1.055); }
+  100% { transform: scale(1); }
+}
+@keyframes rise-notice {
+  from { transform: translate(-50%, 12px); opacity: 0; }
+  to { transform: translate(-50%, 0); opacity: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .app .sidebar nav .nav.active > svg { animation: press-in 260ms ease-out; }
+  .app .nav:active > svg { transform: scale(.92); }
+  .app .task-checkbox input[type=checkbox] { transition: background-color 160ms, border-color 160ms; }
+  .app .task-checkbox input[type=checkbox]:before {
+    transition: transform 210ms var(--ease-out);
+  }
+  .directory .company-accordion summary > b, .directory .project-title b,
+  .app .resource-title, .app .agenda-row .entry b, .app .activity-person b {
+    transition: color var(--dur-micro) ease-out;
+  }
+  .app .drawer > :is(.project-info, .project-detail-section, .detail-contacts) {
+    animation: appear 330ms var(--ease-out) backwards;
+    animation-delay: 90ms;
+  }
+  .app .drawer > .project-detail-section { animation-delay: 145ms; }
+  .app .drawer > .project-detail-section + .project-detail-section { animation-delay: 190ms; }
+  .app .toast { animation: rise-notice 280ms var(--ease-out); }
+  @media (max-width: 760px) {
+    .app .overlay:not(.modal-overlay) { animation: none; }
+    .app .overlay .drawer { animation: push-detail 350ms cubic-bezier(.18,.72,.26,1) both; }
+    .app .overlay-exit:not(.modal-overlay) {
+      animation: shade-in 345ms cubic-bezier(.25,.72,.32,1) reverse both;
+    }
+    .app .overlay-exit .drawer { animation: pop-detail 345ms cubic-bezier(.25,.74,.3,1) both; }
+    .app .overlay-exit .drawer > * { animation: none; }
+    .app > main { transition: translate 350ms cubic-bezier(.2,.72,.26,1); }
+    .app:has(> .overlay:not(.overlay-exit) .drawer) > main { translate: -20vw 0; }
+    .app .modal-overlay > .modal { animation: sheet-in 265ms var(--ease-out); }
+    .app .overlay-exit.modal-overlay .modal { animation: sheet-away 190ms ease-in both; }
+  }
+}
+
+/* The lifted row follows the pointer. TaskSection animates the open slot. */
+.app .tasks-section:has(.task-dragging) {
+  cursor: grabbing;
+  user-select: none;
+  overflow-anchor: none;
+}
+.app .content .tasks-section .task-row.task-dragging {
+  pointer-events: none;
+  z-index: 3;
+  translate: 0 var(--lift-y, 0);
+  background: var(--paper);
+  border-radius: var(--radius-field);
+  border-color: transparent;
+  box-shadow: var(--shadow-floating);
+  transition: none;
+}
+.app .tasks-section .task-dragging .task-drag-handle { color: var(--accent); }

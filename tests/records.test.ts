@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict';
+import {recordsRequest,STORAGE_KEY,onRecordsChanged} from '../src/records.ts';
+const data=new Map<string,string>();
+Object.defineProperty(globalThis,'localStorage',{value:{getItem:(k:string)=>data.get(k)??null,setItem:(k:string,v:string)=>data.set(k,v)}});
+const first=await (await recordsRequest('/api/records')).json();
+assert.deepEqual(first,[]);
+assert.equal(data.size,0);
+const request=(items:unknown)=>recordsRequest('/api/records',{method:'POST',body:JSON.stringify({items})});
+const person={id:'p1',contact:'담당자',position:'',department:'',phone:'',officePhone:'',email:''};
+const company={id:'c1',kind:'customer',name:'검증회사',contacts:[person]};
+const log={id:'l1',kind:'log',customer:'c1',contactId:'p1',note:'전화 협의'};
+assert.equal((await request([company,log])).status,200);
+assert.equal((await (await recordsRequest('/api/records')).json()).length,2);
+assert.equal((await request([{...log,id:'wrong',contactId:'p2'}])).status,400);
+assert.equal((await request([{...company,contacts:[{...person,id:'p2'}]}])).status,400);
+assert.equal((await recordsRequest('/api/records?id=c1',{method:'DELETE'})).status,400);
+assert.equal((await request([{...company,contacts:[{...person,contact:'이름 변경'}]}])).status,200);
+assert.equal((await (await recordsRequest('/api/records')).json()).find((r:any)=>r.id==='l1').contactId,'p1');
+data.set(STORAGE_KEY,'broken');
+assert.equal((await recordsRequest('/api/records')).status,400);
+assert.equal((await request([company])).status,400);
+assert.equal(data.get(STORAGE_KEY),'broken');
+console.log('PASS: save/reload, per-contact history, reference protection, rename persistence, corrupt-data protection');
+
+// An earlier browser keeps its records, including links and local edits.
+data.clear();
+const saved=JSON.stringify([company,log]);
+data.set(STORAGE_KEY,saved);
+assert.deepEqual(await (await recordsRequest('/api/records')).json(),[company,log]);
+assert.equal(data.get(STORAGE_KEY),saved);
+data.set(STORAGE_KEY,'[]');
+assert.deepEqual(await (await recordsRequest('/api/records')).json(),[]);
+console.log('PASS: empty first visit, retained local records and no reseeding');
+
+// Standalone tasks persist through the same store without company/project references.
+data.clear();
+const taskChanges:any[]=[];const unsubscribe=onRecordsChanged(change=>taskChanges.push(change));
+const task={id:'task-1',kind:'task',name:'제안서 검토',done:false,due:'2026-11-01'};
+assert.equal((await request([task])).status,200);
+let taskSaved=(await (await recordsRequest('/api/records')).json()).find((r:any)=>r.id===task.id);
+assert.equal(taskSaved.name,task.name);
+assert.equal((await request([{...taskSaved,done:true,completedAt:'2026-10-30T01:00:00Z'}])).status,200);
+taskSaved=(await (await recordsRequest('/api/records')).json()).find((r:any)=>r.id===task.id);
+assert.equal(taskSaved.done,true);
+assert.equal((await request([{...taskSaved,name:'수정한 업무',done:false,due:''}])).status,200);
+assert.equal((await request([{...taskSaved,done:'yes'}])).status,400);
+assert.equal((await request([{...taskSaved,name:'  '}])).status,400);
+assert.equal((await recordsRequest('/api/records?id=task-1',{method:'DELETE'})).status,200);
+assert.equal((await (await recordsRequest('/api/records')).json()).length,0);
+assert.equal(taskChanges[0].upserts[0].kind,'task');
+assert.equal(taskChanges[1].upserts[0].done,true);
+assert.deepEqual(taskChanges.at(-1).deletes,['task-1']);
+unsubscribe();
+console.log('PASS: task create, reload, edit, complete, reopen, validation and deletion');

@@ -1,0 +1,390 @@
+/* One control for creating tasks, clients, projects and meetings. */
+.app .content .task-entry input:not([type=checkbox]) { height: var(--size-touch); }
+[data-appearance] .app .content .btn.register-action {
+  --add-fill: var(--glass-front,var(--paper));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  min-width: var(--size-touch);
+  min-height: var(--size-touch);
+  height: var(--size-touch);
+  width: max-content;
+  padding: 0 var(--space-md);
+  gap: .38em;
+  border-radius: var(--radius-pill);
+  border: var(--rule-hair) solid transparent;
+  color: var(--ink);
+  background: var(--glass-reflection,none),var(--add-fill);
+  box-shadow: var(--glass-rim,none);
+  -webkit-backdrop-filter: var(--glass-blur,none);
+  backdrop-filter: var(--glass-blur,none);
+  font-size: var(--text-label);
+  line-height: 1.25;
+  font-weight: 620;
+  letter-spacing: -.025em;
+  white-space: nowrap;
+}
+.app .content .btn.register-action svg {
+  width: 1.14em;
+  height: 1.14em;
+  color: inherit;
+  flex: none;
+}
+[data-appearance=light] .app .content .btn.register-action:enabled { color: var(--navy); }
+[data-appearance] .app .content .btn.register-action:disabled { color: var(--muted); }
+[data-appearance] .app .content .btn.register-action:enabled:is(:hover,:active,[aria-expanded=true]) {
+  color: var(--ink);
+  background-color: color-mix(in srgb,var(--add-fill) 90%,var(--accent));
+}
+@media (prefers-reduced-transparency:reduce) {
+  [data-appearance] .app .content .btn.register-action { background: var(--add-fill); }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .app .register-action svg { transition: scale var(--dur-short) var(--ease-out); }
+  .app .register-action:hover:enabled svg { scale: 1.1; }
+  .app .register-action:active:enabled svg { scale: .91; }
+}
+
+/* A single surface per panel. Only floating content needs to blur scrolling text. */
+@supports (backdrop-filter:blur(1rem)) or (-webkit-backdrop-filter:blur(1rem)) {
+  @media not (forced-colors:active) {
+    .app {
+      --glass-light: color-mix(in srgb,var(--color-bright) 14%,transparent);
+      --glass-dim: color-mix(in srgb,var(--color-bright) 3%,transparent);
+      --glass-front: color-mix(in srgb,var(--paper) 82%,transparent);
+      --glass-dense: color-mix(in srgb,var(--paper) 89%,transparent);
+      --glass-edge: color-mix(in srgb,var(--ink) 10%,transparent);
+      --glass-reflection: linear-gradient(128deg,var(--glass-dim),transparent 34% 69%,var(--glass-dim));
+      --glass-rim: inset 0 var(--rule-hair) 0 var(--glass-light),inset 0 0 0 var(--rule-hair) var(--glass-edge);
+      --glass-blur: saturate(135%) blur(1.25rem);
+      --glass-field: color-mix(in srgb,var(--color-faint) 82%,transparent);
+      --glass-secondary: color-mix(in srgb,var(--color-grey-button) 82%,transparent);
+      --glass-focus: color-mix(in srgb,var(--accent) 55%,var(--ring));
+      --glass-raised: var(--glass-rim),var(--shadow-floating);
+    }
+    [data-appearance=light] .app {
+      --glass-light: color-mix(in srgb,var(--paper) 80%,transparent);
+      --glass-dim: color-mix(in srgb,var(--paper) 18%,transparent);
+    }
+    .app .content .search-line .searchbox,
+    .app .register-choice .register-menu, .app .toast,
+    .app .overlay :is(.drawer,.modal), .app dialog:is(.action-sheet,.confirm-sheet),
+    .app .content .tasks-section .task-row.task-dragging {
+      -webkit-backdrop-filter: var(--glass-blur);
+      backdrop-filter: var(--glass-blur);
+      background: var(--glass-reflection),var(--glass-dense);
+      border-color: transparent;
+      box-shadow: var(--glass-rim),var(--overlay-shadow);
+    }
+    .app .register-choice .register-menu, .app .toast {
+      background: var(--glass-reflection),var(--glass-front);
+      border-radius: var(--space-md);
+      box-shadow: var(--glass-raised);
+    }
+    .app .register-choice .register-menu { padding: var(--space-2xs); }
+    .app .register-menu button { min-height: var(--size-touch); border-radius: var(--space-sm); }
+    .app .register-menu button:focus-visible { outline-color: var(--ring); }
+    .app :is(.modal-footer,.confirm-sheet,.task-edit-actions) .btn:not(.primary):enabled:not(:hover,:active) {
+      background: var(--glass-reflection),var(--glass-secondary);
+    }
+    .app .content .search-line .searchbox {
+      height: var(--size-touch);
+      border: var(--rule-hair) solid transparent;
+      background: var(--glass-reflection),var(--glass-front);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--glass-rim);
+      padding-inline-start: var(--space-md);
+    }
+    .app .content .search-line .searchbox:focus-within {
+      border-color: var(--glass-focus);
+      background: var(--glass-dense);
+      box-shadow: var(--glass-rim),0 0 0 var(--space-3xs) var(--color-focus-halo);
+    }
+    /* Match the drawer rim on the three outer edges of its pinned controls. */
+    .app .drawer {
+      --drawer-cap: inset 0 var(--rule-hair) 0 var(--glass-light),
+        inset var(--rule-hair) var(--rule-hair) 0 var(--glass-edge),
+        inset calc(-1 * var(--rule-hair)) 0 0 var(--glass-edge);
+    }
+    .app .drawer .detail-header { border-color: var(--glass-edge); }
+    @media (min-width:60.0625em) {
+      .app .drawer[data-scrolled] .detail-header {
+        -webkit-backdrop-filter: var(--glass-blur);
+        backdrop-filter: var(--glass-blur);
+        box-shadow: var(--drawer-cap);
+        background: var(--glass-dense);
+      }
+    }
+    .app .modal-overlay .modal :is(.modal-head,.modal-footer) {
+      background: transparent;
+      border-color: var(--glass-edge);
+    }
+    .app :is(.modal-overlay .modal .modal-fields,.task-inline-form,.task-entry,.drawer)
+      :is(input,select,textarea):not([type=checkbox],[type=file]) {
+      background-color: var(--glass-field);
+      border-radius: var(--space-sm);
+      border-color: transparent;
+      box-shadow: var(--glass-rim);
+    }
+    .app :is(.modal-overlay .modal .modal-fields,.task-inline-form,.task-entry,.drawer)
+      :is(input,select,textarea):not([type=checkbox],[type=file]):focus {
+      border-color: var(--glass-focus);
+      outline: none;
+      box-shadow: var(--glass-rim),0 0 0 var(--space-3xs) var(--color-focus-halo);
+    }
+
+    .app :is(.modal-footer,.task-edit-actions,.confirm-sheet) .btn:enabled:not(:hover,:active).primary {
+      background: var(--glass-reflection),color-mix(in srgb,var(--color-blue-button) 96%,var(--paper));
+    }
+    .app .modal .modal-footer .btn, .app .task-edit-actions .btn, .app .confirm-sheet .btn {
+      border-radius: var(--radius-pill);
+      box-shadow: var(--glass-rim);
+      border-color: transparent;
+      min-height: var(--size-touch);
+      background-image: var(--glass-reflection);
+      -webkit-backdrop-filter: var(--glass-blur);
+      backdrop-filter: var(--glass-blur);
+    }
+    .app .content :is(.agenda,.summary-band,.directory:not(.meetings-body),.activity-section,.news-desk) {
+      background: var(--glass-reflection),var(--glass-front);
+      border-color: transparent;
+      box-shadow: var(--glass-rim);
+    }
+    .entry-lock .entry-pad button:is(:active,:focus-visible)::before {
+      background: linear-gradient(145deg,var(--entry-press),var(--entry-hover));
+      box-shadow: inset 0 var(--rule-hair) var(--space-3xs) var(--entry-blue);
+    }
+    @media (min-width: 60.0625em) {
+      [data-appearance=light] .app::before { opacity: .4; }
+      [data-appearance=dark] .app::before { opacity: .6; }
+      .app .content :is(.meetings-body.directory,.tasks-section),.app .overview > .quick-links {
+        border-color: transparent;
+        background: var(--glass-reflection),var(--glass-front);
+        box-shadow: var(--glass-rim);
+      }
+      .app .sidebar {
+        -webkit-backdrop-filter: var(--glass-blur);
+        backdrop-filter: var(--glass-blur);
+        background: var(--glass-reflection),var(--glass-front);
+        border-color: transparent;
+        box-shadow: var(--glass-rim);
+      }
+      .app .sidebar[data-scrolled] { box-shadow: var(--glass-raised); }
+      .app .overlay .modal { border-radius: var(--radius-group); }
+      /* Keep both hit areas flush with the outer edge so a moving highlight never ends at the inset. */
+      .app .overview > .quick-links { padding-inline: 0; }
+      .app .overview .quick-links .shortcut {
+        padding-inline: var(--space-row);
+        background: transparent;
+        box-shadow: none;
+        outline-offset: calc(-1 * var(--space-2xs));
+      }
+      .app .quick-links .shortcut + .shortcut::after {
+        content: '';
+        position: absolute;
+        inset: 0 var(--space-row) auto;
+        height: var(--rule-hair);
+        background: var(--glass-edge);
+        pointer-events: none;
+      }
+      .app .content .task-inline-form input:not([type=checkbox]) { height: var(--size-touch); }
+    }
+    @media (max-width: 60em) {
+      .app .content :is(.meeting-day,.task-day-group):not(.task-day-drop),
+      .app .overview .shortcut {
+        background: var(--glass-reflection),var(--glass-front);
+        box-shadow: var(--glass-rim);
+      }
+      @media (max-width:47.5em) {
+        .app .drawer[data-scrolled] .detail-header .detail-header-actions {
+          -webkit-backdrop-filter: var(--glass-blur);
+          backdrop-filter: var(--glass-blur);
+          box-shadow: var(--drawer-cap);
+          background: var(--glass-dense);
+        }
+        .app .overlay .drawer :is(.person-summary,.project-info.project-parties-info,.project-detail-section) {
+          background: var(--glass-reflection),var(--glass-front);
+          box-shadow: var(--glass-rim);
+        }
+      }
+      /* Keep the rail free of filters so its fixed nav stays anchored to the viewport. */
+      .app .sidebar nav, .app .sidebar[data-scrolled]::before,
+      .app .content .page-heading:has(.search-line[data-searching])::before {
+        background: var(--glass-reflection),var(--glass-front);
+        -webkit-backdrop-filter: var(--glass-blur);
+        backdrop-filter: var(--glass-blur);
+      }
+      .app .content .page-heading:has(.search-line[data-searching]) { background: transparent; }
+      .app .sidebar nav {
+        border-color: transparent;
+        box-shadow: var(--glass-raised);
+      }
+      .app .sidebar nav::before {
+        background: linear-gradient(140deg,var(--glass-dim),transparent 60%),var(--color-nav-active);
+        box-shadow: var(--glass-rim),0 var(--space-3xs) var(--space-xs) var(--glass-edge);
+      }
+    }
+  }
+}
+@media (prefers-reduced-motion:no-preference) and (max-width:60em) {
+  .app .sidebar nav:not(.navigation-dragging)::before {
+    transition: transform 320ms cubic-bezier(.2,.8,.22,1.04),scale 210ms var(--ease-out);
+  }
+  .app .sidebar nav:has(.nav.active:active)::before { scale: 1 .93; }
+}
+@media (prefers-reduced-transparency:reduce), (forced-colors:active) {
+  html[data-appearance] .app {
+    --glass-front: var(--paper);
+    --glass-dense: var(--paper);
+    --glass-reflection: none;
+    --glass-blur: none;
+    --glass-field: var(--color-faint);
+    --glass-secondary: var(--color-grey-button);
+    --glass-light: transparent;
+    --glass-dim: transparent;
+  }
+  .app .sidebar nav, .app .toast {
+    background: var(--paper);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* Confirmations stay in the same visual layer as edit and action sheets. */
+.app dialog.confirm-sheet {
+  width: min(24rem,calc(100% - var(--space-page)));
+  margin: auto;
+  border-radius: var(--radius-group);
+}
+.app dialog.confirm-sheet > section { padding: var(--space-lg); }
+.app .confirm-sheet h2 { font-size: var(--text-section); line-height: 1.4; font-weight: 700; }
+.app .confirm-sheet p {
+  color: var(--sub);
+  margin-block: var(--space-sm) var(--space-lg);
+  font-size: var(--text-label);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.app .confirm-sheet footer { grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--space-xs); }
+.app .confirm-sheet .btn { min-width: 0; min-height: var(--size-touch); padding-inline: var(--space-xs); }
+.app .confirm-sheet .btn:not(.primary) { background: var(--color-grey-button); color: var(--ink); }
+.app .confirm-sheet .btn:not(.primary):hover { background: var(--line); }
+html:has(dialog[open]) { overflow: hidden; }
+
+/* Shared press and release for all native interactive surfaces. Scale is independent
+   of the transforms used to reorder tasks and slide open detail panels. */
+.app :is(button,a,summary,select,[role=button],.task-checkbox) { -webkit-tap-highlight-color: transparent; }
+.app :is(button,a,summary,select,[role=button]):focus-visible {
+  outline: var(--space-3xs) solid var(--ring);
+  outline-offset: var(--space-3xs);
+}
+.app :is(.compact-action,.text-link,.icon-btn,.add-contact,
+    .action-sheet footer button,.register-menu button,.memo-toggle,.appearance-switch):enabled:active {
+  color: var(--accent);
+  opacity: 1;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .app {
+    --glass-settle: cubic-bezier(.21,.83,.25,1.12);
+    --glass-touch: scale 235ms var(--glass-settle), color var(--dur-micro) ease,
+      background-color var(--dur-micro) ease, box-shadow var(--dur-short) ease;
+  }
+  .app :is(button:not(.task-drag-handle),summary,a,[role=button]) {
+    transition: var(--glass-touch), transform var(--dur-micro) ease;
+  }
+  .app :is(input,textarea,select):not([type=checkbox]) {
+    transition: border-color var(--dur-micro),box-shadow var(--dur-short),background-color var(--dur-short);
+  }
+  .app :is(button:not(.task-drag-handle):enabled,summary,a,[role=button]):active {
+    scale: .965;
+    transition-duration: 90ms;
+  }
+  .app :is(.btn,.icon-btn,.compact-action,.shortcut,.agenda-row):enabled:active { transform: none; }
+  .app :is(.agenda-row,.project-row,.activity-row,.resource-row,.news-desk a,summary,
+         .register-menu button,.action-sheet footer button,.shortcut):active { scale: .992; }
+  .app .sidebar nav[data-panning] .nav, .app nav.navigation-dragging .nav { scale: 1; }
+  .app .sidebar, .app .content .search-line .searchbox {
+    transition: box-shadow var(--dur-short) ease,border-color var(--dur-micro),background-color var(--dur-micro);
+  }
+  .app .register-menu { transform-origin: top right; animation: popup var(--dur-short) var(--glass-settle); }
+  .app .modal-overlay.overlay-exit .modal { animation: leave-meeting 170ms ease-in both; }
+  .app dialog[data-leaving][open] { animation: leave-meeting 165ms ease-in both; }
+  .app dialog[data-leaving][open]::backdrop { animation: fade-panel-out 165ms ease-in both; }
+  .app dialog.confirm-sheet[open]:not([data-leaving]) { animation: popup 240ms var(--ease-out); }
+  .app .register-menu.overlay-exit { animation: fade-panel-out 135ms ease-in both; }
+  .app .toast.overlay-exit { animation: fade-panel-out 150ms ease-in both; }
+  @media (max-width:47.5em) {
+    .app .modal-overlay.overlay-exit .modal, .app dialog.action-sheet[data-leaving][open] {
+      animation: sheet-away 185ms ease-in both;
+    }
+  }
+}
+
+/* The highlight moves with the point of contact. It never covers text-only actions. */
+@media (prefers-reduced-motion:no-preference) and (forced-colors:none) and (not (prefers-reduced-transparency:reduce)) {
+  .app :is(.btn.primary,.register-action,.modal-footer .btn,.task-edit-actions .btn,.confirm-sheet .btn,.shortcut,.searchbox) {
+    position: relative;
+    isolation: isolate;
+  }
+  .app :is(.btn.primary,.register-action,.modal-footer .btn,.task-edit-actions .btn,.confirm-sheet .btn,.shortcut,.searchbox)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(ellipse 68% 135% at var(--shine-x,50%) var(--shine-y,0%),
+      color-mix(in srgb,var(--color-bright) 20%,transparent),transparent);
+    opacity: 0;
+    transition: opacity var(--dur-short);
+  }
+  @media (hover:hover) {
+    .app :is(.btn.primary,.register-action,.modal-footer .btn,.task-edit-actions .btn,.confirm-sheet .btn,.shortcut,.searchbox):not(:disabled):hover::before { opacity: .58; }
+  }
+  .app :is(.btn.primary,.register-action,.modal-footer .btn,.task-edit-actions .btn,.confirm-sheet .btn,.shortcut,.searchbox):not(:disabled):active::before {
+    opacity: 1;
+    transition-duration: 65ms;
+  }
+  .entry-lock .entry-pad button:enabled:active::before {
+    background: radial-gradient(circle at var(--shine-x,50%) var(--shine-y,0%),var(--entry-press),var(--entry-hover));
+  }
+  @media (max-width:60em) {
+    .app .sidebar nav .nav.active:active {
+      background: radial-gradient(ellipse at var(--shine-x,50%) var(--shine-y,50%),var(--glass-dim),transparent 72%);
+    }
+  }
+}
+
+/* Text actions retain a clear hit area without introducing a second glass panel. */
+.app :is(.drawer,.modal,.action-sheet) :is(.icon-btn,.compact-action,.add-contact),
+.app .content .agenda header button { min-height: var(--size-touch); }
+.app :is(.drawer,.modal,.action-sheet) .icon-btn { min-width: var(--size-touch); }
+.app .content .today-checklist .task-checkbox:is(:hover,:active) { background: transparent; }
+.app :is(.project-filters,.news-bar) select:focus-visible {
+  outline: var(--space-3xs) solid var(--ring);
+  outline-offset: var(--space-3xs);
+}
+.app :is(.project-filters,.news-bar) label:focus-within svg,
+.app :is(.compact-action,.icon-btn,.text-link,.memo-toggle,.asset,.search-clear,.search-back,.add-contact,.contact-value-link,.action-sheet footer button,.register-menu button):focus-visible {
+  color: var(--accent);
+}
+@media (hover:hover) {
+  .app :is(.project-filters,.news-bar) label:hover svg,
+  .app :is(.contact-value-link,.memo-toggle,.asset,.action-sheet footer button,.agenda header button):hover {
+    color: var(--accent);
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .app :is(.project-filters,.news-bar,.select-control,.text-link,.compact-action,.icon-btn,
+    .add-contact,.register-menu button,.action-sheet footer button,.memo-toggle,.asset,.contact-value-link) > svg {
+    transition: scale var(--dur-short) var(--ease-out),color var(--dur-micro),transform var(--dur-short) var(--ease-out);
+  }
+  .app :is(.select-control,.news-bar) select:active + svg,
+  .app :is(.compact-action,.text-link,.add-contact,.icon-btn,.action-sheet footer button,.register-menu button):enabled:active > svg {
+    scale: .92;
+  }
+  .app .task-checkbox input[type=checkbox] { transition: background-color var(--dur-micro),border-color var(--dur-micro),scale var(--dur-short) var(--ease-out); }
+  .app .task-checkbox:active input[type=checkbox]:enabled { scale: .94; }
+}

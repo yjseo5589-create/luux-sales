@@ -1,0 +1,632 @@
+/* PC workspace. The mobile navigation, keypad and bottom sheets keep their own layout. */
+@media (min-width: 961px) {
+  .app {
+    --desk-width: 75rem;
+    --desk-pad: clamp(1.5rem, 3.2vw, 3rem);
+    --desk-edge: color-mix(in srgb, var(--ink) 12%, var(--paper));
+    --desk-key: var(--color-accent);
+    --desk-row: 3.75rem;
+    --radius-card: .75rem;
+    --radius-field: .375rem;
+    --radius: .375rem;
+    --edge: var(--desk-pad);
+    --card-pad: var(--space-lg);
+    --dashboard-gap: var(--space-row);
+    --control: 2.5rem;
+    --text-panel: 1.0625rem;
+    --text-row: .9375rem;
+    --text-label: .875rem;
+    --caption: .8125rem;
+    --text-sm: .8125rem;
+    --panel-padding: var(--space-page);
+    --surface-shadow: none;
+    display: block;
+    background: var(--canvas);
+  }
+  html[data-appearance="light"] .app {
+    --canvas: var(--paper);
+    --ink: #1c2028;
+    --sub: #3d414b;
+    --muted: #656e7b;
+    --line: #e6e9ee;
+    --desk-edge: #e1e5eb;
+    --color-paper-3: #edf0f3;
+  }
+  .app::before { opacity: .38; }
+  [data-appearance="light"] .app::before { opacity: .17; }
+  .app::after { opacity: .38; }
+  .app > .winter-scene { opacity: .48; }
+  html:has(.app) { scroll-padding-top: 5rem; }
+
+  /* One aligned header, including the saved, draggable navigation order. */
+  .app .sidebar {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    position: sticky;
+    inset-block-start: 0;
+    width: 100%;
+    height: 4rem;
+    max-width: none;
+    padding: 0 max(var(--desk-pad), calc((100% - var(--desk-width)) / 2));
+    background: var(--paper);
+    border: 0;
+    border-bottom: var(--rule-hair) solid var(--line);
+    overflow: visible;
+    gap: var(--space-sm);
+  }
+  .app .sidebar .brand {
+    margin: 0 clamp(.75rem,2vw,2rem) 0 0;
+    align-self: center;
+    flex-shrink: 0;
+    padding: 0;
+  }
+  .app .brand img { width: 5rem; }
+  .app .sidebar nav {
+    display: flex;
+    flex-flow: row nowrap;
+    flex: 1;
+    align-items: stretch;
+    height: 100%;
+    margin: 0;
+    gap: clamp(1.125rem,2vw,2rem);
+    min-width: 0;
+    width: auto;
+  }
+  .app .sidebar nav::before, .app .sidebar nav .nav svg { display: none; }
+  .app .sidebar nav .nav {
+    position: relative;
+    margin: 0;
+    width: auto;
+    padding: 0;
+    height: 100%;
+    flex: none;
+    border-radius: 0;
+    font-size: clamp(.90625rem,1.25vw,1rem);
+    letter-spacing: -.025em;
+    color: var(--sub);
+    font-weight: 570;
+    white-space: nowrap;
+    background: transparent;
+  }
+  .app .sidebar nav .nav.active, .app .sidebar nav .nav:hover {
+    background: transparent;
+    color: var(--ink);
+  }
+  [data-appearance] .app .sidebar nav .nav.active {
+    font-weight: 720;
+    color: color-mix(in srgb, var(--accent) 85%, var(--ink));
+  }
+  .app .sidebar .nav-drop-before::before, .app .sidebar .nav-drop-after::after {
+    inset: 25% auto auto -.55rem;
+    height: 50%;
+    width: var(--space-3xs);
+  }
+  .app .sidebar .nav-drop-after::after { inset-inline: auto -.55rem; }
+  .app .sidebar .sync-action, .app .sidebar .appearance-switch {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    gap: var(--space-xs);
+    margin: 0;
+    border: 0;
+    padding: 0 var(--space-xs);
+    white-space: nowrap;
+    min-height: 2.25rem;
+    border-radius: var(--radius);
+    color: var(--sub);
+    font-size: var(--caption);
+  }
+  .app .sidebar .sync-action { order: 1; }
+  .app .sidebar .appearance-switch { order: 2; position: static; width: 2.75rem; height: 2.75rem; }
+  .app .sidebar .sync-action:hover, .app .sidebar .appearance-switch:hover { background: transparent; color: var(--desk-key); }
+  .app > main {
+    max-width: calc(var(--desk-width) + 2 * var(--desk-pad));
+    width: 100%;
+    margin-inline: auto;
+  }
+  .app .content, .app[data-winter] .content:not([data-page='dashboard']) {
+    padding: 0 var(--desk-pad) var(--space-2xl);
+  }
+  .app .content[data-page] .page-heading,
+  .app[data-winter] .content[data-page] .page-heading {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 5.625rem;
+    padding: var(--space-row) 0;
+    margin: 0 0 var(--space-lg);
+    gap: var(--space-sm);
+    border-bottom: var(--rule-hair) solid var(--desk-edge);
+    position: relative;
+    z-index: 12;
+    isolation: auto;
+  }
+  .app .content .page-heading h1 {
+    font-size: 1.5rem;
+    font-weight: 720;
+    color: var(--ink);
+    line-height: 1.4;
+    letter-spacing: -.035em;
+    margin: 0 auto 0 0;
+  }
+  .app .today-label { color: var(--muted); font-weight: 500; font-size: var(--text-label); }
+  .app .today-label svg { display: block; width: 1rem; height: 1rem; }
+  .app .search-line { width: min(32%,20rem); }
+  .app .content .search-line .searchbox {
+    border-radius: var(--radius);
+    border: var(--rule-hair) solid var(--desk-edge);
+    height: var(--control);
+    background: var(--paper);
+    gap: var(--space-xs);
+  }
+  .app .search-line .search-clear { height: var(--control); width: var(--control); }
+  .app .search-line input[type=search], .app .search-line input[type=search]:focus {
+    height: auto;
+    font-size: var(--text-label);
+    font-weight: 400;
+  }
+  .app .search-line .searchbox:focus-within {
+    border-color: var(--desk-key);
+    box-shadow: 0 0 0 var(--space-3xs) var(--color-focus-halo);
+  }
+  .app .btn, .app .content .page-heading .btn {
+    min-height: var(--control);
+    height: var(--control);
+    padding: 0 var(--space-md);
+    border-radius: var(--radius);
+    gap: var(--space-xs);
+    font-size: var(--text-label);
+    font-weight: 600;
+  }
+  .app .register-menu {
+    border-radius: var(--radius);
+    padding: var(--space-2xs);
+    box-shadow: var(--shadow-floating);
+    border: var(--rule-hair) solid var(--desk-edge);
+  }
+  .app .register-menu button { border-radius: var(--space-2xs); padding: var(--space-sm); }
+
+  /* Dashboard */
+  .app .overview {
+    display: grid;
+    grid-template-columns: minmax(0,1.5fr) minmax(0,1fr);
+    gap: var(--space-row);
+    align-items: stretch;
+  }
+  .app .overview > :is(.agenda,.summary-band,.quick-links),
+  .app .directory:is(.customers-directory,.projects-section,.resources-section),
+  .app .activity-section, .app .meetings-body.directory, .app .tasks-section {
+    background: var(--paper);
+    box-shadow: none;
+    border: var(--rule-hair) solid var(--desk-edge);
+    border-radius: var(--radius-card);
+    min-width: 0;
+    margin: 0;
+  }
+  .app .overview > .summary-band {
+    grid-column: 1;
+    grid-row: 1;
+    grid-template-columns: minmax(0,3fr) minmax(0,2fr);
+    column-gap: 0;
+    padding: var(--space-lg);
+    align-content: center;
+  }
+  .app .overview > .quick-links {
+    grid-area: 1 / 2;
+    grid-template-columns: minmax(0,1fr);
+    gap: 0;
+    padding: 0 var(--space-row);
+    overflow: hidden;
+  }
+  .app .shortcut {
+    background: transparent;
+    min-height: 4.875rem;
+    padding-block: var(--space-sm);
+    padding-left: 0;
+    border-radius: 0;
+    align-content: center;
+  }
+  .app .shortcut + .shortcut { box-shadow: inset 0 var(--rule-hair) var(--line); }
+  .app .shortcut b, .app .shortcut strong { font-size: 1rem; }
+  .app .shortcut:hover b { color: var(--desk-key); }
+  .app .shortcut small { font-size: var(--caption); }
+  .app .summary-band .results { padding-left: var(--space-lg); }
+  .app .summary-band .pipeline { padding-right: var(--space-lg); }
+  .app .stages, .app .result-legend { margin-top: var(--space-sm); gap: var(--space-xs); }
+  .app :is(.stages,.result-legend) button {
+    font-size: var(--text-label);
+    color: var(--muted);
+    align-items: flex-start;
+    padding: 0;
+    min-height: var(--desk-row);
+    gap: var(--space-2xs);
+    min-width: 0;
+  }
+  .app :is(.stages,.result-legend) strong { font-size: 1.75rem; font-weight: 680; }
+  .app :is(.stages,.result-legend) small { font-size: var(--caption); }
+  .app .overview > .agenda { padding: var(--space-md) var(--space-lg) var(--space-sm); }
+  .app .agenda header { margin: 0; padding: 0 0 var(--space-xs); min-height: 3rem; border-bottom: var(--rule-hair) solid var(--line); }
+  .app .agenda header button { min-height: var(--control); font-size: var(--caption); }
+  .app .agenda h2 small { font-size: var(--text-label); color: var(--muted); }
+  .app .agenda { display: flex; flex-direction: column; }
+  .app .agenda .agenda-empty {
+    min-height: 4.25rem;
+    padding: var(--space-md) 0;
+    font-size: var(--text-label);
+  }
+  .app .agenda .agenda-row, .app .agenda .task-row {
+    min-height: 4.375rem;
+    padding-block: var(--space-sm);
+    align-items: center;
+  }
+  .app .agenda-row .entry b, .app .agenda .task-row b { font-size: var(--text-label); }
+  .app .agenda-row .entry > span, .app .agenda-row .slot { font-size: var(--caption); }
+  .app .agenda-row:not(.activity-preview,.followup-preview) {
+    grid-template-columns: 4rem minmax(0,1fr);
+    gap: var(--space-sm);
+  }
+  .app .activity-preview .slot { align-self: center; }
+  .app .agenda .entry > b, .app .agenda .entry > span:not(.entry-title) {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .app .overview .agenda header button { white-space: nowrap; }
+  .app .overview > .summary-band[data-wide-counts] strong { font-size: clamp(1rem,1.7vw,1.375rem); }
+}
+@media (min-width:961px) and (max-width:1120px) {
+  .app .overview { gap: var(--space-md); }
+  .app .overview > :is(.agenda,.summary-band) { padding-inline: var(--space-md); }
+  .app .summary-band .pipeline { padding-right: var(--space-md); }
+  .app .summary-band .results { padding-left: var(--space-md); }
+}
+@media (min-width:761px) {
+  /* Keep the stage beside the account, never by itself under a long project name. */
+  .app .agenda .followup-preview {
+    grid-template-columns: minmax(0,1fr) max-content;
+    gap: var(--space-sm);
+    align-items: center;
+  }
+  .app .followup-preview .slot {
+    grid-area: 1 / 2;
+    color: var(--muted);
+    font-size: var(--caption);
+    white-space: nowrap;
+  }
+  .app .followup-preview .entry { grid-area: 1 / 1; grid-template-columns: max-content minmax(0,1fr); }
+  .app .followup-preview .entry-title { display: contents; }
+  .app .followup-preview .entry-title b { grid-column: 1 / -1; }
+  .app .followup-preview .entry-title small {
+    margin: 0 var(--space-2xs) 0 0;
+    padding-right: var(--space-xs);
+    align-self: center;
+    border-right: var(--rule-hair) solid var(--line);
+    line-height: 1.1;
+  }
+  .app .activity-preview .entry { grid-template-columns: minmax(0,1fr); }
+  .app .activity-preview .entry-title { min-width: 0; flex-wrap: nowrap; }
+  .app .activity-preview .entry-title small { max-width: 48%; text-align: left; }
+  .app .agenda .entry-title > :is(b,small), .app .followup-preview .entry > span:not(.entry-title) {
+    min-width: 0;
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width:961px) {
+  /* Directory headers share the baseline and gutters of the data below. */
+  .app .content :is(.meetings-body,.tasks-section) {
+    padding: 0 var(--card-pad) var(--space-sm);
+  }
+  .app .content .tasks-section { padding-top: var(--card-pad); }
+  .app .content :is(.list-toolbar,.project-toolbar) {
+    min-height: var(--desk-row);
+    padding-block: 0;
+    border-color: var(--line);
+  }
+  .app .directory .project-filters { --control: var(--size-touch); }
+  .app .directory .directory-tabs button,
+  .app .directory .project-filters select {
+    font-size: var(--text-label);
+    color: var(--muted);
+    font-weight: 520;
+  }
+  .app .directory .directory-tabs :is(button.active,button:hover),
+  .app .directory .project-filters select { color: var(--ink); font-weight: 640; }
+  .app .directory .directory-tabs::after { border-radius: 0; }
+  .app .content :is(.project-columns,.company-columns,.resource-columns,.activity-columns) {
+    min-height: 3rem;
+    font-size: var(--caption);
+    font-weight: 500;
+    border-bottom-color: var(--desk-edge);
+  }
+  .app .content :is(.project-row,.company-accordion > summary,.resource-row,.activity-row,.meeting-row,.task-day-group .task-row) {
+    min-height: var(--desk-row);
+    padding-block: var(--space-sm);
+    font-size: var(--text-label);
+    border-color: var(--line);
+  }
+  .app .directory :is(.project-title b,.company-accordion > summary > b,.resource-title,.meeting-title),
+  .app .activity-section .activity-person b { font-weight: 630; font-size: var(--text-label); }
+  .app .directory .project-stage { border-radius: var(--space-2xs); white-space: nowrap; }
+  .app .directory .company-accordion[open] .company-contacts {
+    padding-inline: var(--space-md);
+    border-top: var(--rule-hair) solid var(--line);
+    margin-bottom: var(--space-sm);
+  }
+  .app .directory .company-contacts .contact-list-toolbar { border-top: 0; }
+  .app .directory .contact-list-toolbar button { min-height: var(--control); font-weight: 600; color: var(--sub); }
+  .app .directory .contact-record { min-height: 3.125rem; font-variant-numeric: tabular-nums; }
+  .app .directory .contact-record a { color: var(--sub); }
+  .app .directory .contact-record a:hover, .app .directory .contact-list-toolbar button:hover {
+    color: var(--desk-key);
+    text-decoration: underline;
+    text-underline-offset: .18em;
+  }
+  .app .content :is(.scope-note,.search-note) {
+    font-size: var(--text-label);
+    color: var(--sub);
+    padding-block: var(--space-sm);
+  }
+  .app .content .dashboard-empty { padding-block: 4rem; font-size: var(--text-label); }
+
+  /* A continuous day list keeps times and row controls in one column. */
+  .app .tasks-section .task-day-group,.app .meeting-results .meeting-day {
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .app .tasks-section .task-status { margin-block: var(--space-sm); min-height: 2.25rem; }
+  .app .content :is(.task-day-group,.meeting-day) > summary {
+    padding-inline: var(--space-sm);
+    min-height: 3rem;
+    margin-top: var(--space-sm);
+    border-bottom: var(--rule-hair) solid var(--desk-edge);
+    font-size: var(--text-label);
+  }
+  .app .content :is(.task-day-group .task-list,.meeting-day .meeting-items) { border-top: 0; }
+  .app .content :is(.meeting-time,.task-day-group > summary h2) {
+    font-size: var(--text-label);
+    font-weight: 640;
+    font-variant-numeric: tabular-nums;
+  }
+  .app .content .meeting-time { padding-inline-start: var(--space-sm); }
+  .app .content .meeting-row {
+    grid-template-columns: 4.75rem minmax(0,1.7fr) minmax(0,1fr) 5.75rem;
+    align-items: start;
+  }
+  .app .meeting-row :is(.meeting-title h3,.meeting-time) {
+    font-size: var(--text-row);
+    line-height: 1.55;
+  }
+  .app .meeting-row .meeting-place { line-height: 1.7; min-width: 0; }
+  .app .meeting-row .meeting-actions { justify-self: end; align-self: start; }
+  .app .meeting-row .meeting-memo {
+    color: var(--sub);
+    font-size: var(--text-label);
+    line-height: 1.65;
+    min-width: 0;
+  }
+  .app .meeting-row .meeting-memo[data-expanded="false"], .app .activity-section .activity-content {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+  .app .meeting-row .memo-toggle {
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    gap: var(--space-2xs);
+    color: var(--muted);
+    font-size: var(--caption);
+    padding: var(--space-2xs) var(--space-xs);
+    white-space: nowrap;
+    grid-column: 4;
+    grid-row: 2;
+  }
+  .app .memo-toggle:hover { color: var(--desk-key); }
+  .app .memo-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .app .activity-section :is(.activity-columns,.activity-row) {
+    grid-template-columns: 6.25rem minmax(0,1fr) minmax(0,2.3fr) 1rem;
+    gap: var(--space-row);
+  }
+  .app .activity-section .activity-row { padding-block: var(--space-md); }
+  .app .activity-section .activity-content { color: var(--sub); line-height: 1.65; }
+  .app .content :is(.activity-date,.last-contact,.task-day-group summary) {
+    font-variant-numeric: tabular-nums;
+  }
+  .app .content :is(.task-inline-form,.task-entry) { gap: var(--space-sm); }
+  .app .content .task-entry .btn { min-width: 6.25rem; }
+  .app .content .task-entry .btn:disabled { background: var(--color-faint); color: var(--muted); }
+
+  /* Record details, edit actions and activity history. */
+  .app .overlay { background: rgba(10,17,29,.36); }
+  .app .overlay .drawer {
+    width: min(38rem, 64vw);
+    padding: 0 var(--panel-padding) var(--panel-padding);
+    border: 0;
+    box-shadow: -8px 0 32px #0001;
+    scroll-padding-top: 8rem;
+  }
+  .app .drawer .detail-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    margin-inline: calc(-1 * var(--panel-padding));
+    padding: var(--space-lg) var(--panel-padding);
+    border-bottom: 0;
+  }
+  /* Keep the divider aligned with the body, even when the sticky surface spans the drawer. */
+  .app .drawer .detail-header::after {
+    content: "";
+    position: absolute;
+    inset-inline: var(--panel-padding);
+    bottom: 0;
+    height: var(--rule-hair);
+    background: var(--desk-edge);
+    pointer-events: none;
+  }
+  .app .drawer[data-scrolled] .detail-header { background: var(--paper); }
+  .app .drawer .detail-header h2, .app .modal .modal-head h2 {
+    font-size: 1.3125rem;
+    line-height: 1.4;
+    font-weight: 680;
+    letter-spacing: -.025em;
+  }
+  .app .drawer .detail-header h2 {
+    max-height: 25dvh;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+    scroll-padding-block: var(--space-xs);
+  }
+  .app .tasks-section .task-row .task-drag-handle,
+  .app .content .row-commands .icon-btn,
+  .app .modal-head .icon-btn, .app .drawer .detail-dismiss {
+    min-width: var(--control);
+    min-height: var(--control);
+    width: var(--control);
+    height: var(--control);
+  }
+  .app .drawer .compact-action, .app .modal .compact-action {
+    min-height: var(--control);
+    font-size: var(--caption);
+    font-weight: 550;
+    border-radius: var(--radius);
+    padding-inline: var(--space-sm);
+  }
+  .app .drawer .detail-header-actions .compact-action { color: var(--sub); }
+  .app .drawer .person-log-action { margin-right: 0; color: var(--desk-key); }
+  .app .drawer .detail-header-actions .compact-action:hover { color: var(--desk-key); }
+  .app .drawer .detail-contacts { margin: 0; border: 0; }
+  .app .drawer .person-summary { padding-block: var(--space-lg); }
+  .app .drawer .person-summary dl { gap: var(--space-xs); margin-top: var(--space-md); }
+  .app .drawer .person-summary dl > div { grid-template-columns: 5.5rem minmax(0,1fr); }
+  .app .drawer :is(.person-heading,.project-detail-section) h3 { font-size: 1rem; font-weight: 650; }
+  .app .drawer :is(.person-summary,.project-info) dt { font-size: var(--caption); color: var(--muted); }
+  .app .drawer :is(.person-summary,.project-info) dd { font-size: var(--text-label); line-height: 1.6; }
+  .app .drawer .person-history > summary { min-height: var(--control); }
+  .app .drawer .project-detail-top { margin-bottom: var(--space-sm); }
+  .app .drawer .project-parties-info {
+    grid-template-columns: minmax(0,1fr);
+    gap: var(--space-xs);
+    padding-block: var(--space-row);
+  }
+  .app .drawer .project-parties-info > div,
+  .app .drawer .project-campaign-info > div:not(.project-memo) {
+    display: grid;
+    grid-template-columns: 5rem minmax(0,1fr);
+    gap: var(--space-sm);
+    align-items: baseline;
+  }
+  .app .drawer .project-parties-info dt { margin: 0; }
+  .app .drawer .project-parties-info dd {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: var(--space-2xs) var(--space-sm);
+  }
+  .app .drawer .project-party-contact { margin: 0; font-size: var(--caption); }
+  .app .drawer :is(.project-info dd,.project-info .text-link,.project-detail-section p,.next-row span,.project-party-contact) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .app .drawer .project-detail-section > .row { margin-bottom: var(--space-xs); }
+  .app .drawer .project-log-meta > div, .app .drawer .project-log-person { font-size: var(--caption); }
+  .app .drawer .log-body > .note, .app .drawer .project-memo dd {
+    tab-size: 4;
+    word-break: normal;
+    line-height: 1.75;
+  }
+  .app .drawer :is(.project-log-card,.history-rows) .note {
+    font-size: var(--text-label);
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+  .app .drawer .asset { color: var(--desk-key); }
+  /* Shared forms. Long contact and campaign forms scroll between fixed actions. */
+  .app .modal-overlay .modal {
+    width: 36rem;
+    max-height: calc(100dvh - 4rem);
+    border-radius: var(--radius-card);
+    border-color: var(--desk-edge);
+    box-shadow: 0 12px 48px #0002;
+  }
+  .app .modal-overlay .modal:is([data-record="deal"],[data-record="customer"]) { width: 42rem; }
+  .app .modal-overlay .modal :is(.modal-head,.modal-fields,.modal-footer) { padding-inline: var(--panel-padding); }
+  .app .modal-overlay .modal .modal-head { min-height: 4.75rem; padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--line); }
+  .app .modal-overlay .modal .modal-fields { gap: var(--space-row); padding-block: var(--space-lg); }
+  .app .modal .form-grid { gap: var(--space-md); }
+  .app .modal .modal-fields {
+    min-height: 0;
+    scroll-padding-block: var(--space-md);
+  }
+  .app .modal .modal-fields > * { flex-shrink: 0; }
+  .app .modal :is(.modal-footer,.modal-head) { flex-shrink: 0; }
+  .app .modal :is(.project-party-editor,.contact-editor,.form-grid,.select-control) { min-width: 0; }
+  .app .modal .client-first, .app .modal[data-record="deal"] .form-grid:has([data-autofocus]) {
+    grid-template-columns: minmax(0,1fr) 10rem;
+  }
+  .app .modal-overlay .modal:is([data-record="log"],.meeting-modal) { width: 40rem; }
+  .app .modal .modal-fields label { font-weight: 550; color: var(--sub); line-height: 1.5; }
+  .app .modal-overlay .modal .modal-fields :is(input,select,textarea):not([type=checkbox]),
+  .app .content .tasks-section :is(.task-entry,.task-inline-form) input {
+    border: var(--rule-hair) solid var(--desk-edge);
+    background: var(--paper);
+    border-radius: var(--radius-field);
+    color: var(--ink);
+    font-size: var(--text-label);
+    font-weight: 420;
+    min-height: var(--control);
+    height: var(--control);
+  }
+  .app .modal-overlay .modal .modal-fields textarea:not([type=checkbox]) {
+    height: clamp(6rem,16dvh,11rem);
+    min-height: 6rem;
+    resize: vertical;
+    line-height: 1.7;
+  }
+  .app .modal-overlay .modal[data-record="log"] .modal-fields textarea:not([type=checkbox]) {
+    height: clamp(8rem,24dvh,16rem);
+  }
+  .app .modal-overlay .modal .modal-fields :is(input,select,textarea):not([type=checkbox]):focus,
+  .app .content .tasks-section :is(.task-entry,.task-inline-form) input:focus {
+    border-color: var(--desk-key);
+    outline: none;
+    box-shadow: 0 0 0 var(--space-3xs) var(--color-focus-halo);
+  }
+  .app .modal .contact-editor { border-color: var(--line); }
+  .app .modal .modal-footer { padding-block: var(--space-md); gap: var(--space-xs); }
+  .app :is(.modal-footer,.task-edit-actions) .btn {
+    height: var(--control);
+  }
+}
+
+
+/* Leave room for the focused field when a laptop window is short. */
+@media (min-width:961px) and (max-height:760px) {
+  .app .content[data-page] .page-heading, .app[data-winter] .content[data-page] .page-heading {
+    min-height: 4.75rem;
+    margin-bottom: var(--space-md);
+    padding-block: var(--space-md);
+  }
+  .app .modal-overlay { padding-block: var(--space-sm); }
+  .app .modal-overlay .modal { max-height: calc(100dvh - 2 * var(--space-sm)); }
+  .app .modal-overlay .modal .modal-head { min-height: 3.75rem; padding-block: var(--space-xs); }
+  .app .modal-overlay .modal .modal-fields { gap: var(--space-md); padding-block: var(--space-md); }
+  .app .modal .modal-footer { padding-block: var(--space-sm); }
+  .app .drawer .detail-header, .app .drawer .project-detail-section { padding-block: var(--space-md); }
+  .app .drawer .project-detail-top { margin-bottom: var(--space-xs); }
+}
+@media (min-width:961px) and (max-width:1100px) {
+  .app .sidebar nav { gap: var(--space-md); }
+  .app .sidebar .brand { margin-right: var(--space-xs); }
+}
