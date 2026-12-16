@@ -231,7 +231,6 @@
   }
   .app .shortcut + .shortcut { box-shadow: inset 0 var(--rule-hair) var(--line); }
   .app .shortcut b, .app .shortcut strong { font-size: 1rem; }
-  .app .shortcut:hover b { color: var(--desk-key); }
   .app .shortcut small { font-size: var(--caption); }
   .app .summary-band .results { padding-left: var(--space-lg); }
   .app .summary-band .pipeline { padding-right: var(--space-lg); }

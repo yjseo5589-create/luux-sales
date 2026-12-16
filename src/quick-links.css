@@ -38,9 +38,9 @@
   color: var(--muted);
   pointer-events: none;
 }
-.app .shortcut:is(:focus-visible,:active) .mark { color: var(--accent); }
+.app .shortcut:is(:focus-visible,:active) :is(b,strong,.mark) { color: var(--accent); }
 @media (hover: hover) {
-  .app .shortcut:hover .mark { color: var(--accent); }
+  .app .shortcut:hover :is(b,strong,.mark) { color: var(--accent); }
 }
 @media (min-width: 761px) and (max-width: 1060px) {
   .shortcut { min-height: 94px; padding-block: var(--space-md); }
@@ -66,5 +66,5 @@
   .shortcut b, .shortcut strong { font-size: var(--text-label); }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .shortcut .mark { transition: color var(--dur-short) var(--ease-out); }
+  .shortcut :is(b,strong,.mark) { transition: color var(--dur-short) var(--ease-out); }
 }
