@@ -1,139 +1,166 @@
 {
-  "updated": "2026-12-22T07:10:24+09:00",
+  "updated": "2026-12-23T07:01:59+09:00",
   "stories": [
     {
-      "title": "디스플레이스, 옥외 광고 화면 200만 개 AI 에이전트로 판매 개방",
-      "date": "2026-12-21T10:16:46+09:00",
-      "source": "AI 매터스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rVGVFaE8tTmM1VTV0WUh2NFlfVGNXRmtyUlJlNmRnMXdjRFNiR2NXQjlGdGcwREZlZEs3bFRYVi1PemdXVkMwZWxYZGMtaHNtTVc0bA?oc=5",
-      "sector": "옥외광고",
-      "topic": "기술·측정",
-      "curated": true
-    },
-    {
-      "title": "건물 외벽에 웬 시력검사표?…안과병원 옥외광고 '눈길'",
-      "date": "2026-12-21T07:30:00+09:00",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51ME5RV1VVSDdnWGJzWnc1Z1dzYlhob19DM0c1SDJKem5aZ0VxdFFhWWxFVmhmbE9ZS1FMeWdQYVk4VGZHOER5NUFGZ2g2MUJ4RWlLWkgxWXUwN1RVRlFWV9IBeEFVX3lxTE83X2YtMHZ4SUJVLUJwcjR4OHhNemNwcGs0c09veldqVy0yTWJaemFHMTFkd3JkcUttWTBXV3Y5d2dCd1ZuUllsWTM1TzZ6X3NsUG1vT053cms3NmFuZHFrYkktbms0U0RxZUlGXzBiUWU3RUx3MmFBbQ?oc=5",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
-      "curated": true
-    },
-    {
-      "title": "영어 공부 검색이 37% 오르는 새해, 말해보카는 어디에 광고했을까",
-      "date": "2026-12-21T16:14:13+09:00",
-      "source": "아이보스",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UWTZINExkNVVBYTd0THRHTk1hTEIxbVBmS2gzSENSVkpSYkJQdnlkTWpIQjlNRDZ2S0FJdHdzX25BVTNtUGZBbGpLSzZEcjA?oc=5",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
-      "curated": true
-    },
-    {
-      "title": "온라인 광고는 화면까지 골라 사는데, 옥외광고는 왜 아직 패키지로 살까?",
-      "date": "2026-12-21T10:00:00+09:00",
-      "source": "오픈애즈",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ2tHVFprUGlwdV9vMW1fZXhFSTUteTRGOGdsYjNHV0NBcEpUdnNUNlBybGdlLWZyck9vbmpOaV9tc2N1QThLdGd4d1psV2FqRkl0TVk0aXo0VTBIYVE2QmRhdGNRWG1zOTdQWHJB?oc=5",
-      "sector": "옥외광고",
-      "topic": "기술·측정",
-      "curated": true
-    },
-    {
-      "title": "[해외 크리에이티브] 결정적인 순간에 멈춘 이야기, 시테오는 무엇을 말하고 싶었을까?",
-      "date": "2026-12-22T00:00:00+09:00",
+      "title": "한국옥외광고센터, 3년간의 옥외광고 효과지표 표준화 성과 공개",
       "source": "매드타임스",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30130",
+      "date": "2026-12-22T18:38:31+09:00",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30162",
+      "sector": "옥외광고",
+      "topic": "기술·측정",
+      "curated": true
+    },
+    {
+      "title": "현대차 울산공장, 물류타워 외벽에 미디어파사드 구축",
+      "source": "연합뉴스",
+      "date": "2026-12-22T17:00:02+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261222055600057",
+      "sector": "옥외광고",
+      "topic": "매체 동향",
+      "curated": true
+    },
+    {
+      "title": "관악구의회 곽광자 의원, 옥외광고물 게시시설 위탁 연장 제한 장기화·독점 방지 근거 마련",
+      "source": "관악신문",
+      "date": "2026-12-22T17:54:57+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrZjh5RTlneUJyMmJCMXBnbHlMYW5Sa2Jad0hYeWg5b3hfMVJfUm4yR1dZcDdUZ1JJdFAxQ0xSdWE0Z1NTZlRzOW9EN1ZTdFo1Y1RaYjI1WVJwb2tQVVBvU3B2OHg1ZHBlR3c?oc=5",
+      "sector": "옥외광고",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "\"옥외광고는 AI가 흉내 낼 수 없는 유일한 매체\"… '브랜드 필연성'과 '단순함'으로 승부하다",
+      "source": "브랜드브리프",
+      "date": "2026-12-22T08:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4QnNNQ0dXSFQ0d1FIb1c4N1RkRm8wZHJ5N0d2V0ozc0FTajByQzhqMnY1NXpneEZOM3hxMW9BdVRjblUzVk52eDI5TTBKc1JMMFdHZk5Sckd3TTFkSGxqUER4NGM3bFJoUjJBQ3JvSHgyZGEwWFVSUFlpQ0oxZw?oc=5",
       "sector": "옥외광고",
       "topic": "집행 사례",
       "curated": true
     },
     {
-      "title": "“성수동에 팝업 열면 성공?”... K뷰티 팝업스토어 열풍의 이면 [최기자의 뷰티 인사이드]",
-      "date": "2026-12-21T16:42:25+09:00",
-      "source": "시장경제신문",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EVTBweDMzUm5UdkstWWlyOWZBaU44RUl4S3ZXMVQ2blgxUnR5TjNKWE5IS1hqZVFtZGQzdk9hM18xNGhuc3dVdVB3RkZhN216QmtOY2dhVnFMMEk0blZieXhWWDhEcy1NVkhpaEROMzQ?oc=5",
+      "title": "“스키즈, 팬덤 파워도 역대급”…결성 9주년 기념 합정역 달군다",
+      "source": "매일경제",
+      "date": "2026-12-22T08:45:28+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4yT3dIa01wdHBpUC1pNUd3N0pDZmVQZ1h6cDZhcmxJZ2xXZmZ1Wl9zYy1nM0VFR042TWs3d2R6a2ZGWlNtcVE?oc=5",
+      "sector": "옥외광고",
+      "topic": "집행 사례",
+      "curated": true
+    },
+    {
+      "title": "SNS 이용 국내 청소년 10명 중 9명 \"SNS, 숏폼보는데 써요\"",
+      "source": "머니투데이",
+      "date": "2026-12-22T17:31:46+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vUGI1SDRVSWc4eDNTMkJNejRaa0pZZThmM2UzazlFVWp6dDVmT0pibDRTZGpCZk1QSE14OFRIRXg4SjBhRllVLXpIcHpwQUR1bS1lQmZobEJlVHNsMmhGTjJqZDREN2PSAWxBVV95cUxPbjhBOXhJRm9oMDdfWnAyZW11S0ZRMWJ6YW8zQkM4ZG12ZDVDeW8zamdBVndRMVphOERHZi04WGQ1Mk4tS0VxVVQzN1hMUUdnZ1FadDl3UmNUVnFUSm5WcUxvV3o3Zk5fNEloTkw?oc=5",
+      "sector": "광고·마케팅",
+      "topic": "미디어 이용",
+      "curated": true
+    },
+    {
+      "title": "내년엔 AI가 생필품 대신 산다...광고 시장도 재편",
+      "source": "지디넷코리아",
+      "date": "2026-12-22T09:35:14+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CaEFuenJ3ejhWMENCbXZweWJ6UENMallhZTd1VUFwU25FMjluNU1GTFNaRS15ZnBwYUkzVWVYTXlTM1BNanBCNWdUMlpkU1c0eDR5RHN3?oc=5",
       "sector": "광고·마케팅",
       "topic": "전략 분석",
       "curated": true
     },
     {
-      "title": "2027년 소셜미디어, 소비자는 더 인간적인 브랜드를 원한다",
-      "date": "2026-12-22T00:00:00+09:00",
-      "source": "매드타임스",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30152",
-      "sector": "광고·마케팅",
-      "topic": "소비자 행동",
-      "curated": true
-    },
-    {
-      "title": "패션 플랫폼, 크리에이터 커머스 1000억원 시대…“콘텐츠가 매출이 된다”",
-      "date": "2026-12-21T16:00:00+09:00",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261221000269",
-      "sector": "광고·마케팅",
-      "topic": "효과·측정",
-      "curated": true
-    },
-    {
-      "title": "서울 밖 호텔 예약 88% 증가…트립닷컴 한국 관광 캠페인 성과 공개",
-      "date": "2026-12-21T11:02:36+09:00",
-      "source": "뉴스탭",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuLUNNYmR6TWtkNHZZbERjNWM5RmFYdjRDd0k3NFJyMWlCRnk2WElsZUhfQk5nclRmYU1NY1NuQ1pUSVZhQURsN2NmTXVwMFlZdGE2cEZYWS1IaWpodDh2SXJPZEtQem9Rc1RpRQ?oc=5",
-      "sector": "광고·마케팅",
-      "topic": "효과·측정",
-      "curated": true
-    },
-    {
-      "title": "“고물가 속 식품 지출 줄이고 생활용품과 퍼스널케어 소비는 늘어” 월드패널 바이 뉴머레이터, 2026년 국내 일용소비재 시장 트렌드 발표",
-      "date": "2026-12-21T09:08:51+09:00",
-      "source": "매드타임스",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30149",
-      "sector": "광고·마케팅",
-      "topic": "소비자 행동",
-      "curated": true
-    },
-    {
-      "title": "이마트, 설 선물 세트 100여종 예약 판매…앱 주문 후 고향 수령",
-      "date": "2026-12-22T06:00:00+09:00",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221146000030",
-      "sector": "유통·이커머스",
-      "topic": "사전예약",
-      "curated": true
-    },
-    {
-      "title": "‘듀오링고’ 팝업스토어 오픈",
-      "date": "2026-12-22T00:30:00+09:00",
-      "source": "동아일보",
-      "url": "https://www.donga.com/news/Economy/article/all/20261221/135241883/2",
-      "sector": "유통·이커머스",
-      "topic": "팝업·체험",
-      "curated": true
-    },
-    {
-      "title": "'빠른 배송'에 포인트 적립까지 얹는다…새벽잠 줄이는 네이버의 반격",
-      "date": "2026-12-22T06:00:08+09:00",
+      "title": "\"붐은 온다\"더니 진짜 터졌네…폐점 직전 매장까지 살렸다 [트렌드+]",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612212290g",
+      "date": "2026-12-22T21:03:27+09:00",
+      "url": "https://www.hankyung.com/article/202612224968g",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "마고푸드랩, ‘마고 디저트 노트 2027’ 발표… 카페 쇼케이스 11가지 흐름",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T09:00:00+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050059&sourceType=rss",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "bhc, 2026년 판매 데이터로 본 치킨 소비 트렌드 공개",
+      "source": "스페셜타임스",
+      "date": "2026-12-21T10:36:58+09:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSmdLU0Y0WlpGU1lCU2pNQWZ4NThQOG5odFA2Sks5MThCTFBQWXFlLWJIRU50Qmd4cFdJS1ZlNUIzdkdRSkVONlJNTVYzcjRlekJsNjhzcXVkZWpIUjN6bF9FUTNZbG1Rdl9CQkNYaTdUUQ?oc=5",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "이마트, 창립 33주년 2차 할인전…한우·모둠회·완구 특가",
+      "source": "연합뉴스",
+      "date": "2026-12-23T06:00:01+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261222171200030",
+      "sector": "유통·이커머스",
+      "topic": "기념일",
+      "curated": true
+    },
+    {
+      "title": "롯데프리미엄아울렛 의왕점에 OPS 브랜드 ‘마크오프’ 론칭",
+      "source": "동아일보",
+      "date": "2026-12-23T04:30:00+09:00",
+      "url": "https://www.donga.com/news/Economy/article/all/20261222/135241115/2",
+      "sector": "유통·이커머스",
+      "topic": "신규 오픈",
+      "curated": true
+    },
+    {
+      "title": "세븐일레븐, 디저트 '딸기머랭롤' 30일 정식 출시",
+      "source": "연합뉴스",
+      "date": "2026-12-22T09:48:48+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81U2pPbzZ6VFFhdFBiaDdpSi14X09wa2tLSWRTa1ZGdkdYalE0emxwQmw1TzFpUzZGNmJma0wtaHZUVnhacEtpVHV4eTlibmc2Nmt3Um5rUEhUbTjSAWBBVV95cUxNYk92Tk9HcEQyUTgwWGZPSXFpRWZqNlRDVm5PMlFGalZlRjZ5UHNlTFM5alp6WFRCMTQycXlNRXdTNFlJd2NHTnhLT1JWTmtoRXVoR19QaU9fNXoxQ0s5Wkg?oc=5",
       "sector": "유통·이커머스",
       "topic": "신제품·서비스",
       "curated": true
     },
     {
-      "title": "쿠팡, 크리스마스 기획전…32만여개 상품 최대 50% 할인",
-      "date": "2026-12-21T12:41:09+09:00",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SV2kxdml4ZFJlclJ0VFllLXBMczNmRUtwcGRtZ3ZudGVldldRejA3ZWwyU0Z3c0JIWVRPZ0QyZWNHclhaVzFXMWNjWTZhaGtHeXJBYWRpVXp3NzjSAWBBVV95cUxPZEU2WUVxN3loZDlfVDhveWNxbnRMTEF3aXlyaE44LVJWMzZkcWl1aURsSWtlS3Z5ODJ0MTU0UlQ2dDRXTEJvSms3RGlYVjRHcF9ObnZHekJwZ3UtcXFrZV8?oc=5",
+      "title": "CJ온스타일, 폴더블폰 특화 ‘듀얼 스크린 쇼핑’ 첫선",
+      "source": "어패럴뉴스",
+      "date": "2026-12-22T16:54:07+09:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xc1pXeEVNd2tId29WSDN1LTcxMWZRSVFDMm1jbklIQ0Y2ay1hbXZSTGozcmtITDJrUlhMaUJibkhUSkJ4alVXdXpITzhSc1F1dmVwRVdXRFNSX19ibHVHNHI2a2RicWlObXZia20zazhrZ2Rnc1E?oc=5",
       "sector": "유통·이커머스",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "신세계백화점, 강남점서 AI 반려로봇 팝업스토어 운영",
+      "source": "BBS 불교방송",
+      "date": "2026-12-22T16:26:48+09:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UYXZrWWc3OTN3VHktQnFVdnJBbHpUTnBDdE1VQ2tzV3VvT011cGJyY1A2ci1zamhuaElhazluSU5FWVRKNkFRMno2dVJCU1hnaWdCYXlTT3c0ZV9Pc3VDWVBydkhTY1R1MWRZ?oc=5",
+      "sector": "유통·이커머스",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
+      "title": "롯데칠성음료, 하정우·세븐일레븐과 협업 샴페인 출시…아트와인 확대",
+      "source": "스마트경제",
+      "date": "2026-12-22T09:54:13+09:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93VlZyMzJkX3p5MGZJT3l0Z1RkWk5YLVM0a1NlNUhEUmlDVV9XSmg4N2puSWtoZFp2Rm5MMFc2OHJRTmlUaUx4U3VvM0ljNE5VaHVMVFl6Z29uNldRakJBbTlPRndNSUdJQm5fYnBYRVU?oc=5",
+      "sector": "식음료",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "동서식품 ‘카누 바리스타’, 머신 신제품 이어 시즌 한정판 캡슐 선보여",
+      "source": "에너지경제신문",
+      "date": "2026-12-22T16:58:23+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xU3JZdlVUMkQxY3FsMnl0YnpaSFNRQVM5VG15S0wyV2JDbVpGYUVHdVdtV29GYmpGR0FibFFMQ1lyNjBFcWtzWEFKUE5ESXJpbHgxTzBBWHNxdE0?oc=5",
+      "sector": "식음료",
       "topic": "시즌·프로모션",
       "curated": true
     },
     {
-      "title": "[전남광주소식] 롯데백화점, 크리스마스 케이크·디저트 팝업",
-      "date": "2026-12-21T13:31:35+09:00",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221084900054",
-      "sector": "유통·이커머스",
-      "topic": "팝업·체험",
+      "title": "크라운제과, 빅콘·키커바에 레드벨벳 입혔다…겨울 한정판 2종 출시",
+      "source": "스마트경제",
+      "date": "2026-12-22T15:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lbWM3UlpWMGpZbU5udzJONUs1LUtsSHVYTWxLQmt0RE5HNmFWTjRvcEM2Ymphc3EwN1lkVk9IUEZ6QUxQazJxeXUtQVRVYmNMNHp1Z1ZhdGJrd3VBeU1aZ01RU1lWdUhRd2hEMDR6SjI?oc=5",
+      "sector": "식음료",
+      "topic": "시즌·프로모션",
       "curated": true
     },
     {
@@ -146,38 +173,29 @@
       "curated": true
     },
     {
-      "title": "옥된장, 신메뉴 ‘동인동 매운소갈비찜’ 출시… 김시현 셰프 광고 모델 발탁",
-      "date": "2026-12-21T09:30:03+09:00",
-      "source": "이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSUNyOTM1aklIT21Bd2VZcnQyWVhKMTVMXzB6cFRKVEFsTHBYYUNHZGtMbXZLZjIxcW4xSVNMQVJtZ0pZZ3gxaUF4TkpWMm9SdTRSWW43TWhDOWJPODQzeEFvNE0yZnRQSlA3TmNfMkV3MTZaNTdELWRqOW9Cazg0Tg?oc=5",
+      "title": "명륜진사갈비, 겨울 시즌 한정 신메뉴 ‘단짠데리야끼 닭꼬치’ 출시",
+      "source": "피앤피뉴스",
+      "date": "2026-12-21T13:50:52+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CY0JaUlVDX3A1cGRCeV9razg2MnZUOFdiUWZtazJ2VHV6TFJsR1dJTUs2b3RQSnpOUkVBQnlXY011bE9WWlVTS3UxSUtGOG43ZDlMd1NB0gFWQVVfeXFMTUJjQlpSVUNfcDVwZEJ5X2trODYydlQ4V2JRZm1rMnZUdXpMUmxHV0lNSzZvdFBKek5SRUFCeVdjTXVsT1ZaVVNLdTFJS0Y4bjdkOUx3U0E?oc=5",
       "sector": "식음료",
       "topic": "신제품·서비스",
       "curated": true
     },
     {
-      "title": "공차코리아, ‘윈터 스페셜 티’ 출시…오미자·배·꿀 조합으로 겨울 입맛 공략",
-      "date": "2026-12-21T13:20:27+09:00",
-      "source": "푸드투데이",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VQXA3bTBSQXVwbFd6RFpSTXNJSmFnVE5Ka0VsNjJrcDdmWVVZQnh2VXZXNndjVGg2TFU3RkFBcmd1U0dxbEU3RWhvWE5VMmN5OU16Z2M1bG52YkpBZ3BScGJ1UjQxdw?oc=5",
-      "sector": "식음료",
-      "topic": "시즌·프로모션",
+      "title": "브이파이브게임즈, 모바일 MMORPG ‘드로이얀M’ 사전예약",
+      "source": "디지털데일리",
+      "date": "2026-12-22T10:55:20+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkYTVMdnpTdHltZmV5SHltV2lfQzhNVWJFd3ZROXhqdnpPZlBnYlNWYUVjUXJoWENjUWpXMWxlazZqLXhrY1BEWDRPQlBUOV9xcmJvYTNDaEItRk94NHlqZGk3THM?oc=5",
+      "sector": "게임·콘텐츠",
+      "topic": "사전예약",
       "curated": true
     },
     {
-      "title": "서울시, 청년 맞춤형 9천900원 한 끼 출시…슬로우캘리와 협업",
-      "url": "https://www.yna.co.kr/view/AKR20261220018200004",
-      "date": "2026-12-20T11:15:01+09:00",
-      "source": "연합뉴스",
-      "sector": "식음료",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "용산역에서 만나는 참깨라면 크리스마스 에디션…오뚜기, 18~25일 팝업 운영",
-      "url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121487",
-      "date": "2026-12-18T11:01:07+09:00",
-      "source": "식품저널",
-      "sector": "식음료",
+      "title": "‘도쿄卍리벤저스’ 팝업스토어 ‘마이키마트’, 서울 흥행 이어 부산 상륙 | 예스24",
+      "source": "채널예스",
+      "date": "2026-12-22T17:25:25+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vMlRRRGJ4NU41M1RXVVAwWjFBUkZ3NG5NV0ViTWUwcWVKX3pCQXZlQlNmR0pUSmxNQ2NWeGFoSWswNkZmZ0NvN09PUE83bzg0S3pEbg?oc=5",
+      "sector": "게임·콘텐츠",
       "topic": "팝업·체험",
       "curated": true
     },
@@ -209,21 +227,21 @@
       "curated": true
     },
     {
-      "title": "치지직 연말 빛낼 역대급 라인업, ‘괴물컵’ 열린다",
-      "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217290",
-      "date": "2026-12-18T11:29:01+09:00",
-      "source": "게임플",
-      "sector": "게임·콘텐츠",
-      "topic": "브랜드·캠페인",
+      "title": "CGV, 창립 30주년 새 비전 선포 “글로벌 몰입형 문화공간 도약”",
+      "source": "메트로신문",
+      "date": "2026-12-21T13:43:13+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ObXdVT2czNEdvaWZsVlBNOHQwV0ZWU21mVS1pUTMyamFaa3J0dHlhQ2JTaGkwTHJOT1dlMVU1MmNNLVdZOHNCV3c5b3dmaDFGRjNjaTR5Y05tNzdIcmtTVw?oc=5",
+      "sector": "문화·엔터",
+      "topic": "기념일",
       "curated": true
     },
     {
-      "title": "\"공약 90% 지켰다\" 카제나 2027 로드맵",
-      "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217320",
-      "date": "2026-12-20T20:06:58+09:00",
-      "source": "게임플",
-      "sector": "게임·콘텐츠",
-      "topic": "신제품·서비스",
+      "title": "안효섭, 내년 1월 서울 팬미팅 '인 오르빗' 개최…23일 티켓 오픈",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ydzlxZVAxdlB1Y245V0EzUWxzdlJBb3BGcGttbWUxMTYtbXJDd2RUUDhxNHgyNy1IZm1yUzVkT2FiMTVHRG9TdlZKRm5SaFhCRDVCeERwSkhHdy1VNVVRNnk4S29OQQ?oc=5",
+      "date": "2026-12-16T09:32:26+09:00",
+      "source": "싱글리스트",
+      "sector": "문화·엔터",
+      "topic": "사전예약",
       "curated": true
     },
     {
@@ -236,39 +254,57 @@
       "curated": true
     },
     {
-      "title": "2027년 새해 광화문광장이 한복 무대로 변신…시민·외국인 관광객 50개 팀 모집",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GRXhIekU2c21memFMeWJ3Rzg1LU5nbEFSQzZxOUltSTBvT1lKYTNOcjEtOHhKZmVOUUZoTlQwTm1ib0NsNlJiejVPcDJkbUFfT0tla2p3?oc=5",
-      "date": "2026-12-18T00:07:25+09:00",
-      "source": "와우투데이",
-      "sector": "문화·엔터",
-      "topic": "광화문 행사",
-      "curated": true
-    },
-    {
-      "title": "[문화 트렌드] 교보문고, 여행서점 ‘오디세이:K’ 오픈… 책과 여행 잇는 복합문화공간 선보여 外",
-      "date": "2026-12-21T14:38:31+09:00",
-      "source": "베이비뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FZF9KY2pCT2gxRlM2SjdIaGt1bXRpR1VOOVFUcDgtX0thMnBseXVMRGVuMUVuenBQQktKMzRGSzJDZFU2TTFNQWJ6RVFONXJnRFVna2RhVF9waU95RTlaaVhGM2IwbFFkTjVkYg?oc=5",
-      "sector": "문화·엔터",
-      "topic": "신규 오픈",
-      "curated": true
-    },
-    {
-      "title": "'사랑은 늘 도망가'로 문 연다…임영웅, '킬링보이스' 예고",
-      "url": "https://www.etnews.com/20261219000010",
-      "date": "2026-12-19T10:06:51+09:00",
-      "source": "전자신문",
+      "title": "제로베이스원, 내년 1월 18일 컴백 확정…미니 7집 '파인 컨트롤' 발매",
+      "source": "Queen 이코노미퀸",
+      "date": "2026-12-21T11:10:18+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3YlhVQzhMNGRvWGN3dFRDenNsa0lSb3NXazVOR2FnR0c1MmQ1cjhnRHZCeFROblpUOFpURFdfVlNQQlJka3NxUnVxUGJTcmRscGJfM0lqaVMwcHJhbGhWNWFOelppU3IxQWc?oc=5",
       "sector": "문화·엔터",
       "topic": "신제품·서비스",
       "curated": true
     },
     {
-      "title": "킥플립, 데뷔 첫 투어 ‘KICK OFF THE WALL’ 서울 공연 선예매 티켓 오픈",
-      "date": "2026-12-22T06:54:00+09:00",
-      "source": "스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzbGF1UHllNE8xZ3RmVVVXRnVoMXktcEdybWNGSVpIb29XWG1ycURCdjJTWWZQTllEUVhmUjNfckRPeUh2Z1g2RE1FZHMtNnU0ZUVOS3BnQ3NsUUtSRUHSAWNBVV95cUxQemVGeGJjczZmLUhhYzRQalhlaFNmeEpSM01UMTU4YmM1N1FuVE56NU5HWFdYM3VUVGhRWjVkQkNwc0oxWXYycTRTNEtrTG9jTU9nd2dzemJuRktGaHktS05hVnM?oc=5",
+      "title": "광화문에서 세계 7개국 맛-멋 ‘글로벌 마켓’",
+      "source": "동아일보",
+      "date": "2026-12-23T04:30:00+09:00",
+      "url": "https://www.donga.com/news/Economy/article/all/20261222/135241964/2",
       "sector": "문화·엔터",
-      "topic": "사전예약",
+      "topic": "광화문 행사",
+      "curated": true
+    },
+    {
+      "title": "\"가디건도 배달한다\"...배민, SPA 브랜드 '제너럴아이디어' 입점",
+      "source": "월요신문",
+      "date": "2026-12-22T10:01:54+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13Z01jYXYyY1E5ak9PQnBDZFFDNGZSTkZiMmVTYng4WlUtWGQ1VkZERU9FSXRYRHFSMWNrdDY1Z01zUFlpUTZ3YWV5dFJ3d3R2N2diQVkzbEhBN1JVOFF0S1ZTdTROQm1iNkE?oc=5",
+      "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "메타펫, AI 인용 콘텐츠 자동화 서비스 ‘머스크 마케팅’ 출시… 멍실장서 광고 없이 MAU 2배 키운 방법론 제품화",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T16:57:53+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050135&sourceType=rss",
+      "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "곰곰톡, 기업형 에이전틱 AI와 실시간 아바타 AI 서비스 론칭",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T11:00:00+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050062&sourceType=rss",
+      "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "리브테크놀로지, 스마트 워크플레이스 솔루션 ‘올플레이스’ 구독형 12월 말 출시… 중소기업까지 문턱 낮춘다",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T17:00:12+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050137&sourceType=rss",
+      "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
       "curated": true
     },
     {
@@ -281,48 +317,39 @@
       "curated": true
     },
     {
-      "title": "카카오·티맵, 안경 속으로…K테크 'AI 글라스 생태계' 넓힌다",
-      "date": "2026-12-21T16:04:14+09:00",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122120361",
-      "sector": "IT·플랫폼",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "구라파랩, 패토리 플랫폼 론칭 기념 ‘크리스마스 바자’",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZRGV5Qm5UYW1rV2pSX1lNRmdNbjRqRVN6OUFmWnZJV1VqS2ZFczEySEZMak9JV1dfWkpyWXQ2WUxHdWdyQmJrRWVqT28wTzB4TkJiUjAtZ3d6ZXBPNVBWRUROQ1hHZlRU?oc=5",
-      "date": "2026-12-17T09:09:00+09:00",
-      "source": "한국섬유신문",
-      "sector": "IT·플랫폼",
-      "topic": "팝업·체험",
-      "curated": true
-    },
-    {
-      "title": "‘AI 비서’ 빅뱅… 한컴도 내달 국내 출시",
-      "url": "https://www.donga.com/news/Physical AI/article/all/20261220/135234115/2",
-      "date": "2026-12-21T00:30:00+09:00",
-      "source": "동아일보",
-      "sector": "IT·플랫폼",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "CJ ONE, 레코드판에 담은 나의 2026년…’ONE말결산’ 진행",
-      "url": "https://cjnews.cj.net/cj-one-%eb%a0%88%ec%bd%94%eb%93%9c%ed%8c%90%ec%97%90-%eb%8b%b4%ec%9d%80-%eb%82%98%ec%9d%98-2026%eb%85%84one%eb%a7%90%ea%b2%b0%ec%82%b0-%ec%a7%84%ed%96%89/?utm_source=rss&utm_medium=rss&utm_campaign=cj-one-%25eb%25a0%2588%25ec%25bd%2594%25eb%2593%259c%25ed%258c%2590%25ec%2597%2590-%25eb%258b%25b4%25ec%259d%2580-%25eb%2582%2598%25ec%259d%2598-2026%25eb%2585%2584one%25eb%25a7%2590%25ea%25b2%25b0%25ec%2582%25b0-%25ec%25a7%2584%25ed%2596%2589",
-      "date": "2026-12-18T08:30:00+09:00",
-      "source": "CJ 뉴스룸",
-      "sector": "IT·플랫폼",
-      "topic": "시즌·프로모션",
-      "curated": true
-    },
-    {
-      "title": "우리카드, 교보SBI저축은행과 제휴 체크카드 출시…생활 업종 1% 캐시백",
-      "date": "2026-12-21T18:10:35+09:00",
-      "source": "포춘코리아",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRVpoZ1VoZ1oxc0JNZENlQkZWYnA0QXNjdlhWSkRGQjlNUXlURlJCZXI4dTN5RkRobS1JMnp1bTlGMEhBUEtNWHhITENQS0dEZmtPb0ltNE5xZlJ2Z2c0SFJ1RlJYeW51cmJESmQ5bVM3d9IBdkFVX3lxTE44UWFZd1ZZVUxpZnpfb19aOXJ0M1RMaGxmTUNwVTEtWnBlRGN6Vm94UGJ2Z2xJeWc2ZVZnLTRTQnJBaHFVZk1CSjBtZXotdVQyMDNhRHA5RWo4d1FseVpMUzVLTUQxOHI4Y3hzaHQ1VjEtVDNMRGc?oc=5",
+      "title": "NH농협은행, 연 2.0% 파킹통장 ‘NH머니플러스박스’ 출시",
+      "source": "m.thepowernews.co.kr",
+      "date": "2026-12-22T15:42:37+09:00",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42TjR2Q1AzUGNmT2ZBUXRfbmRkRTEycWdMTjNYWlRHX0hLNlI0WnBFV1ZZTnBaRFVJeVltS3E4bUxLVlZURzh0ZU9HQ2d2a2xZWWxqRXF2OWE4VFdDQmhnZ01pdHZIMThYbHpLMmxDbDNOcFk0VlBVZHEyTTg4Zw?oc=5",
       "sector": "금융",
       "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "“돌아온 1세대 ETF 운용사”...유리자산운용, 브랜드 재편하며 15년만에 신규 ETF 출시",
+      "source": "매일경제",
+      "date": "2026-12-22T14:04:57+09:00",
+      "url": "https://www.mk.co.kr/news/stock/12240241",
+      "sector": "금융",
+      "topic": "브랜드·캠페인",
+      "curated": true
+    },
+    {
+      "title": "NH농협은행, NH올원뱅크서 실손보험 간편 청구 서비스 출시",
+      "source": "핀포인트뉴스",
+      "date": "2026-12-22T14:13:20+09:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10UHdpTGNGd1pZM2dMek5QOE5VZVVjb1R5d0ttalBESi00V2x4d0w5UThvOTBSckVHeERXa3lYQjBmX0J4Uk80eVJGQU54WGUwbzJjbHBhS2x1eU5pZ3lnd04td3NXOTJjQjNJWXFEVDVMaDjSAXdBVV95cUxNUFVTYUhjNkhqNGRhSHJLa0l6WXVVTmF2QkJnMDBibzk0RnNCaTdCMDFiMjdxN1RhSWVoZ3ZvV29wcjZ2bVZiREhVVVl0RWpmRHk1eHozb3ZIcmJJZmw2ejRock92eXNSbFNDMmQxa2NXUTh3VUI5cw?oc=5",
+      "sector": "금융",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "신한은행, 신진작가 4인 기획전 ‘데드 레터 오피스’ 개최",
+      "source": "이지경제",
+      "date": "2026-12-22T16:30:29+09:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOYXJDWHQySkI4TDZrZDlqbktaWVczaGg4ZnhSTUo0bl9CNEFmU0YxdGtjSGNtZVltNUJ3T25ReHZKZnI0Z09DSnp3TW10aGRjQXpiNzFWYURVUjhJNVFMVW4xbExPaEZkNC1qTmZB?oc=5",
+      "sector": "금융",
+      "topic": "팝업·체험",
       "curated": true
     },
     {
@@ -335,29 +362,11 @@
       "curated": true
     },
     {
-      "title": "[단신]한투증권, 연금저축 투자일임 서비스 출시 外",
-      "date": "2026-12-22T00:30:00+09:00",
-      "source": "동아일보",
-      "url": "https://www.donga.com/news/Economy/article/all/20261221/135241053/2",
-      "sector": "금융",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "네이버페이, 해외 NFC 탭결제 사전 오픈…내년 1분기 정식 출시",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrR3JVam80MXhnd0FqWU1CT08teXNGRW1VNTBBVVVLN0lsOW1qb296QnVpbG9aVHdCWXBfa0lTd3MxRURmQThCbFJ4UzNFZmNtRU1sWWpwQXFsNUdEb2V1eERmeEY?oc=5",
-      "date": "2026-12-17T12:28:31+09:00",
-      "source": "서울경제TV",
-      "sector": "금융",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "“병원 예약부터 간병인 지원까지”…KB국민은행, 시니어 헬스케어 출시",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WNTlnUWxvZlFrNU96SnpBdGVvUXZrNHNGdnhrSTZMOXAzSjBVc01MQ2thZjNLclRYNy1Ndzh6djFINW9HeHBsZkJJckVTRnZvd1hyMmpoTk1QLUVEOF81d1hPUXk3c2VY0gFsQVVfeXFMT20yTndRWmhlSi04Qjh2X2MxUEhnWVFJY3ViMlhRdjIxZHA1b25rWG9XUlZiU0NqcFFlRkFEUENaOUZnanBkallkUEZKUWlHX2lKV2pTWE5BMG9oSDZFMEktbTVKY0hqWm5XX0Fh?oc=5",
-      "date": "2026-12-18T17:30:00+09:00",
-      "source": "더게이트",
-      "sector": "금융",
+      "title": "휴온스엔, ﻿김치 유래 유산균 함유 'K-면역 유산균' 출시",
+      "source": "포인트데일리",
+      "date": "2026-12-22T17:46:59+09:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YVXhIQzNHWGtaSGdBRzFIZno4NmppMkJJbTNrMmJJY2tWYzhRZFNGSUNUQVluWkh3eklQYVEwLW50OXJUYkhJNllZY1RhRTcwRWQwVWhpQUdRSDNRXzVFUWp1UWhrOW1ibGVXSGRsZkPSAXRBVV95cUxOM094dWNxRktROUpyRURsdW1MUTQ2YzNHMlRKeUQ0Mm1qSTJhRkdMZ3hvd0RVMGZ0NGhNWXA4QmNnNEhxRjg4SU1sWlhsdFQtZ283SDllVm9hWlQxUFBJaHpueWpHX3R3ajQ1VEdhT3ZHWlNWOA?oc=5",
+      "sector": "제약·헬스케어",
       "topic": "신제품·서비스",
       "curated": true
     },
@@ -380,29 +389,29 @@
       "curated": true
     },
     {
-      "title": "농심, ‘라이필’ 앞세워 6조 규모 中 이너뷰티 콜라겐 시장 공략",
-      "date": "2026-12-21T10:25:58+09:00",
-      "source": "식품저널",
-      "url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121509",
+      "title": "GNM자연의품격, 맛있는 블루베리맛 ‘어린이 철분제 비타민C 플러스’ 출시",
+      "source": "이넷뉴스",
+      "date": "2026-12-22T08:58:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeUNjUUtTTjM0VVFETEZmWTB4RG9FemFXZ04wSWUwWHJIc25kLUdoZFJVQmlZa242TjAzejhHNGN6VVNtaHNFRFFLMm42Y1BvbEw1bHRsMHJ6VEhxdDNzZ1Jlbk00Q0NFNFBEadIBcEFVX3lxTE4yOU9qTTc4ZTFEU3BGdERYRjdFdFkyaTRuR0xPbXc0WGN3d1JIUTZPOU1YcktsWDFSdk00VloxWGVXTDZORkE2bzJiRmlQelBxTFBETHpRM3NlcUtFZFhaemppMWFfbk9jWVZ6czM3LXQ?oc=5",
       "sector": "제약·헬스케어",
       "topic": "신제품·서비스",
       "curated": true
     },
     {
-      "title": "정관장, 명동에 최대 매장…첫 플래그십 스토어 개점",
-      "url": "https://www.hankyung.com/article/2026121519201",
-      "date": "2026-12-15T17:42:17+09:00",
-      "source": "한국경제",
+      "title": "아이도 잘 먹는 레몬맛 오메가3 젤리…GNM자연의품격, 키즈 전용 신제품 선보여",
+      "source": "뉴스로드",
+      "date": "2026-12-22T09:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fVWx6ZFZtaE04ZGdQRGtLaDE2UmZrYW53bVRRT3BGWmdYSUhOaVFKb3Ytd1IzLWxpZC1OUmJyLUxwU01ScXgzVkN6aEIxMUlvaVJFUHBRekJtS1hNSFNCeXBLT3I2UWppMjBlMtIBb0FVX3lxTE00Vk5kZUJxdF9rSWR2cTNIaVhBUFFDYndqRkF3c0NHcjEzX1VDcTUySnNxSVBUSHdNTFdCb2c2VFB3NFZlVTN4NnZzQVdhX0RaVnZBeUZFZjF4eHZ5aXJPT051eTM4LTg3Y24xTEJSaw?oc=5",
       "sector": "제약·헬스케어",
-      "topic": "팝업·체험",
+      "topic": "신제품·서비스",
       "curated": true
     },
     {
-      "title": "메디아나, 차세대 환자감시장치 ‘M312’ 출시…통합 모니터링 공략",
-      "date": "2026-12-21T08:20:47+09:00",
-      "source": "매일경제",
-      "url": "https://www.mk.co.kr/news/stock/12238893",
-      "sector": "제약·헬스케어",
+      "title": "삼성전자, CES 2027서 3단 입체음향 사운드바 신제품 공개",
+      "source": "삼성전자 뉴스룸",
+      "date": "2026-12-22T17:00:00+09:00",
+      "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-3%eb%8b%a8-%ec%9e%85%ec%b2%b4%ec%9d%8c%ed%96%a5-%ec%82%ac%ec%9a%b4%eb%93%9c%eb%b0%94-%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b3%b5%ea%b0%9c",
+      "sector": "반도체·전자",
       "topic": "신제품·서비스",
       "curated": true
     },
@@ -411,15 +420,6 @@
       "date": "2026-12-21T17:00:00+09:00",
       "source": "삼성전자 뉴스룸",
       "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027-%ec%98%88%ea%b3%a0-%ec%98%81%ec%83%81-%ea%b3%b5%ea%b0%9c",
-      "sector": "반도체·전자",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "아트뮤, 인터랙티브 LED 디스플레이 탑재한 ‘접지형 GaN 멀티 충전기’ 4종 출시",
-      "date": "2026-12-21T11:00:00+09:00",
-      "source": "뉴스와이어",
-      "url": "https://www.newswire.co.kr/newsRead.php?no=1049992&sourceType=rss",
       "sector": "반도체·전자",
       "topic": "신제품·서비스",
       "curated": true
@@ -434,20 +434,38 @@
       "curated": true
     },
     {
-      "title": "\"이름값 제대로 했네\"…LG전자 '국내최초' 야심작, 美CES서 공개",
-      "url": "https://www.hankyung.com/article/202612201044g",
-      "date": "2026-12-20T14:42:10+09:00",
-      "source": "한국경제",
+      "title": "아트뮤, 충전 성능과 사용 편의성 높인 ‘Qi2 25W 3in1 무선 충전기’ 2종 출시",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T09:00:00+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1049995&sourceType=rss",
       "sector": "반도체·전자",
       "topic": "신제품·서비스",
       "curated": true
     },
     {
-      "title": "아트뮤, 인텔 인증 80Gbps 썬더볼트5 도킹스테이션 출시",
-      "date": "2026-12-21T10:38:53+09:00",
+      "title": "아트뮤, 인터랙티브 LED 디스플레이 탑재한 ‘접지형 GaN 멀티 충전기’ 4종 출시",
+      "date": "2026-12-21T11:00:00+09:00",
       "source": "뉴스와이어",
-      "url": "https://www.newswire.co.kr/newsRead.php?no=1049991&sourceType=rss",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1049992&sourceType=rss",
       "sector": "반도체·전자",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "기아, 적재공간 키운 ′PV5 카고 하이루프′ 출시",
+      "source": "메가경제",
+      "date": "2026-12-22T15:10:11+09:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DN0N0SFlmem1VbE9kVjNwSlR4UWdFbm9GNFY0VDFJYWdpQjVMMmdTcElJR01PNHJfa1FFTkIxZFlkX1Vsb2ZvamZPdUttWjduNk12TnJhNjBKZHZaVS1rOTRkN3V1V2FmWWZBemtqZHo4Z9IBckFVX3lxTE5DN0N0SFlmem1VbE9kVjNwSlR4UWdFbm9GNFY0VDFJYWdpQjVMMmdTcElJR01PNHJfa1FFTkIxZFlkX1Vsb2ZvamZPdUttWjduNk12TnJhNjBKZHZaVS1rOTRkN3V1V2FmWWZBemtqZHo4Zw?oc=5",
+      "sector": "자동차·모빌리티",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "티맵, 다타랩과 신차 장기렌트 견적 비교 서비스 출시",
+      "source": "Chosunbiz",
+      "date": "2026-12-22T10:17:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3dNc1RPSzM1X3hPOHFfdEVnV3RwVXVoYW1KeFFHYzNsVG94VnFKZlBjOFFCQjRUdkplQ0ZUamdTeVc4aHpUS2g0Q1NydUZSQ3lDNlV5YWlVSFYwX0d1R2E0S0VKX2tQV1k1aFJHWlhjUURmLUU3Uk0tX2l4V1JrRFNR0gGWAUFVX3lxTE94U29uUUh6ZGdxS0U0X2tPMjN6dmlIaXp4czNESWhVbmtyUzFNeHJpRk1pTnpnYXNMSGJQVUx2cFN6U195bGplNmowVkhqMkxiZEY2bVdkemN4UW01UjZkbWRyYk1ONU13WWt0d3BLZWMwR2M0TDEzUVhwZ0FWMWppdjN3RmNMbE1tc2xjM0F6QmpBdXFydw?oc=5",
+      "sector": "자동차·모빌리티",
       "topic": "신제품·서비스",
       "curated": true
     },
@@ -456,15 +474,6 @@
       "date": "2026-12-21T17:59:31+09:00",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/2026122136841",
-      "sector": "자동차·모빌리티",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
-      "url": "https://www.yna.co.kr/view/AKR20261220017700003",
-      "date": "2026-12-20T09:52:05+09:00",
-      "source": "연합뉴스",
       "sector": "자동차·모빌리티",
       "topic": "신제품·서비스",
       "curated": true
@@ -488,12 +497,21 @@
       "curated": true
     },
     {
-      "title": "[수입차 Pick] BYD 하남, 지커 부산…연말 맞이 팝업스토어 운영",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RM3NXSDJ3aG92T1YyZk9kd1JzOEU0YUZHeW9Jb3E4T1Vaa0pDX0NndHloZHNXblFMR2ZDVEUzYi0zUnRrUmp6MXZQWkY2SjlXdnU3RUYtTjRiRTN6YW56ZWFkVlhicmJha1lV?oc=5",
-      "date": "2026-12-19T06:00:00+09:00",
-      "source": "라이센스뉴스",
-      "sector": "자동차·모빌리티",
-      "topic": "팝업·체험",
+      "title": "한화리조트 거제, 다이브 오픈…켄싱턴, 홀리데이 다이닝 기획전",
+      "source": "싱글리스트",
+      "date": "2026-12-22T23:25:26+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVVFhIM3l6NVIwaUN0RElOQ3I2dzJOdUhxNVZva3JxcUpFamdVYkY4NE1UeURIMjk3UFVNOWZvMTRrSnMxTmpVcVBZbDNSOS1oOGhxSzlkNWVZSXBUYXEyYllnUUlaQQ?oc=5",
+      "sector": "여행·레저",
+      "topic": "신규 오픈",
+      "curated": true
+    },
+    {
+      "title": "올해의 마지막 날은 호텔에서 보낼까? 호텔가에서 준비한 연말 프로모션",
+      "source": "신세계 뉴스룸",
+      "date": "2026-12-22T09:51:40+09:00",
+      "url": "https://www.shinsegaegroupnewsroom.com/josun-hotels-and-resorts-year-end-promotion-4/",
+      "sector": "여행·레저",
+      "topic": "시즌·프로모션",
       "curated": true
     },
     {
@@ -524,21 +542,39 @@
       "curated": true
     },
     {
-      "title": "트리니티항공, 부산~도쿄 하네다 신규 취항…영남권 일본 하늘길 확대",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3VwcXh2cnczVVJ5LVh2QzYycmQ4akhxM2FxMjlJZmFlMEhvYmIzOU1jWmNhQ1ZzTmJyeC1tbEk5WmFsVnlIb2pHa0dJNXd0czA0VHV4R3Jid1JmWUVlaHBoR0E4WWpXWXppTGVkV1FrOGtNdzVtSUZCNmpMMXpjaTBsckVxbFNkYlR3ZQ?oc=5",
-      "date": "2026-12-20T13:24:23+09:00",
-      "source": "뷰티트래블뉴스",
-      "sector": "여행·레저",
+      "title": "이정재, 화장품 브랜드 론칭",
+      "source": "bnt뉴스",
+      "date": "2026-12-22T07:29:29+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UNkp3NnVTQkZrclB4eUMwVnlxOGFkMEpFOWd6OXZNbjlfaTBNM2ZNWGtTTG44RVprMFZKeGRmNnFMNkJhN1BzSFRIRVowMW42QXE1ZlJLOThOU2NCWE9jZERqSHQ?oc=5",
+      "sector": "뷰티·패션",
       "topic": "신제품·서비스",
       "curated": true
     },
     {
-      "title": "블룸비스타호텔, 크리스마스 마술쇼·다이닝 프로모션",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01SDlzWHZ0OGVBTld2ZzhfNjBNX1d3eFRodE9ZZUdhUFNIWldSdGtHZlhUdEVTd0xhaHd0RGdlVGRqNDRPLVp0Z3RxSW43TnhIUWdYczZ1MWNjOWplLUtYTXRsV29vTjNnNkx0aw?oc=5",
-      "date": "2026-12-13T02:20:05+09:00",
-      "source": "ER 이코노믹리뷰",
-      "sector": "여행·레저",
-      "topic": "시즌·프로모션",
+      "title": "에이피알, CES 2027서 미용 의료기기 '맥스트리' 첫 공개",
+      "source": "어패럴뉴스",
+      "date": "2026-12-22T09:31:20+09:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFdWR0tjMm1fQ0Z0RFRFbWZGY0F0eDE1RmZ4bThPaWxVSjQ5RkZrOU82RjJ1ZVlISVBTb2hoRWY5eG9VQi1wQWJqVDVKZGJUbXM4Y1JKR1JXY0ZlZGRUNjNYd3dVd0dnTjNqYWFTeURCNDVDWmdnMlFOLVZWNDNSQm5qbVJ2NFBIY3I1UUhPWEM1a3lMbXVhOEpKdTJMQQ?oc=5",
+      "sector": "뷰티·패션",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "노이스(NOICE), 현대백화점 판교점서 겨울 팝업스토어 오픈",
+      "source": "바끄로뉴스",
+      "date": "2026-12-22T10:50:28+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DZzBsS2piNlQtOHE0NGFjcFU5UUtvLWxoWjFvV1M3V0dtVW1NYjNCM1FlbjJ1Rk1veWdyUlJYOGVsWUVJZTFRVWZLQ2RtN1JrRUpoWXpEVloyVWwxZ283RkM4VjJuTE0?oc=5",
+      "sector": "뷰티·패션",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
+      "title": "뉴브, 현대百 목동점서 서울 첫 팝업스토어 운영",
+      "source": "서울경제TV",
+      "date": "2026-12-22T09:00:08+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QSnltcmRCWnBNandQVWoxOHhRWDhhaHV6eVlOSXJ5Q1lFU29ueHdZdUZ0STh2LU1jVE05NHJPVHo5WVpKeGNxUXNhc0hMbDlTNlh6TVRxaGxfSTh4U3V5MnMyWUY?oc=5",
+      "sector": "뷰티·패션",
+      "topic": "팝업·체험",
       "curated": true
     },
     {
@@ -546,42 +582,6 @@
       "date": "2026-12-21T10:56:28+09:00",
       "source": "뉴스탭",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ycWNtQXZQY1pLbzNlamVkSW1HMjN0SjZ4djhOX25aazMzQy1lbHNvMHFhV19kSGRCcURYYjZOcXNxeUE5TWZoeTdoQmZQMGhrME1kc1RMTW54YkdyUlRaQ0ljZnQxYjRKYmtreQ?oc=5",
-      "sector": "뷰티·패션",
-      "topic": "팝업·체험",
-      "curated": true
-    },
-    {
-      "title": "믹순, 엔하이픈과 신규 캠페인…성분 중심 마케팅 강화",
-      "date": "2026-12-21T10:38:04+09:00",
-      "source": "매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xTlhEUnIwd1hkZ0tDMV81UHhiU0VMTW9VampUTGM1ZUFXMV96b2hORVZsRVFKRW9FNm43ZUQxV3czRW14aDkySzRTS2lOZTdqN1llU1NrZ3FlNGc2eFAxTGhrN3Y?oc=5",
-      "sector": "뷰티·패션",
-      "topic": "브랜드·캠페인",
-      "curated": true
-    },
-    {
-      "title": "BYC, 크리스마스 '레드 홀리데이' 에디션 출시",
-      "date": "2026-12-21T08:27:00+09:00",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TUczdGhPcGxtaDBySGdpc2syR3lNUkgxQTlzU3BnYzQxenFXaUlBX3VsOEk0TkxDOXNMdm9MUTNpelpiS01sSUR0VXNvS2d4ZkV2ZklNcFctcnZZ?oc=5",
-      "sector": "뷰티·패션",
-      "topic": "시즌·프로모션",
-      "curated": true
-    },
-    {
-      "title": "세화피앤씨, 리센느 향수 팝업스토어 성수동서 27일까지",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGN1VtUXNYSVlxWGgtNzg5N2phaGZoV2Z0UHdjWTFtMUNwUHc2MmxOUW85bXhLaHk2V2lnZ05DcVRZeUIwN3ZuZzllN1lleTdoT0RKTWJPeUlEYnFJcEtKbG5hTWxxWFFheW5aVmlPc9IBb0FVX3lxTFBGN1VtUXNYSVlxWGgtNzg5N2phaGZoV2Z0UHdjWTFtMUNwUHc2MmxOUW85bXhLaHk2V2lnZ05DcVRZeUIwN3ZuZzllN1lleTdoT0RKTWJPeUlEYnFJcEtKbG5hTWxxWFFheW5aVmlPcw?oc=5",
-      "date": "2026-12-18T15:46:04+09:00",
-      "source": "한스경제",
-      "sector": "뷰티·패션",
-      "topic": "팝업·체험",
-      "curated": true
-    },
-    {
-      "title": "'파란 팩' 피더린, 성수동 약국에 첫 팝업스토어",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54bnFocERzalZyVENBTnBfRVp5ZkRVY1RnbkFzSWVRblVRRnQxVWtHeDMwSmRlTjczOTBZTHJtMFlQWGxfemd3QWdKTEhoajlOUkVZMTdR?oc=5",
-      "date": "2026-12-18T16:10:18+09:00",
-      "source": "데일리팜",
       "sector": "뷰티·패션",
       "topic": "팝업·체험",
       "curated": true
@@ -677,6 +677,15 @@
       "curated": true
     },
     {
+      "title": "퓨트로닉, CES 2027서 휴머노이드 로봇용 액추에이터 최초 공개",
+      "source": "IT타임스",
+      "date": "2026-12-23T00:27:58+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzMjVLZWM3d29vX2hFRkh5OEU5cXlCZTN3czVaNi1XMkxMaHd2YmNRQ2ZYUTVvR0xtUDVKTjE0VzBGYWNwVHdvVlRReG00YmRFTHNCdF9tUUg4cVF0V1NGRm9hYnNjbElo?oc=5",
+      "sector": "로봇·기계장비",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
       "title": "물류 진출하는 아틀라스… 기아, 내달 CES서 공개",
       "date": "2026-12-22T00:30:00+09:00",
       "source": "동아일보",
@@ -713,6 +722,15 @@
       "curated": true
     },
     {
+      "title": "대치명인학원, 초·중등 시장 진출… '명인엠플러스학원' 론칭",
+      "source": "한국강사신문",
+      "date": "2026-12-22T14:22:01+09:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPYTlKb3ZFbnFZNk1jWVhqRzM0aWhlRUhXNEJ3OEdTbENRN1hGamJkNWZYNlR5N3RvaTVnMTR0UnA5d0RmZjhRV3Y2ZGJfR212SmxUaU5vdERwMm1pUmJsTVluT1VKM1o2N3ZqR3BVd2Y?oc=5",
+      "sector": "교육",
+      "topic": "신규 오픈",
+      "curated": true
+    },
+    {
       "title": "작가의탄생, ‘그림책 만들기 스케치북’ 출시",
       "url": "https://www.newswire.co.kr/newsRead.php?no=1049874&sourceType=rss",
       "date": "2026-12-18T13:39:20+09:00",
@@ -727,6 +745,24 @@
       "date": "2026-12-17T09:00:00+09:00",
       "source": "뉴스와이어",
       "sector": "교육",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "시몬스, 쿠션형 침대 프레임 '세딜' 출시…가죽 마감·저상 설계",
+      "source": "연합뉴스",
+      "date": "2026-12-22T14:38:50+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261222115700030",
+      "sector": "가구·생활용품",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "라이온코리아, ‘비트 몬스터 표백 부스터 캡슐’ 출시… 세분화된 세탁 고민 대응",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T09:00:00+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050043&sourceType=rss",
+      "sector": "가구·생활용품",
       "topic": "신제품·서비스",
       "curated": true
     },
@@ -749,15 +785,6 @@
       "curated": true
     },
     {
-      "title": "슬렙트, 롯데백화점 평촌점서 앵콜 팝업스토어 전개",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fV0tWSGxWTWxXaDNKc09aZjJBOWM0MWQzRVlIcVA4d1c2TzQwRVRITXhGN0E2Ym1xYm5HVm1QeFlWbEpmVkN6UnpiM2NkWWxTSTFzVk5YTldLa0cwZWNwQktRMnYyczFUbzBfYWRmMUUycVFwRDk2ZHVRQkk?oc=5",
-      "date": "2026-12-18T10:00:00+09:00",
-      "source": "비욘드포스트",
-      "sector": "가구·생활용품",
-      "topic": "팝업·체험",
-      "curated": true
-    },
-    {
       "title": "올즈, 인체공학의자 ‘알티오 MAX’ 앞세워 연말 브랜드 캠페인 전개",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ydXZxUmwzWG90cXZNQzlPTU4wMWpkNkNTeEEtVU9aQUYyRUVWYUNiYkU5N2trNmI2NWdQbkJxR0k4ODJHeHJWSFpvMld2UQ?oc=5",
       "date": "2026-12-19T08:57:00+09:00",
@@ -767,12 +794,75 @@
       "curated": true
     },
     {
-      "title": "“산타도 쉬어 가는 집, 까사미아와 따듯한 크리스마스 보내세요” 까사미아, ‘REST HERE, SANTA’ 홀리데이 영상 공개",
-      "url": "https://www.shinsegaegroupnewsroom.com/casamia-unveils-rest-here-santa-holiday-film/",
-      "date": "2026-12-18T10:23:39+09:00",
-      "source": "신세계 뉴스룸",
-      "sector": "가구·생활용품",
-      "topic": "브랜드·캠페인",
+      "title": "루모라, 지붕 태양광 연계 공장 에너지관리 서비스 ‘루모라뷰’ 출시",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T10:00:00+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050008&sourceType=rss",
+      "sector": "에너지·화학",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "울산 꽃바위 바다소리길 미디어파사드 툭하면 ‘먹통’",
+      "source": "울산매일 - 울산최초, 최고의 조간신문",
+      "date": "2026-12-22T19:24:15+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xRXVUV1dXRDhlcEZ4Y0U3UmJ6OFpENjJEWHdwMzA1Mm1lRG9PcE8zbjQ1YnpUWjFjQ29PYS1BeThxM3FrWGZYYklvcE5OeFk4Z0xURC16RkRiYnp4Z0lwNTViY2VXWXQxMlHSAW5BVV95cUxNck0wS0ExLXVNMmU0YTBHZDNQUkk4U1lfdmZLWlhDMlVCZS1yRUR1VzVZY1RfWVlwSzBKTzVZT1pweW1IU1pXWEtKc3U3Z0dCMjA5SXBPRUVzTk1yRURmZHVqazhYWTB1RXppRHdFUQ?oc=5",
+      "sector": "옥외광고",
+      "topic": "매체 동향",
+      "curated": true
+    },
+    {
+      "title": "디스플레이스, 옥외 광고 화면 200만 개 AI 에이전트로 판매 개방",
+      "date": "2026-12-21T10:16:46+09:00",
+      "source": "AI 매터스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rVGVFaE8tTmM1VTV0WUh2NFlfVGNXRmtyUlJlNmRnMXdjRFNiR2NXQjlGdGcwREZlZEs3bFRYVi1PemdXVkMwZWxYZGMtaHNtTVc0bA?oc=5",
+      "sector": "옥외광고",
+      "topic": "기술·측정",
+      "curated": true
+    },
+    {
+      "title": "영어 공부 검색이 37% 오르는 새해, 말해보카는 어디에 광고했을까",
+      "date": "2026-12-21T16:14:13+09:00",
+      "source": "아이보스",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UWTZINExkNVVBYTd0THRHTk1hTEIxbVBmS2gzSENSVkpSYkJQdnlkTWpIQjlNRDZ2S0FJdHdzX25BVTNtUGZBbGpLSzZEcjA?oc=5",
+      "sector": "옥외광고",
+      "topic": "집행 사례",
+      "curated": true
+    },
+    {
+      "title": "건물 외벽에 웬 시력검사표?…안과병원 옥외광고 '눈길'",
+      "date": "2026-12-21T07:30:00+09:00",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51ME5RV1VVSDdnWGJzWnc1Z1dzYlhob19DM0c1SDJKem5aZ0VxdFFhWWxFVmhmbE9ZS1FMeWdQYVk4VGZHOER5NUFGZ2g2MUJ4RWlLWkgxWXUwN1RVRlFWV9IBeEFVX3lxTE83X2YtMHZ4SUJVLUJwcjR4OHhNemNwcGs0c09veldqVy0yTWJaemFHMTFkd3JkcUttWTBXV3Y5d2dCd1ZuUllsWTM1TzZ6X3NsUG1vT053cms3NmFuZHFrYkktbms0U0RxZUlGXzBiUWU3RUx3MmFBbQ?oc=5",
+      "sector": "옥외광고",
+      "topic": "집행 사례",
+      "curated": true
+    },
+    {
+      "title": "온라인 광고는 화면까지 골라 사는데, 옥외광고는 왜 아직 패키지로 살까?",
+      "date": "2026-12-21T10:00:00+09:00",
+      "source": "오픈애즈",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ2tHVFprUGlwdV9vMW1fZXhFSTUteTRGOGdsYjNHV0NBcEpUdnNUNlBybGdlLWZyck9vbmpOaV9tc2N1QThLdGd4d1psV2FqRkl0TVk0aXo0VTBIYVE2QmRhdGNRWG1zOTdQWHJB?oc=5",
+      "sector": "옥외광고",
+      "topic": "기술·측정",
+      "curated": true
+    },
+    {
+      "title": "광화문에 내 새해 소원이 떴다! 빛을 따라 걷는 서울의 겨울밤",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14Y1NlWFdtUlNoXzZwS1pMRXFWdW5RUi01akVPMkkxbjlsV3l3NnFHYmZMMGpnUXo2QWFXR29WWjRrWU5IWmxpeWF6cHpaTndRMzdzenZqVVQ?oc=5",
+      "date": "2026-12-18T13:05:00+09:00",
+      "source": "서울특별시",
+      "sector": "옥외광고",
+      "topic": "집행 사례",
+      "curated": true
+    },
+    {
+      "title": "[해외 크리에이티브] 결정적인 순간에 멈춘 이야기, 시테오는 무엇을 말하고 싶었을까?",
+      "date": "2026-12-22T00:00:00+09:00",
+      "source": "매드타임스",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30130",
+      "sector": "옥외광고",
+      "topic": "집행 사례",
       "curated": true
     },
     {
@@ -789,15 +879,6 @@
       "url": "https://www.donga.com/news/Culture/article/all/20261219/135227513/2",
       "date": "2026-12-21T04:30:00+09:00",
       "source": "동아일보",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
-      "curated": true
-    },
-    {
-      "title": "광화문에 내 새해 소원이 떴다! 빛을 따라 걷는 서울의 겨울밤",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14Y1NlWFdtUlNoXzZwS1pMRXFWdW5RUi01akVPMkkxbjlsV3l3NnFHYmZMMGpnUXo2QWFXR29WWjRrWU5IWmxpeWF6cHpaTndRMzdzenZqVVQ?oc=5",
-      "date": "2026-12-18T13:05:00+09:00",
-      "source": "서울특별시",
       "sector": "옥외광고",
       "topic": "집행 사례",
       "curated": true
@@ -1118,21 +1199,84 @@
       "curated": true
     },
     {
-      "title": "강화군, 미디어파사드 등 야간관광 명소로 ‘마니산’ 재단장",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SWVpEaTB6SmZtRlpnbHF6RUNTcTZnN01tazVhMUJ0NGpGSzJHaEtBZGEyS0laZ0dvN1NWVV9YX3JyaUNMTURzZGZ3a3JyM29tSUdPNkRqYVZfV2s?oc=5",
-      "date": "2026-12-09T17:12:00+09:00",
-      "source": "KBS 뉴스",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
-      "curated": true
-    },
-    {
       "title": "화면은 수백 대로 늘었는데, 왜 옥외광고 교체는 메일/엑셀로 할까? 옥외광고 CMS가 필요한 이유",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81OXFoOE1KWFNZVFAwTGtzOHhpTjhQMl9MeU1lTXpoYkt1U25PRHpZMFJDOWhJM0V3eGM0bkYtaTZhcWpfbzZMS1pZRUhHWGdyWUdEc0N0cl9xZVVfME83UFBCZUFiU05CT19rajRB?oc=5",
       "date": "2026-12-10T07:16:00+09:00",
       "source": "오픈애즈",
       "sector": "옥외광고",
       "topic": "매체 동향",
+      "curated": true
+    },
+    {
+      "title": "잘된 브랜드 캠페인은 소비자와 ‘공명’합니다",
+      "source": "디지털 인사이트 DIGITAL iNSIGHT",
+      "date": "2026-12-22T18:30:26+09:00",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNY1NDWXp2bzZKenZaYjF1Q0JnYkVBSHMzdWdPSTNsb1lOczE5dk5jWko5bmhKYW0wWTJHWHFFY3MwUExPek5OZzRuUDBxLVFpczRlbkZ1Q0VIUTZBbTI1MlVnalJaRWEyMl91UEYtTU9QZm5vdUFDREpJb0RKeE5MOGhLQUJialAzUGx1MklGaU5FYktlamVaQVBnS21UcnhFUGtmYTNfNkpaUWdEX05oUnhhRndFNnhjNjdsOFBGTklpX1FQU1Z1NGxpQXVqR3hiWlhWUmFQSWpLcXhRZ1NMLV9xMDhESGFueWRJYkpZM1ZtZWk0eUFJTEJ5ZW9fQVNnNW43NXlKVEJ4VUl1QXBNTS11U0U3QQ?oc=5",
+      "sector": "광고·마케팅",
+      "topic": "전략 분석",
+      "curated": true
+    },
+    {
+      "title": "\"광고비의 기준이 바뀐다\" AI가 내 브랜드를 고를 확률은?…‘AI 추천 1%p’에 가격표 붙이는 시대",
+      "source": "뉴스스페이스",
+      "date": "2026-12-22T16:59:37+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZVXJhWkJKcExZRjNBODh3cFB2cHE0cHA4aTF2ZVFzRVpSLUdSRlMzRmU5TWNaczVfMU1RZ1FwVFNha3EzbDlwOUpNM1NfVkZUc2FnaS0tWW9aZ0FLT0w1Rg?oc=5",
+      "sector": "광고·마케팅",
+      "topic": "효과·측정",
+      "curated": true
+    },
+    {
+      "title": "MK Pick | K-뷰티 브랜드, 아마존·세포라 광고는 어떻게? GF M&C 글로벌 퍼포먼스 사례",
+      "source": "매일경제",
+      "date": "2026-12-22T14:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSSDhfMkR1MEg2bUVyUHVKRG5INFF1eFNuVmx4ZDRaRDFnU0sxYXZ3X2tQUVdLOW5VYWljX21VWDZTS0U4c1BJV2NMWjFlbVRs?oc=5",
+      "sector": "광고·마케팅",
+      "topic": "효과·측정",
+      "curated": true
+    },
+    {
+      "title": "“성수동에 팝업 열면 성공?”... K뷰티 팝업스토어 열풍의 이면 [최기자의 뷰티 인사이드]",
+      "date": "2026-12-21T16:42:25+09:00",
+      "source": "시장경제신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EVTBweDMzUm5UdkstWWlyOWZBaU44RUl4S3ZXMVQ2blgxUnR5TjNKWE5IS1hqZVFtZGQzdk9hM18xNGhuc3dVdVB3RkZhN216QmtOY2dhVnFMMEk0blZieXhWWDhEcy1NVkhpaEROMzQ?oc=5",
+      "sector": "광고·마케팅",
+      "topic": "전략 분석",
+      "curated": true
+    },
+    {
+      "title": "2027년 소셜미디어, 소비자는 더 인간적인 브랜드를 원한다",
+      "date": "2026-12-22T00:00:00+09:00",
+      "source": "매드타임스",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30152",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "패션 플랫폼, 크리에이터 커머스 1000억원 시대…“콘텐츠가 매출이 된다”",
+      "date": "2026-12-21T16:00:00+09:00",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261221000269",
+      "sector": "광고·마케팅",
+      "topic": "효과·측정",
+      "curated": true
+    },
+    {
+      "title": "“고물가 속 식품 지출 줄이고 생활용품과 퍼스널케어 소비는 늘어” 월드패널 바이 뉴머레이터, 2026년 국내 일용소비재 시장 트렌드 발표",
+      "date": "2026-12-21T09:08:51+09:00",
+      "source": "매드타임스",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30149",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "서울 밖 호텔 예약 88% 증가…트립닷컴 한국 관광 캠페인 성과 공개",
+      "date": "2026-12-21T11:02:36+09:00",
+      "source": "뉴스탭",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuLUNNYmR6TWtkNHZZbERjNWM5RmFYdjRDd0k3NFJyMWlCRnk2WElsZUhfQk5nclRmYU1NY1NuQ1pUSVZhQURsN2NmTXVwMFlZdGE2cEZYWS1IaWpodDh2SXJPZEtQem9Rc1RpRQ?oc=5",
+      "sector": "광고·마케팅",
+      "topic": "효과·측정",
       "curated": true
     },
     {
@@ -1748,15 +1892,6 @@
       "curated": true
     },
     {
-      "title": "네이버 애드부스트 125%, 광고비 25%와 같이 보기",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3ejdBcjVxSV9ZcFFST2lVZVZRT2ZBY083SWVfU3RTS3czWS1MOXctS0J3cDJ2OUpRanNNLUx0WWVOa19yc2c?oc=5",
-      "date": "2026-12-16T09:00:03+09:00",
-      "source": "브런치",
-      "sector": "광고·마케팅",
-      "topic": "광고 시장",
-      "curated": true
-    },
-    {
       "title": "겨울엔 굴국밥, 여름엔 반계탕…데이터로 본 국밥 소비 트렌드",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZWERoSlNPMHVSbmZ1R0daWmw0bVhPNkQ3ck5PMnNWNjJObXo0dWhJYTNETHlSMWJFV1VFZmZXVnFTVVh0aDlwbF8tWHM2RzM2aG1HSg?oc=5",
       "date": "2026-12-16T10:23:48+09:00",
@@ -1790,6 +1925,60 @@
       "source": "디지털데일리",
       "sector": "광고·마케팅",
       "topic": "전략 분석",
+      "curated": true
+    },
+    {
+      "title": "[유통소식] 롯데백화점, 본점 자체 굿즈 'L.T.M 리유저블백' 재출시",
+      "source": "포쓰저널",
+      "date": "2026-12-22T11:31:15+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hdThCUzQ2WmFKdzRtTzdGdHJWVXZuaURRaDFMX195N3pMVFpNcWlfc1VxVDM3d1E1WGpoQ2VZeE1XWnR4NUxmZF9ZN25CS3dxRHR6U1ZOczVHWVNlOFhpTlU2UkQ?oc=5",
+      "sector": "유통·이커머스",
+      "topic": "시즌·프로모션",
+      "curated": true
+    },
+    {
+      "title": "이마트, 설 선물 세트 100여종 예약 판매…앱 주문 후 고향 수령",
+      "date": "2026-12-22T06:00:00+09:00",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221146000030",
+      "sector": "유통·이커머스",
+      "topic": "사전예약",
+      "curated": true
+    },
+    {
+      "title": "‘듀오링고’ 팝업스토어 오픈",
+      "date": "2026-12-22T00:30:00+09:00",
+      "source": "동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261221/135241883/2",
+      "sector": "유통·이커머스",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
+      "title": "'빠른 배송'에 포인트 적립까지 얹는다…새벽잠 줄이는 네이버의 반격",
+      "date": "2026-12-22T06:00:08+09:00",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612212290g",
+      "sector": "유통·이커머스",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "쿠팡, 크리스마스 기획전…32만여개 상품 최대 50% 할인",
+      "date": "2026-12-21T12:41:09+09:00",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SV2kxdml4ZFJlclJ0VFllLXBMczNmRUtwcGRtZ3ZudGVldldRejA3ZWwyU0Z3c0JIWVRPZ0QyZWNHclhaVzFXMWNjWTZhaGtHeXJBYWRpVXp3NzjSAWBBVV95cUxPZEU2WUVxN3loZDlfVDhveWNxbnRMTEF3aXlyaE44LVJWMzZkcWl1aURsSWtlS3Z5ODJ0MTU0UlQ2dDRXTEJvSms3RGlYVjRHcF9ObnZHekJwZ3UtcXFrZV8?oc=5",
+      "sector": "유통·이커머스",
+      "topic": "시즌·프로모션",
+      "curated": true
+    },
+    {
+      "title": "[전남광주소식] 롯데백화점, 크리스마스 케이크·디저트 팝업",
+      "date": "2026-12-21T13:31:35+09:00",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221084900054",
+      "sector": "유통·이커머스",
+      "topic": "팝업·체험",
       "curated": true
     },
     {
@@ -1871,15 +2060,6 @@
       "source": "연합뉴스",
       "sector": "유통·이커머스",
       "topic": "시즌·프로모션",
-      "curated": true
-    },
-    {
-      "title": "이마트, 23일까지 창립 33주년 할인…\"방어회 반값 판매\"",
-      "url": "https://www.yna.co.kr/view/AKR20261215168800030",
-      "date": "2026-12-16T06:00:08+09:00",
-      "source": "연합뉴스",
-      "sector": "유통·이커머스",
-      "topic": "기념일",
       "curated": true
     },
     {
@@ -2072,21 +2252,48 @@
       "curated": true
     },
     {
-      "title": "명퉤, 풍수·오행·사주 접목한 K-샤머니즘 플래그십스토어 성수점 오픈",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDaVVlMVctUDhmYl9Pd0ltTFVOYW4xckxPOEhxRUEwbExyUWhpLXdHSnQ3aWYwSHg1bVY2eXRLYTNHeVFEUmhod3hiMlRfWHFPQk95QzVPX0FrVUloQmxHOHUwX3RpdkXSAWtBVV95cUxPdC1nYm5ILUxITVNsT3llUGthZ25SVVgzYmlMVUtjSlhfVDltbGNPeE5OYVBCWmdNSmVjdFFiQ0JteXdNUjltRGFEc3RWQjFlbEhPS3U5SWFNRldqSmFMSFpTYU03LWZ5N3NCdw?oc=5",
-      "date": "2026-12-12T09:05:00+09:00",
-      "source": "이투뉴스",
-      "sector": "유통·이커머스",
-      "topic": "팝업·체험",
-      "curated": true
-    },
-    {
       "title": "플러스아트콜렉션, 거장들의 명화작품을 다룬 2027년 액자형 명화 캘린더 출시",
       "url": "https://www.newswire.co.kr/newsRead.php?no=1049797&sourceType=rss",
       "date": "2026-12-17T17:29:24+09:00",
       "source": "뉴스와이어",
       "sector": "유통·이커머스",
       "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "공차코리아, ‘윈터 스페셜 티’ 출시…오미자·배·꿀 조합으로 겨울 입맛 공략",
+      "date": "2026-12-21T13:20:27+09:00",
+      "source": "푸드투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VQXA3bTBSQXVwbFd6RFpSTXNJSmFnVE5Ka0VsNjJrcDdmWVVZQnh2VXZXNndjVGg2TFU3RkFBcmd1U0dxbEU3RWhvWE5VMmN5OU16Z2M1bG52YkpBZ3BScGJ1UjQxdw?oc=5",
+      "sector": "식음료",
+      "topic": "시즌·프로모션",
+      "curated": true
+    },
+    {
+      "title": "옥된장, 신메뉴 ‘동인동 매운소갈비찜’ 출시… 김시현 셰프 광고 모델 발탁",
+      "date": "2026-12-21T09:30:03+09:00",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSUNyOTM1aklIT21Bd2VZcnQyWVhKMTVMXzB6cFRKVEFsTHBYYUNHZGtMbXZLZjIxcW4xSVNMQVJtZ0pZZ3gxaUF4TkpWMm9SdTRSWW43TWhDOWJPODQzeEFvNE0yZnRQSlA3TmNfMkV3MTZaNTdELWRqOW9Cazg0Tg?oc=5",
+      "sector": "식음료",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "서울시, 청년 맞춤형 9천900원 한 끼 출시…슬로우캘리와 협업",
+      "url": "https://www.yna.co.kr/view/AKR20261220018200004",
+      "date": "2026-12-20T11:15:01+09:00",
+      "source": "연합뉴스",
+      "sector": "식음료",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "용산역에서 만나는 참깨라면 크리스마스 에디션…오뚜기, 18~25일 팝업 운영",
+      "url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121487",
+      "date": "2026-12-18T11:01:07+09:00",
+      "source": "식품저널",
+      "sector": "식음료",
+      "topic": "팝업·체험",
       "curated": true
     },
     {
@@ -2213,15 +2420,6 @@
       "source": "뉴스와이어",
       "sector": "식음료",
       "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "빙그레, 바나나맛우유로 연말연시 공략…축제·한정판 마케팅 전개",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QdlFUT3o1X2c0QVlzRHk2Tk14bWFuSTNIV2hSV08zUDNyLXhaQnlfa0l3VHplR0ItVXdGcnpqeUZEdjJsck56NWhPemZ1ajF3d3hYQ2xIVjluQXRfOUZKOEdkSzZLaElNRkU3Sw?oc=5",
-      "date": "2026-12-12T09:45:00+09:00",
-      "source": "미래경제",
-      "sector": "식음료",
-      "topic": "시즌·프로모션",
       "curated": true
     },
     {
@@ -2387,6 +2585,24 @@
       "curated": true
     },
     {
+      "title": "치지직 연말 빛낼 역대급 라인업, ‘괴물컵’ 열린다",
+      "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217290",
+      "date": "2026-12-18T11:29:01+09:00",
+      "source": "게임플",
+      "sector": "게임·콘텐츠",
+      "topic": "브랜드·캠페인",
+      "curated": true
+    },
+    {
+      "title": "\"공약 90% 지켰다\" 카제나 2027 로드맵",
+      "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217320",
+      "date": "2026-12-20T20:06:58+09:00",
+      "source": "게임플",
+      "sector": "게임·콘텐츠",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
       "title": "\"로스트아크 2부 시작합니다\"...선봉은 여호크 ‘트레이서’",
       "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217312",
       "date": "2026-12-19T23:02:29+09:00",
@@ -2468,15 +2684,6 @@
       "curated": true
     },
     {
-      "title": "스마일게이트, ‘크로스파이어’ AAA급 신작 트레일러 공개…글로벌 시장 공략",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1paUF5VENiYTBvNTVLZkFHNU9GQTY0TEV1MnVxeVRkMVRSRGZURHBKbGgyeWdFU2JUY2g3RFlWT29mY2FEYXhTRzRWQXB1UnRNTTZLRm1sMjdUVWlDb0hySXJnVVBVVkJqb1ZoX29B0gFyQVVfeXFMTVRZV0UtTWJBZTVsdGJvcmczMDZNdkNjbFBVRGxjNVh1SF9Ccnp2b1h4cW9QTXgwMURESlBHd2NnWTRTa2hJTlNTQlo4WldYWnVFcFJwMDNhclJVU1BRLUhaY0tpbHJZelo3bVFLVlV6OGdR?oc=5",
-      "date": "2026-12-12T17:00:15+09:00",
-      "source": "뉴스아이이에스",
-      "sector": "게임·콘텐츠",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
       "title": "[12월 15일] 펄어비스 ‘검은사막 모바일’, 신규 클래스 ‘에이전트’·지역 ‘울루키타’ 출시 등 게임 업계 핫클립",
       "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217264",
       "date": "2026-12-15T17:37:09+09:00",
@@ -2495,10 +2702,37 @@
       "curated": true
     },
     {
-      "title": "안효섭, 내년 1월 서울 팬미팅 '인 오르빗' 개최…23일 티켓 오픈",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ydzlxZVAxdlB1Y245V0EzUWxzdlJBb3BGcGttbWUxMTYtbXJDd2RUUDhxNHgyNy1IZm1yUzVkT2FiMTVHRG9TdlZKRm5SaFhCRDVCeERwSkhHdy1VNVVRNnk4S29OQQ?oc=5",
-      "date": "2026-12-16T09:32:26+09:00",
-      "source": "싱글리스트",
+      "title": "경복궁 옆길 1.26㎞에 '은하수 조명'…종로구, 광화문 인파 삼청동으로",
+      "source": "아시아경제",
+      "date": "2026-12-22T09:34:18+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kTFNZdWlqblFKdkNvbkowTWxNY3dXZ0NpZ2RvNEItU2xSTXVqOGNVZGw3MWtvVm9hM3dKMUd0VDhjajhwWFlzTDZ3bE9aM25IN3Q2bmFnS1BkYUVzaGdycA?oc=5",
+      "sector": "문화·엔터",
+      "topic": "광화문 행사",
+      "curated": true
+    },
+    {
+      "title": "2027년 새해 광화문광장이 한복 무대로 변신…시민·외국인 관광객 50개 팀 모집",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GRXhIekU2c21memFMeWJ3Rzg1LU5nbEFSQzZxOUltSTBvT1lKYTNOcjEtOHhKZmVOUUZoTlQwTm1ib0NsNlJiejVPcDJkbUFfT0tla2p3?oc=5",
+      "date": "2026-12-18T00:07:25+09:00",
+      "source": "와우투데이",
+      "sector": "문화·엔터",
+      "topic": "광화문 행사",
+      "curated": true
+    },
+    {
+      "title": "[문화 트렌드] 교보문고, 여행서점 ‘오디세이:K’ 오픈… 책과 여행 잇는 복합문화공간 선보여 外",
+      "date": "2026-12-21T14:38:31+09:00",
+      "source": "베이비뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FZF9KY2pCT2gxRlM2SjdIaGt1bXRpR1VOOVFUcDgtX0thMnBseXVMRGVuMUVuenBQQktKMzRGSzJDZFU2TTFNQWJ6RVFONXJnRFVna2RhVF9waU95RTlaaVhGM2IwbFFkTjVkYg?oc=5",
+      "sector": "문화·엔터",
+      "topic": "신규 오픈",
+      "curated": true
+    },
+    {
+      "title": "킥플립, 데뷔 첫 투어 ‘KICK OFF THE WALL’ 서울 공연 선예매 티켓 오픈",
+      "date": "2026-12-22T06:54:00+09:00",
+      "source": "스포츠경향",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzbGF1UHllNE8xZ3RmVVVXRnVoMXktcEdybWNGSVpIb29XWG1ycURCdjJTWWZQTllEUVhmUjNfckRPeUh2Z1g2RE1FZHMtNnU0ZUVOS3BnQ3NsUUtSRUHSAWNBVV95cUxQemVGeGJjczZmLUhhYzRQalhlaFNmeEpSM01UMTU4YmM1N1FuVE56NU5HWFdYM3VUVGhRWjVkQkNwc0oxWXYycTRTNEtrTG9jTU9nd2dzemJuRktGaHktS05hVnM?oc=5",
       "sector": "문화·엔터",
       "topic": "사전예약",
       "curated": true
@@ -2546,15 +2780,6 @@
       "source": "뉴스엔",
       "sector": "문화·엔터",
       "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
-      "title": "CGV, 창립 30주년…한국 영화관람 문화의 30년을 돌아보다",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xeWF6dmFOQ2h5QVY4a01CbTlLSmpmcUJ4S19OdDFnSjdoT1NOMk1iRjR5Zm9VZVZQcmNQalpnRlNuT3hOMW9OS1FldWQ1MkV6UnVJTW5NSU44TjJ1by1SUlZ4RWJYTVZ3cndNRQ?oc=5",
-      "date": "2026-12-15T16:10:08+09:00",
-      "source": "뉴스락",
-      "sector": "문화·엔터",
-      "topic": "기념일",
       "curated": true
     },
     {
@@ -2657,6 +2882,60 @@
       "curated": true
     },
     {
+      "title": "카카오·티맵, 안경 속으로…K테크 'AI 글라스 생태계' 넓힌다",
+      "date": "2026-12-21T16:04:14+09:00",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026122120361",
+      "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "나채널, 앱·웹 사용자 테스트 서비스 ‘뉴터니티’ 정식 출시",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T10:00:00+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050066&sourceType=rss",
+      "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "심테크시스템, AI 기반 기록·스토리텔링 서비스 ‘ThinkWise MyLog’ 출시",
+      "source": "뉴스와이어",
+      "date": "2026-12-22T09:30:00+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050047&sourceType=rss",
+      "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "구라파랩, 패토리 플랫폼 론칭 기념 ‘크리스마스 바자’",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZRGV5Qm5UYW1rV2pSX1lNRmdNbjRqRVN6OUFmWnZJV1VqS2ZFczEySEZMak9JV1dfWkpyWXQ2WUxHdWdyQmJrRWVqT28wTzB4TkJiUjAtZ3d6ZXBPNVBWRUROQ1hHZlRU?oc=5",
+      "date": "2026-12-17T09:09:00+09:00",
+      "source": "한국섬유신문",
+      "sector": "IT·플랫폼",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
+      "title": "‘AI 비서’ 빅뱅… 한컴도 내달 국내 출시",
+      "url": "https://www.donga.com/news/Physical AI/article/all/20261220/135234115/2",
+      "date": "2026-12-21T00:30:00+09:00",
+      "source": "동아일보",
+      "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "CJ ONE, 레코드판에 담은 나의 2026년…’ONE말결산’ 진행",
+      "url": "https://cjnews.cj.net/cj-one-%eb%a0%88%ec%bd%94%eb%93%9c%ed%8c%90%ec%97%90-%eb%8b%b4%ec%9d%80-%eb%82%98%ec%9d%98-2026%eb%85%84one%eb%a7%90%ea%b2%b0%ec%82%b0-%ec%a7%84%ed%96%89/?utm_source=rss&utm_medium=rss&utm_campaign=cj-one-%25eb%25a0%2588%25ec%25bd%2594%25eb%2593%259c%25ed%258c%2590%25ec%2597%2590-%25eb%258b%25b4%25ec%259d%2580-%25eb%2582%2598%25ec%259d%2598-2026%25eb%2585%2584one%25eb%25a7%2590%25ea%25b2%25b0%25ec%2582%25b0-%25ec%25a7%2584%25ed%2596%2589",
+      "date": "2026-12-18T08:30:00+09:00",
+      "source": "CJ 뉴스룸",
+      "sector": "IT·플랫폼",
+      "topic": "시즌·프로모션",
+      "curated": true
+    },
+    {
       "title": "카톡서 상품 추천·결제까지…카카오 AI에이전트 플랫폼 출시",
       "url": "https://www.yna.co.kr/view/AKR20261216127000017",
       "date": "2026-12-16T15:09:45+09:00",
@@ -2725,6 +3004,51 @@
       "date": "2026-12-13T21:20:30+09:00",
       "source": "지디넷코리아",
       "sector": "IT·플랫폼",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "우리카드, 교보SBI저축은행과 제휴 체크카드 출시…생활 업종 1% 캐시백",
+      "date": "2026-12-21T18:10:35+09:00",
+      "source": "포춘코리아",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jRVpoZ1VoZ1oxc0JNZENlQkZWYnA0QXNjdlhWSkRGQjlNUXlURlJCZXI4dTN5RkRobS1JMnp1bTlGMEhBUEtNWHhITENQS0dEZmtPb0ltNE5xZlJ2Z2c0SFJ1RlJYeW51cmJESmQ5bVM3d9IBdkFVX3lxTE44UWFZd1ZZVUxpZnpfb19aOXJ0M1RMaGxmTUNwVTEtWnBlRGN6Vm94UGJ2Z2xJeWc2ZVZnLTRTQnJBaHFVZk1CSjBtZXotdVQyMDNhRHA5RWo4d1FseVpMUzVLTUQxOHI4Y3hzaHQ1VjEtVDNMRGc?oc=5",
+      "sector": "금융",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "iM뱅크, 인천 남동·충북 진천 기업센터지점 잇달아 개점",
+      "source": "연합뉴스",
+      "date": "2026-12-22T15:38:50+09:00",
+      "url": "https://www.yna.co.kr/view/AKR20261222137100053",
+      "sector": "금융",
+      "topic": "신규 오픈",
+      "curated": true
+    },
+    {
+      "title": "[단신]한투증권, 연금저축 투자일임 서비스 출시 外",
+      "date": "2026-12-22T00:30:00+09:00",
+      "source": "동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261221/135241053/2",
+      "sector": "금융",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "네이버페이, 해외 NFC 탭결제 사전 오픈…내년 1분기 정식 출시",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrR3JVam80MXhnd0FqWU1CT08teXNGRW1VNTBBVVVLN0lsOW1qb296QnVpbG9aVHdCWXBfa0lTd3MxRURmQThCbFJ4UzNFZmNtRU1sWWpwQXFsNUdEb2V1eERmeEY?oc=5",
+      "date": "2026-12-17T12:28:31+09:00",
+      "source": "서울경제TV",
+      "sector": "금융",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "“병원 예약부터 간병인 지원까지”…KB국민은행, 시니어 헬스케어 출시",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WNTlnUWxvZlFrNU96SnpBdGVvUXZrNHNGdnhrSTZMOXAzSjBVc01MQ2thZjNLclRYNy1Ndzh6djFINW9HeHBsZkJJckVTRnZvd1hyMmpoTk1QLUVEOF81d1hPUXk3c2VY0gFsQVVfeXFMT20yTndRWmhlSi04Qjh2X2MxUEhnWVFJY3ViMlhRdjIxZHA1b25rWG9XUlZiU0NqcFFlRkFEUENaOUZnanBkallkUEZKUWlHX2lKV2pTWE5BMG9oSDZFMEktbTVKY0hqWm5XX0Fh?oc=5",
+      "date": "2026-12-18T17:30:00+09:00",
+      "source": "더게이트",
+      "sector": "금융",
       "topic": "신제품·서비스",
       "curated": true
     },
@@ -2837,6 +3161,33 @@
       "curated": true
     },
     {
+      "title": "메디아나, 차세대 환자감시장치 ‘M312’ 출시…통합 모니터링 공략",
+      "date": "2026-12-21T08:20:47+09:00",
+      "source": "매일경제",
+      "url": "https://www.mk.co.kr/news/stock/12238893",
+      "sector": "제약·헬스케어",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "농심, ‘라이필’ 앞세워 6조 규모 中 이너뷰티 콜라겐 시장 공략",
+      "date": "2026-12-21T10:25:58+09:00",
+      "source": "식품저널",
+      "url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121509",
+      "sector": "제약·헬스케어",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "정관장, 명동에 최대 매장…첫 플래그십 스토어 개점",
+      "url": "https://www.hankyung.com/article/2026121519201",
+      "date": "2026-12-15T17:42:17+09:00",
+      "source": "한국경제",
+      "sector": "제약·헬스케어",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
       "title": "신신제약, 차세대 파스 브랜드 ‘신신파스 뉴젠’ 론칭",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DeDNiY1pqVTFFVXdpVjI0ZEFURjB3bmR6OG9IUklNTEt0Uk4yQVF4T3J0THh6N290dXc3VU5sU24tVUJBd3dZMmViVl9iNHRzYWxLVnRYLTM3RDR4ZFM1RFVpQTNhYWJZQmc?oc=5",
       "date": "2026-12-17T11:04:57+09:00",
@@ -2882,15 +3233,6 @@
       "curated": true
     },
     {
-      "title": "휴온스엔, KLPGA '최예림 프로' 광고 모델 발탁",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdUNZakxReFlkSGU3eTN1MHBrQmhDX1hnZGNPRExpVjlNWjFJTU9laXdwNjZXcTJONDFHY2tWN1JlSThqSERpMm1OeGd2S1lGTlBNLXpld2p3M2RyTU5XaXViWWVxWXQ1N29z?oc=5",
-      "date": "2026-12-12T11:48:00+09:00",
-      "source": "마일드경제",
-      "sector": "제약·헬스케어",
-      "topic": "브랜드·캠페인",
-      "curated": true
-    },
-    {
       "title": "메디트리, ‘기억력 앤 유산균’ 출시 기념 71% 할인",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHhYQ210TzdJcS1SZkxvMUkyU203T2pxMVU5b29sMmYweDVPWHZBUE1jOUl4S2toRUFwODR5ZXNCM3ZNUzJCNHFHZjRuNzQ3OVpnakczRGZuUEliVVE5amV4RmtTMkpUTVVzV29tZE5HQ2tSZkhoY1c0Wm11Vl9FX3ZYU3Z6Y2ptOTExUjdn?oc=5",
       "date": "2026-12-16T01:04:11+09:00",
@@ -2914,6 +3256,24 @@
       "date": "2026-12-14T13:28:08+09:00",
       "source": "뷰어스",
       "sector": "제약·헬스케어",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "\"이름값 제대로 했네\"…LG전자 '국내최초' 야심작, 美CES서 공개",
+      "url": "https://www.hankyung.com/article/202612201044g",
+      "date": "2026-12-20T14:42:10+09:00",
+      "source": "한국경제",
+      "sector": "반도체·전자",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "아트뮤, 인텔 인증 80Gbps 썬더볼트5 도킹스테이션 출시",
+      "date": "2026-12-21T10:38:53+09:00",
+      "source": "뉴스와이어",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1049991&sourceType=rss",
+      "sector": "반도체·전자",
       "topic": "신제품·서비스",
       "curated": true
     },
@@ -2990,6 +3350,24 @@
       "curated": true
     },
     {
+      "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
+      "url": "https://www.yna.co.kr/view/AKR20261220017700003",
+      "date": "2026-12-20T09:52:05+09:00",
+      "source": "연합뉴스",
+      "sector": "자동차·모빌리티",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "[수입차 Pick] BYD 하남, 지커 부산…연말 맞이 팝업스토어 운영",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RM3NXSDJ3aG92T1YyZk9kd1JzOEU0YUZHeW9Jb3E4T1Vaa0pDX0NndHloZHNXblFMR2ZDVEUzYi0zUnRrUmp6MXZQWkY2SjlXdnU3RUYtTjRiRTN6YW56ZWFkVlhicmJha1lV?oc=5",
+      "date": "2026-12-19T06:00:00+09:00",
+      "source": "라이센스뉴스",
+      "sector": "자동차·모빌리티",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
       "title": "에브리봇모빌리티, 스트럿 자율주행 모빌리티 ‘ev1’ 국내 출시…AI 모빌리티 공략",
       "url": "https://www.mk.co.kr/news/stock/12235511",
       "date": "2026-12-16T13:46:09+09:00",
@@ -3023,6 +3401,24 @@
       "source": "동아일보",
       "sector": "자동차·모빌리티",
       "topic": "시즌·프로모션",
+      "curated": true
+    },
+    {
+      "title": "씬박스, 주재원·유학생 해외 장기 짐 보관 ‘씬박스 롱스테이 보관’ 서비스 출시",
+      "source": "뉴스와이어",
+      "date": "2026-12-21T16:09:13+09:00",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050017&sourceType=rss",
+      "sector": "여행·레저",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "트리니티항공, 부산~도쿄 하네다 신규 취항…영남권 일본 하늘길 확대",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3VwcXh2cnczVVJ5LVh2QzYycmQ4akhxM2FxMjlJZmFlMEhvYmIzOU1jWmNhQ1ZzTmJyeC1tbEk5WmFsVnlIb2pHa0dJNXd0czA0VHV4R3Jid1JmWUVlaHBoR0E4WWpXWXppTGVkV1FrOGtNdzVtSUZCNmpMMXpjaTBsckVxbFNkYlR3ZQ?oc=5",
+      "date": "2026-12-20T13:24:23+09:00",
+      "source": "뷰티트래블뉴스",
+      "sector": "여행·레저",
+      "topic": "신제품·서비스",
       "curated": true
     },
     {
@@ -3152,6 +3548,51 @@
       "curated": true
     },
     {
+      "title": "한섬, EQL 쇼핑 기획전 '산타 커밍 위크' 진행",
+      "source": "뉴스락",
+      "date": "2026-12-22T11:58:53+09:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TWDFrYVY1SURIeGktdlB5bjlUeTRSUjhCNU1NUWFFNmNjVXhUNXFSNmVTb0NMZVpFMExmbzVneTNyMmhUUjIzNzRmVFhmRDFuR28wZ1N5RloxbU1ZblQ2WlhDOWZwdlFoOWRfZw?oc=5",
+      "sector": "뷰티·패션",
+      "topic": "시즌·프로모션",
+      "curated": true
+    },
+    {
+      "title": "믹순, 엔하이픈과 신규 캠페인…성분 중심 마케팅 강화",
+      "date": "2026-12-21T10:38:04+09:00",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xTlhEUnIwd1hkZ0tDMV81UHhiU0VMTW9VampUTGM1ZUFXMV96b2hORVZsRVFKRW9FNm43ZUQxV3czRW14aDkySzRTS2lOZTdqN1llU1NrZ3FlNGc2eFAxTGhrN3Y?oc=5",
+      "sector": "뷰티·패션",
+      "topic": "브랜드·캠페인",
+      "curated": true
+    },
+    {
+      "title": "BYC, 크리스마스 '레드 홀리데이' 에디션 출시",
+      "date": "2026-12-21T08:27:00+09:00",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85TUczdGhPcGxtaDBySGdpc2syR3lNUkgxQTlzU3BnYzQxenFXaUlBX3VsOEk0TkxDOXNMdm9MUTNpelpiS01sSUR0VXNvS2d4ZkV2ZklNcFctcnZZ?oc=5",
+      "sector": "뷰티·패션",
+      "topic": "시즌·프로모션",
+      "curated": true
+    },
+    {
+      "title": "세화피앤씨, 리센느 향수 팝업스토어 성수동서 27일까지",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGN1VtUXNYSVlxWGgtNzg5N2phaGZoV2Z0UHdjWTFtMUNwUHc2MmxOUW85bXhLaHk2V2lnZ05DcVRZeUIwN3ZuZzllN1lleTdoT0RKTWJPeUlEYnFJcEtKbG5hTWxxWFFheW5aVmlPc9IBb0FVX3lxTFBGN1VtUXNYSVlxWGgtNzg5N2phaGZoV2Z0UHdjWTFtMUNwUHc2MmxOUW85bXhLaHk2V2lnZ05DcVRZeUIwN3ZuZzllN1lleTdoT0RKTWJPeUlEYnFJcEtKbG5hTWxxWFFheW5aVmlPcw?oc=5",
+      "date": "2026-12-18T15:46:04+09:00",
+      "source": "한스경제",
+      "sector": "뷰티·패션",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
+      "title": "'파란 팩' 피더린, 성수동 약국에 첫 팝업스토어",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54bnFocERzalZyVENBTnBfRVp5ZkRVY1RnbkFzSWVRblVRRnQxVWtHeDMwSmRlTjczOTBZTHJtMFlQWGxfemd3QWdKTEhoajlOUkVZMTdR?oc=5",
+      "date": "2026-12-18T16:10:18+09:00",
+      "source": "데일리팜",
+      "sector": "뷰티·패션",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
       "title": "블리쉐던, 신세계백화점 본점서 연말 팝업스토어 오픈 예정…신제품 룸스프레이 선보여",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vM0NONXBEbGQ2T2VQV1VmS1N6ek5GQWg4bnBOOUVzcXVkQjNCdklPWVJONm0yY01zdUp1ZURyamxOemMxY3BjWXhSUmpKZkJVVTJTNTg2X0tpN1BPTUV5M2hJVEUwTXNYWHNuVWdn?oc=5",
       "date": "2026-12-17T08:00:00+09:00",
@@ -3224,15 +3665,6 @@
       "curated": true
     },
     {
-      "title": "아이소이, 애프터 더마 솔루션 브랜드 ‘인시토랩’ 론칭",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QdUV1WHVVYUFtVFhYMEhGQVl4b09WbWtYU0poZUZ1RTZMVGp2TTdmTUx0WUpRSzFBbHlqemZBaTdFd1RJd09kNk5qQXBHVVF4dnJLYXE3VWNfY1lXWGJtWFdiYUZBZ3pvQTNr?oc=5",
-      "date": "2026-12-12T21:19:59+09:00",
-      "source": "주간신문씨엠엔",
-      "sector": "뷰티·패션",
-      "topic": "신제품·서비스",
-      "curated": true
-    },
-    {
       "title": "데케트 우먼, ‘무신사 도쿄 팝업스토어 2026 인 도큐 플라자 시부야’ 참가",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJeUctSWpINU1SSmZUYk1xcUZibzVDMGx6aDE2T0pFTnB5ODVJMnJKLUxHSTVMVDRSaHBSNzNqYVlETEZjRFhLcDZRX25WenBDWmJ0RUdLdHFyRnFFYU0zenYyNG5iSXM2alNyRDh30gFyQVVfeXFMTTBJQldMaUEyTlcyMmdybi1rN0RZSjhlZkotZmxDallSWnhiZXUxNlJ5UU5qckdvWmQyVWJDNERBakU4VEprcF84elRvRlBRN3JNQlBkdTNCOHdZeC1MSHlyeGxDVUNjRWdjRXAyXzZLNExR?oc=5",
       "date": "2026-12-16T15:05:51+09:00",
@@ -3269,21 +3701,39 @@
       "curated": true
     },
     {
-      "title": "신안군 첫 브랜드 아파트 ‘신안 남양휴튼 더 퍼스트’ 지난 11일 견본주택 개관",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5raUZMVXVKdDcwYy0wbWR0OW1MczRTNFloeDZNci1YTUl2dGJoQk9JVDRjNG1WeTZzVUthSHVFTmtnZG4xQS10Mm90WHNpdw?oc=5",
-      "date": "2026-12-12T09:00:07+09:00",
-      "source": "www.dt.co.kr",
-      "sector": "건설·부동산",
-      "topic": "신규 오픈",
-      "curated": true
-    },
-    {
       "title": "LX하우시스, 단열 성능 높이고 두께 줄인 PF단열재 출시",
       "url": "https://www.hankyung.com/article/202612147772i",
       "date": "2026-12-14T10:08:36+09:00",
       "source": "한국경제",
       "sector": "건설·부동산",
       "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "휴빌론, AI 산업안전 솔루션 ‘Safe Insight 2.0’ 출시",
+      "source": "아이씨엔매거진",
+      "date": "2026-12-23T00:30:20+09:00",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORlJ6TGQ3bkFHZzhuS1lEamtXTkEwaHN0Tm9WMGI3WGJWVDlsYUl2WWIxMl8ySlNLWWpfYTdOQ3BteXlXWlZPN1k4NVB5MjZseG0xYzE2WEI4a2pDTFlGQ0oxaVp6UF9SUmFTbVBHX2JlcUlfMTlWNjEtdktBNzRERGVIcm1WZElOekF6Y1JlVzNDT3dqMlU1QjYxdmROc2txX1hmSlh1azlseEM1WVZRQmVDNkJsUjZvM3NmdTZISkVIaUFFS2JCTTZWOXJCblZGck9lTC0tclRmNjViWkl6a2ZITTI?oc=5",
+      "sector": "로봇·기계장비",
+      "topic": "신제품·서비스",
+      "curated": true
+    },
+    {
+      "title": "슬렙트, 롯데백화점 평촌점서 앵콜 팝업스토어 전개",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fV0tWSGxWTWxXaDNKc09aZjJBOWM0MWQzRVlIcVA4d1c2TzQwRVRITXhGN0E2Ym1xYm5HVm1QeFlWbEpmVkN6UnpiM2NkWWxTSTFzVk5YTldLa0cwZWNwQktRMnYyczFUbzBfYWRmMUUycVFwRDk2ZHVRQkk?oc=5",
+      "date": "2026-12-18T10:00:00+09:00",
+      "source": "비욘드포스트",
+      "sector": "가구·생활용품",
+      "topic": "팝업·체험",
+      "curated": true
+    },
+    {
+      "title": "“산타도 쉬어 가는 집, 까사미아와 따듯한 크리스마스 보내세요” 까사미아, ‘REST HERE, SANTA’ 홀리데이 영상 공개",
+      "url": "https://www.shinsegaegroupnewsroom.com/casamia-unveils-rest-here-santa-holiday-film/",
+      "date": "2026-12-18T10:23:39+09:00",
+      "source": "신세계 뉴스룸",
+      "sector": "가구·생활용품",
+      "topic": "브랜드·캠페인",
       "curated": true
     }
   ]
