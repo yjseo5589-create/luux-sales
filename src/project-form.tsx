@@ -1,8 +1,9 @@
+import {customerTypes} from './customer-types';
 import {ChevronDown} from 'lucide-react';
 import {projectRoles,projectStages,projectStage,advertiserName,companyContacts,type ProjectRecord} from './projects';
 type Props={value:ProjectRecord;companies:ProjectRecord[];onChange:(r:ProjectRecord)=>void};
 export default function ProjectForm({value,companies,onChange}:Props){
- const companyField=(role:typeof projectRoles[number])=><label>{role.label}{role.required?' *':''}<span className="select-control"><select aria-label={role.label} required={role.required} value={value[role.key]||''} onChange={e=>onChange({...value,[role.key]:e.target.value,[role.contactKey]:''})}><option value="">{role.required?'거래처 선택':'없음'}</option>{[role.label,...['광고주','대행사','렙사','기타'].filter(t=>t!==role.label)].map(t=>{const group=companies.filter(c=>(c.type||'기타')===t);return !!group.length&&<optgroup key={t} label={t}>{group.map(c=><option value={c.id} key={c.id}>{c.name}</option>)}</optgroup>})}</select><ChevronDown size={16} aria-hidden="true"/></span></label>;
+ const companyField=(role:typeof projectRoles[number])=><label>{role.label}{role.required?' *':''}<span className="select-control"><select aria-label={role.label} required={role.required} value={value[role.key]||''} onChange={e=>onChange({...value,[role.key]:e.target.value,[role.contactKey]:''})}><option value="">{role.required?'거래처 선택':'없음'}</option>{[role.label,...customerTypes.filter(t=>t!==role.label)].map(t=>{const group=companies.filter(c=>(c.type||'기타')===t);return !!group.length&&<optgroup key={t} label={t}>{group.map(c=><option value={c.id} key={c.id}>{c.name}</option>)}</optgroup>})}</select><ChevronDown size={16} aria-hidden="true"/></span></label>;
  const contactField=(role:typeof projectRoles[number])=>{
   const company=companies.find(c=>c.id===value[role.key]);
   const owners=company?[company]:[...companies.filter(c=>c.type===role.label),...companies.filter(c=>c.type!==role.label)];

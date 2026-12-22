@@ -1,3 +1,4 @@
+import {customerTypes} from './customer-types';
 import { cloneElement, useLayoutEffect, useMemo, useRef, useState, type ReactElement, type ReactNode, type HTMLAttributes } from 'react';
 import { ChevronDown, ChevronRight, Mail } from 'lucide-react';
 import { advertiserName, projectStage, projectStages, type ProjectRecord } from './projects';
@@ -117,7 +118,7 @@ export function CustomerDirectory({ customers, logs, filter, onFilter, query, on
   return (
     <section className="card directory customers-directory" aria-label="거래처 목록">
       <div className="list-toolbar">
-        <ListTabs label="거래처 유형" options={['전체','광고주','대행사','렙사','기타']} filter={filter} onFilter={onFilter}/>
+        <ListTabs label="거래처 유형" options={['전체', ...customerTypes]} filter={filter} onFilter={onFilter}/>
         <span className="list-count" aria-live="polite">{customers.length}개사</span>
       </div>
       <div className="company-columns" aria-hidden="true">

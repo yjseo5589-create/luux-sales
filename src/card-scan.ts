@@ -1,4 +1,5 @@
 // 명함 사진을 Gemini(Firebase AI Logic)로 읽어 거래처 등록창에 채울 값을 만든다. 저장은 사용자가 확인한 뒤에만 한다.
+import {customerTypes} from './customer-types';
 import {getAI,getGenerativeModel,GoogleAIBackend,Schema,ThinkingLevel} from 'firebase/ai';
 import {initializeAppCheck,ReCaptchaEnterpriseProvider} from 'firebase/app-check';
 import {app} from './firebase-app';
@@ -8,7 +9,7 @@ export type CardResult={company:string;type:string;contact:string;position:strin
 const text=(description:string)=>Schema.string({description});
 const schema=Schema.object({properties:{
  company:text('회사명 하나. 한글과 영문이 함께 있으면 한글만 쓴다. 영문만 있으면 영문 그대로 쓰고 번역·음역하지 않는다. 법인 표기((주), 주식회사, Co., Ltd.)는 뺀다'),
- type:Schema.enumString({enum:['광고주','대행사','렙사','기타'],description:'룩스(디지털 옥외광고 매체) 기준 거래처 구분. 광고대행사는 대행사, 미디어렙·매체 판매 대행사는 렙사, 광고를 집행하는 브랜드·기업은 광고주, 판단이 어려우면 기타'}),
+ type:Schema.enumString({enum:[...customerTypes],description:'룩스(디지털 옥외광고 매체) 기준 거래처 구분. 광고대행사는 대행사, 미디어렙·매체 판매 대행사는 렙사, 광고 매체를 직접 보유하거나 운영하는 회사는 매체사, 광고를 집행하는 브랜드·기업은 광고주, 판단이 어려우면 기타'}),
  contact:text('사람 이름. 한글 이름이 있으면 한글 이름'),
  position:text('직급과 직책. 둘 다 있으면 "차장 / 팀장"처럼 " / "로 구분'),
  department:text('부서·팀'),
