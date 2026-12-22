@@ -750,3 +750,29 @@ body:has(.overlay) { overflow: hidden; }
     text-overflow: ellipsis;
   }
 }
+
+.activity-preview .entry-title svg {
+  align-self: center;
+  color: var(--muted);
+  flex: none;
+}
+.activity-members {
+  padding-left: calc(32px + var(--space-sm));
+  border-bottom: var(--rule-hair) solid var(--line);
+}
+.activity-members button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: var(--space-sm);
+  align-items: center;
+  width: 100%;
+  min-height: var(--size-touch);
+  padding-block: var(--space-xs);
+  text-align: left;
+  font-size: var(--text-sm);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  scroll-snap-align: start;
+}
+.activity-members button b { color: var(--ink); font-weight: 550; }
+.activity-members button:is(:hover, :focus-visible) { background: var(--pale); }

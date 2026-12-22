@@ -5,9 +5,10 @@ import {TaskSection} from './task-motion';
 import { Heading } from '@astryxdesign/core/Heading';
 import { HStack } from '@astryxdesign/core/HStack';
 import { NumberRoll } from './summary-motion';
-import { ChevronRight } from 'lucide-react';
+import { Fragment, useState } from 'react';
+import { ChevronDown, ChevronRight } from 'lucide-react';
 import { meetingParties } from './meetings';
-import { dashboardData } from './dashboard-data';
+import { dashboardData, groupActivities } from './dashboard-data';
 import { historyContactName } from './history';
 import { projectStage, projectDisplayRoles, advertiserName, type ProjectRecord } from './projects';
 export type DashboardScope = 'followups' | 'won' | 'lost';
@@ -111,12 +112,17 @@ export default function Dashboard({
   onSaveTasks,
 }: Props) {
   const data = dashboardData(rows, today);
+  const activities = groupActivities(data.activities);
+  const [expandedActivity, setExpandedActivity] = useState<string | null>(null);
   const due = groupTasks(rows).find(group => group.day === today)?.tasks ?? [];
   const remaining = due.filter(item => !item.done);
   const wideCounts = [data.won, data.lost, ...data.pipeline.map(({ projects }) => projects)]
     .some((group) => group.length >= 1000);
   const company = (id: string) =>
     rows.find((r) => r.kind === 'customer' && r.id === id)?.name || '거래처 미지정';
+  const byCompanyAndName = (a: ProjectRecord, b: ProjectRecord) =>
+    company(a.customer).localeCompare(company(b.customer), 'ko') ||
+    historyContactName(a, rows).localeCompare(historyContactName(b, rows), 'ko');
   const parties = (p: ProjectRecord) =>
     [
       ...projectDisplayRoles
@@ -204,28 +210,47 @@ export default function Dashboard({
         ))}
         {!data.upcomingMeetings.length && <Blank text="예정된 미팅이 없습니다." />}
       </Panel>
-      <Panel title="최근 활동" count={data.activities.length} action={onActivities}>
-        {data.activities.map((log) => {
+      <Panel title="최근 활동" count={activities.length} action={onActivities}>
+        {activities.map(({key, entries, companies, people}) => {
+          const log = entries[0];
+          const grouped = entries.length > 1;
+          const expanded = grouped && expandedActivity === key;
+          const title = companies > 1 ? companies + '개사' : company(log.customer);
+          const person = grouped ? (people === entries.length ? people + '명' : entries.length + '건') : historyContactName(log, rows);
           return (
-            <button className="agenda-row activity-preview" key={log.id} onClick={() => onLog(log)}>
-              <MarkIcon name={log.channel === '메일' ? 'mail' : log.channel === '전화' ? 'phone' : 'people'}/>
-              <span className="slot">
-                {log.date ? (
-                  <time dateTime={log.date} title={log.date.replaceAll('-', '.')} aria-label={log.date}>
-                    {dateLabel(log.date)}
-                  </time>
-                ) : '날짜 미기록'}
-              </span>
-              <span className="entry">
-                <span className="entry-title">
-                  <b title={company(log.customer)}>{company(log.customer)}</b>
-                  <small>
-                    {historyContactName(log, rows)} · {log.channel || '연락'}
-                  </small>
+            <Fragment key={key}>
+              <button className="agenda-row activity-preview"
+                aria-expanded={grouped ? expanded : undefined}
+                onClick={() => grouped ? setExpandedActivity(expanded ? null : key) : onLog(log)}>
+                <MarkIcon name={log.channel === '메일' ? 'mail' : log.channel === '전화' ? 'phone' : 'people'}/>
+                <span className="slot">
+                  {log.date ? (
+                    <time dateTime={log.date} title={log.date.replaceAll('-', '.')} aria-label={log.date}>
+                      {dateLabel(log.date)}
+                    </time>
+                  ) : '날짜 미기록'}
                 </span>
-                <span title={log.note}>{log.note}</span>
-              </span>
-            </button>
+                <span className="entry">
+                  <span className="entry-title">
+                    <b title={title}>{title}</b>
+                    <small>{person} · {log.channel || '연락'}</small>
+                    {grouped && (expanded ? <ChevronDown size={15}/> : <ChevronRight size={15}/>)}
+                  </span>
+                  <span title={log.note}>{log.note}</span>
+                </span>
+              </button>
+              {expanded && (
+                <div className="activity-members" role="group" aria-label="담당자별 연락 이력">
+                  {[...entries].sort(byCompanyAndName).map(item => (
+                    <button key={item.id} onClick={() => onLog(item)}>
+                      <span>{company(item.customer)}</span>
+                      <b>{historyContactName(item, rows)}</b>
+                      <ChevronRight size={14}/>
+                    </button>
+                  ))}
+                </div>
+              )}
+            </Fragment>
           );
         })}
         {!data.activities.length && <Blank text="아직 연락 기록이 없습니다." />}

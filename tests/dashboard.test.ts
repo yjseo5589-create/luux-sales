@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {withProjectTimeline,seoulDate} from '../src/project-timeline.ts';
-import {dashboardData} from '../src/dashboard-data.ts';
+import {dashboardData,groupActivities} from '../src/dashboard-data.ts';
 import {recordsRequest,STORAGE_KEY} from '../src/records.ts';
 const base={id:'p',kind:'deal',name:'검증 캠페인',agency:'agency',stage:'제안 준비'};
 const first=withProjectTimeline(undefined,base,'2026-10-01T00:00:00Z');
@@ -97,3 +97,24 @@ assert.equal(dashboardData(weekly,'2026-11-07').followups[0].days,7);
 assert.equal(dashboardData(weekly,'2026-11-08').followups[0].days,8);
 assert.equal(dashboardData([...weekly,{id:'new-contact',kind:'log',deal:'week',date:'2026-11-06',note:'최근 연락'}],'2026-11-07').followups.length,0);
 console.log('PASS: weekly follow-up threshold at six/seven/eight days, month boundary and latest-contact reset');
+
+const shared = Array.from({length:11}, (_,i) => ({
+ id:'shared'+i, kind:'log', customer:'company'+(i%7), contactId:'person'+i,
+ channel:'대면', note:i ? '행사 참석' : ' 행사  참석 ', date:'2026-12-22',
+}));
+const other = {...shared[0],id:'other',note:'제안서 전달'};
+const source = [shared[0],other,...shared.slice(1)];
+const grouped = groupActivities(source);
+assert.equal(grouped.length,2);
+assert.equal(grouped[0].companies,7);
+assert.equal(grouped[0].people,11);
+assert.deepEqual(grouped[0].entries,shared);
+assert.deepEqual(grouped[1].entries,[other]);
+assert.equal(source.length,12);
+for (const change of [{date:'2026-12-21'}, {channel:'메일'}, {deal:'another'}, {date:''}, {note:''}]) {
+ assert.equal(groupActivities([shared[0],{...shared[1],...change}]).length,2);
+}
+assert.equal(groupActivities(shared.map(log=>({...log,date:''}))).length,11);
+assert.equal(groupActivities([shared[0],{...shared[0],id:'repeat'}])[0].people,1);
+assert.equal(groupActivities(dashboardData(source,'2026-12-21').activities).length,0);
+console.log('PASS: dashboard groups shared activities without merging individual contact histories');

@@ -20,3 +20,22 @@ export function dashboardData(rows:ProjectRecord[],today:string){
  const upcomingMeetings=meetings.filter(meeting=>meeting.date>today);
  return {pipeline,followups,activities:logs,won,lost,todayMeetings,upcomingMeetings};
 }
+
+// Input is newest first. Only the dashboard preview collapses matching contact logs.
+export function groupActivities(logs: ProjectRecord[]) {
+  const groups = new Map<string, ProjectRecord[]>();
+  for (const log of logs) {
+    const note = log.note?.trim().replace(/\s+/g, ' ');
+    const key = validDay(log.date) && note && log.channel
+      ? JSON.stringify([log.date, log.channel, log.deal || '', note])
+      : log.id;
+    const group = groups.get(key);
+    if (group) group.push(log);
+    else groups.set(key, [log]);
+  }
+  return Array.from(groups, ([key, entries]) => ({
+    key, entries,
+    companies: new Set(entries.map(log => log.customer)).size,
+    people: new Set(entries.map(log => JSON.stringify([log.customer, log.contactId || log.contact || log.id]))).size,
+  }));
+}
