@@ -608,11 +608,15 @@ body:has(.overlay) { overflow: hidden; }
 .newsroom { color: var(--ink); min-width: 0; --news-row: 5.5rem; }
 .newsroom .news-grid {
   display: grid;
-  grid-template-columns: repeat(2,minmax(0,1fr));
+  grid-template-columns: repeat(3,minmax(0,1fr));
   gap: var(--dashboard-gap);
   align-items: stretch;
 }
 .newsroom .news-grid > :only-child { grid-column: 1 / -1; }
+@media (max-width: 68rem) {
+  .newsroom .news-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .newsroom .news-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
 .newsroom .news-desk {
   background: var(--paper);
   border-radius: var(--radius-card);

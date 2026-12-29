@@ -82,11 +82,11 @@ export default function Newsroom() {
     <HStack as="header" className="page-heading news-bar" hAlign="between" vAlign="center" gap={2}>
       <Heading level={1}>뉴스룸</Heading>
       <output className="sr-only" aria-live="polite">{count}건</output>
-      <label><select aria-label="업종 선택" value={sector} onChange={e=>setSelected(e.currentTarget.value)}>
-        <option value="">전체 업종</option>{options.map(name=><option key={name}>{name}</option>)}
+      <label><select aria-label="카테고리 선택" value={sector} onChange={e=>setSelected(e.currentTarget.value)}>
+        <option value="">전체 보기</option>{options.map(name=><option key={name}>{name}</option>)}
       </select><ChevronDown size={15} aria-hidden="true"/></label>
     </HStack>
-    <section className="news-grid news-groups" aria-label="업종별 기사">
+    <section className="news-grid news-groups" aria-label="카테고리별 기사">
       {[...groups].map(([name,items])=>
         <Desk key={JSON.stringify([name,sector,edition.updated])} name={name} items={items}/>)}
       {!count && <p role="status" className="dashboard-empty">조건에 맞는 기사가 없습니다.</p>}
