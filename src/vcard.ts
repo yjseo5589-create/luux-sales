@@ -1,4 +1,4 @@
-export type VCardContact={contact?:string;position?:string;department?:string;phone?:string;officePhone?:string;email?:string};
+export type VCardContact={contact?:string;position?:string;department?:string;phone?:string;officePhone?:string;sharedPhone?:string;email?:string};
 const clean=(value:string|undefined)=>(value||'').trim();
 const escapeText=(value:string)=>value.replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,');
 export const contactDisplayName=(company:string,person:VCardContact)=>[company,person.contact,person.position].map(clean).filter(Boolean).join(' ')||'연락처';
@@ -15,6 +15,7 @@ export function createVCard(company:string,person:VCardContact){
  if(clean(person.position))lines.push(`TITLE:${escapeText(clean(person.position))}`);
  if(clean(person.phone))lines.push(`TEL;TYPE=CELL:${escapeText(clean(person.phone))}`);
  if(clean(person.officePhone))lines.push(`TEL;TYPE=WORK,VOICE:${escapeText(clean(person.officePhone))}`);
+ if(clean(person.sharedPhone))lines.push(`TEL;TYPE=WORK,VOICE:${escapeText(clean(person.sharedPhone))}`);
  if(clean(person.email))lines.push(`EMAIL;TYPE=INTERNET,WORK:${escapeText(clean(person.email))}`);
  lines.push('END:VCARD');
  const filename=name.replace(/[<>:"/\\|?*\u0000-\u001f\u007f]/g,' ').replace(/\s+/g,' ').trim().slice(0,100)||'연락처';

@@ -15,3 +15,6 @@ for(const line of long.content.split('\r\n'))assert.ok(Buffer.byteLength(line,'u
 assert.equal(long.content.replace(/\r\n /g,'').includes(`FN:${'가'.repeat(90)} ${'나'.repeat(40)}\r\n`),true);
 assert.ok(!long.content.includes('\ufffd'));
 console.log('PASS: vCard names, contact fields, optional values, escaping, safe filenames and lossless UTF-8 line folding');
+
+const twoLines=createVCard('회사',{officePhone:'02-1111-0000',sharedPhone:'02-2222-0000'}).content;
+assert.deepEqual(twoLines.split('\r\n').filter(line=>line.startsWith('TEL')),['TEL;TYPE=WORK,VOICE:02-1111-0000','TEL;TYPE=WORK,VOICE:02-2222-0000']);

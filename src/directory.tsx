@@ -4,7 +4,7 @@ import { ChevronDown, ChevronRight, Mail } from 'lucide-react';
 import { advertiserName, projectStage, projectStages, type ProjectRecord } from './projects';
 import { toggleDisclosure } from './disclosure';
 
-type Person = { id:string; contact:string; position:string; department:string; phone:string; officePhone:string; email:string };
+type Person = { id:string; contact:string; position:string; department:string; phone:string; officePhone:string; sharedPhone?:string; email:string };
 type ListProps = {
   logs: ProjectRecord[];
   customers: ProjectRecord[];
@@ -98,7 +98,14 @@ function Contact({person}: {person: Person}) {
       </div>
       <div className="contact-numbers">
         {([['phone','휴대전화'],['officePhone','회사 전화']] as const).map(([field, label]) =>
-          person[field] ? <a key={field} aria-label={label+' '+person[field]} className="contact-value-link" href={'tel:' + person[field].replace(/[^+0-9]/g,'')}>
+          field==='officePhone' && person.sharedPhone ? (
+            <span className="office-lines" key={field}>
+              {([['officePhone','직통'],['sharedPhone','공용']] as const).map(([key,title]) => person[key] &&
+                <a key={key} className="contact-value-link" href={'tel:'+person[key].replace(/[^+0-9]/g,'')}>
+                  <small>{title}</small>{person[key]}
+                </a>)}
+            </span>
+          ) : person[field] ? <a key={field} aria-label={label+' '+person[field]} className="contact-value-link" href={'tel:' + person[field].replace(/[^+0-9]/g,'')}>
             <small>{label}</small>{person[field]}
           </a> : cloneElement(missing, {key: field})
         )}

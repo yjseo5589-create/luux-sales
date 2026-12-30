@@ -68,3 +68,10 @@ assert.equal(filterProjects(searchable,'새 담당자')[0].id,'search-project');
 assert.equal(filterProjects(searchable,'미디어팀')[0].id,'search-project');
 assert.equal(filterProjects(searchable,'관련없는 담당자').length,0);
 console.log('PASS: project search follows the current assigned contact and department');
+
+const operated = {id:'operated',kind:'deal',name:'연계 행사',customer:'d',customerRole:'operator',advertiserContactId:'dp',advertiserName:'행사 주최사',stage:'제안 완료'};
+const {advertiserName}=await import('../src/projects.ts');
+assert.equal(advertiserName(operated,companies),'행사 주최사');
+assert.equal(advertiserName(deal,companies),'회사a');
+assert.equal((await request([operated,{...agencyLog,id:'operator-call',customer:'d',contactId:'dp',deal:operated.id}])).status,200);
+for(const query of ['담당d','회사d','행사 주최사'])assert.equal(filterProjects([...companies,operated],query)[0].id,operated.id);

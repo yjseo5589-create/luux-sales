@@ -8,7 +8,10 @@ export const projectRoles=[
 export function companyContacts(r:ProjectRecord|undefined){return r?.contacts?.length?r.contacts:r?[{id:r.id+'-contact',contact:r.contact||'',position:r.position||'',department:r.department||'',phone:r.phone||'',officePhone:r.officePhone||'',email:r.email||''}]:[];}
 export function projectCompanyIds(r:ProjectRecord):string[]{return [...new Set([r.customer,r.agency,r.rep].filter(Boolean))] as string[];}
 export const projectDisplayRoles=[projectRoles[1],projectRoles[2],projectRoles[0]];
-export function advertiserName(r:ProjectRecord,rows:ProjectRecord[]):string{return rows.find(c=>c.kind==='customer'&&c.id===r.customer)?.name||r.advertiserName||'';}
+// An operating partner can handle the campaign for a separately named advertiser.
+export function advertiserName(r:ProjectRecord,rows:ProjectRecord[]):string{
+ if(r.customerRole==='operator')return r.advertiserName||'';
+ return rows.find(c=>c.kind==='customer'&&c.id===r.customer)?.name||r.advertiserName||'';}
 export function projectStage(r:ProjectRecord):string{
  if(projectStages.includes(r.stage))return r.stage;
  if(r.stage==='결과 확정')return projectResult(r)==='성공'?'수주':projectResult(r)==='실패'?'미수주':'협의 중';

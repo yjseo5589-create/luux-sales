@@ -571,3 +571,7 @@
   .directory .directory-tabs button { font-size: var(--text-label); }
   .directory .directory-tabs { gap: var(--space-sm); }
 }
+
+.contact-numbers .office-lines { display: grid; gap: var(--space-2xs); }
+.contact-numbers .office-lines a { display: flex; align-items: center; gap: var(--space-xs); }
+.contact-numbers .office-lines small { color: var(--muted); font-size: var(--caption); }
