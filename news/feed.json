@@ -1,20 +1,155 @@
 {
-  "updated": "2026-12-31T07:05:49+09:00",
+  "updated": "2027-01-01T07:05:37+09:00",
   "stories": [
     {
-      "title": "211개 지자체, 옥외광고물·경관심의 규제 631건 개선",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWOVo0UDU2RE5aV0w0ZG1lOTl4N3g4THl0NURuQUFxLWJrdHpicHlTamUwMjJPRWszUzdjSmtiWWNqRzkzd0Z3VnlVRkRETlQyRlpNQ0FVX0ZvdXBDM01Nci1UTkNkYkFvNHdoUVF3?oc=5",
-      "date": "2026-12-30T16:37:54+09:00",
-      "source": "아시아투데이",
+      "title": "'해치'와 '쥬만지' 만났다… 1월 서울 도심 전광판에 펼쳐지는 모험",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpYnFSZ2dHUWEwcXNpbGdFUzVnN185bVdyc1ZWMzB1M2ZDTmoxNEZSX2VMQ2dfWDhiWHJvOXBMM2R5Q2pUN0huaWFoMmRySDRIUTdGRlppbUl4ekU?oc=5",
+      "date": "2026-12-31T09:49:23+09:00",
+      "source": "씨네플레이",
+      "sector": "옥외광고",
+      "topic": "집행 사례",
+      "curated": true
+    },
+    {
+      "title": "[정책 짚어보기]서울 강서구, 규제특례로 이동로봇 광고 실증…옥외광고 제도 개선 추진",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TMFB1d0RyYmVaNjE5Q2w5M0MwYWhZc3dHZm5xdC1ZR0tvXy1HdlljU01EV0thYll0QXNjeU1nWjY0MFNtMlJHdWYza0JMcVViWC1lTWU2NHBzeWFtYVREYg?oc=5",
+      "date": "2026-12-31T23:04:12+09:00",
+      "source": "NSP통신",
       "sector": "옥외광고",
       "topic": "정책·규제",
       "curated": true
     },
     {
-      "title": "옥외광고 규제 풀린 광화문·명동…전광판 16곳서 새해 카운트다운",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qeWQ2akk0bFJxbnB3b2xSOC1IZmtUQVZZa18zU21ReEExOS1aOGEtVjhiWW1QV2MzcHI3VE9DeDFVekVVVjhiSjhHREhaem5ub3F6aVloWmhqQQ?oc=5",
-      "date": "2026-12-28T15:13:09+09:00",
+      "title": "인천시, 골목형상점가 59곳에 '전자게시대' 허용…옥외광고 규제도 완화",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84TWk5bUdrZ3pZR0F4X25TeGtQT3F2VzNWYmlXSW9lbW5DS0trejJsLWMxTW5SWnViVTJRU2FxYjFGY2NGRVJLa0tkUENRZw?oc=5",
+      "date": "2026-12-31T16:29:31+09:00",
+      "source": "전자신문",
+      "sector": "옥외광고",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "송파구 석촌호수 '더 스피어', 눈 덮인 유럽 거리로 변신 [구청 브리프]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FNGlmQWJUTGlPaGw4OUZScEpadHZkZkg3UEdYUHk0VWpuRWUwTFluTkhZRkNRWEFwX1d3SjMzZ1NnWFZKckxpSF85aHc5WGlpaE8ycmc0TU1odw?oc=5",
+      "date": "2026-12-31T09:36:19+09:00",
       "source": "한국경제",
+      "sector": "옥외광고",
+      "topic": "매체 동향",
+      "curated": true
+    },
+    {
+      "title": "비비랩, 영국 부츠 입점 맞춰 런던 레스터 스퀘어 옥외광고 진행",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uelhsbk55Vk1nN2xlTV9OX0F2YnFfa1JaUGtFWVRsRmlCcHZzM2FoNzduRmFiRFJuOUhEenN3ejFDWW1ETVU1bGdhQ0NQTEU5ekV3UDBMNl9XQjJHcFlrRC1Od1JBOEpsSEl6U3B2cHp3Ny1v?oc=5",
+      "date": "2026-12-31T09:00:00+09:00",
+      "source": "스타데일리뉴스",
+      "sector": "옥외광고",
+      "topic": "집행 사례",
+      "curated": true
+    },
+    {
+      "title": "명동서 약국 쇼핑하고 빵지순례까지… 서울 찾은 외국인, 카드 소비액 11조원 돌파",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQW85Yks0cFlyX1E3a01iMUFlMHhWSG5XblJPQ3UxUTl4RHJ5Wm5vX2xwblJBcF9xZlRKT25TZVRDLUhwVUNUSC02Tlhpc1YwaUx4MlR3?oc=5",
+      "date": "2026-12-31T07:56:25+09:00",
+      "source": "헤럴드경제",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "링크드인 게시물의 외부 링크, 본문에 넣을까 댓글에 달까?",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30193",
+      "date": "2027-01-01T00:00:00+09:00",
+      "source": "매드타임스",
+      "sector": "광고·마케팅",
+      "topic": "효과·측정",
+      "curated": true
+    },
+    {
+      "title": "프라다도 'AI 지우기'…요즘 광고판 '사람 냄새' 솔솔",
+      "url": "https://www.hankyung.com/article/2026123140391",
+      "date": "2026-12-31T17:25:03+09:00",
+      "source": "한국경제",
+      "sector": "광고·마케팅",
+      "topic": "전략 분석",
+      "curated": true
+    },
+    {
+      "title": "조회수는 높은데 구매가 없다면? 인플루언서 브리프에서 바꿔야 할 것들",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uS2dKcnE0SG9JR1duZ3dJZmVGZ19iaG0wMW9yM3g4ekZDZFB0NWtObkoxSzNuS3BKbW5Ea2hiUkFPSlJ6VDBkU1RtTFg2QXJkZi01cDVVNkRNMHg2bWtHMjV6d1c3Smtqc3RmQVVn?oc=5",
+      "date": "2026-12-31T14:42:00+09:00",
+      "source": "오픈애즈",
+      "sector": "광고·마케팅",
+      "topic": "전략 분석",
+      "curated": true
+    },
+    {
+      "title": "시장조사에서 광고 집행까지… 합성 데이터, 마케팅에 어떻게 활용할 수 있을까?",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30220",
+      "date": "2027-01-01T00:00:00+09:00",
+      "source": "매드타임스",
+      "sector": "광고·마케팅",
+      "topic": "전략 분석",
+      "curated": true
+    },
+    {
+      "title": "AI 관련 저작권 쟁점 궁금하다면…문체부, 사례집 발간",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90SUkxY3ctUnZNbnh5MTNiTTNxUW91ekE3QVE0SUZGa29jemRsRDd5TmVfU1JzYjV2UnhTTFZBY1FpUVZrbC0zMENHQnlSaFZBTVdoakNEenRvRDJCY1d0NtIBYEFVX3lxTE90SUkxY3ctUnZNbnh5MTNiTTNxUW91ekE3QVE0SUZGa29jemRsRDd5TmVfU1JzYjV2UnhTTFZBY1FpUVZrbC0zMENHQnlSaFZBTVdoakNEenRvRDJCY1d0Ng?oc=5",
+      "date": "2026-12-31T08:00:02+09:00",
+      "source": "연합뉴스",
+      "sector": "AI",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "AI 에이전트 ‘버드’ 키우는 네이버, 건당 6원에 웹사이트 조작하는 모델 공개",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREsxRE5BZWNHZTV6QVFlMUd1ajhodmlpSkpSZmZ5WkFwN29RcVJObm9yOUMtWF8wbDZTUjRtMGt1YVI3aElOSWVJV1NNeURoNmwwNUZFanQ5MnlwWDNDTHF4d2VzZC1XdmJ5UGo0NjhOZnkwN013TzEzTUNOaW5EbkVn0gGWAUFVX3lxTE1Fd1dXR2l0ZzFNMFZMeDdYVXd3amxESHFPNjlKUE9qYVZ2YWREWGh4R2l1S09WeENFdndJQlcxc2xod2MtRHBmZ0FsN2pKdm5fcUJrZFYySnc3SFBFYWxSelRCV2dMT0JuU3hodE1CN3hTZ3QxME1kUEgzTU5JM3VGdW15Z280RDFXWmE3MG1QdzljRnJXQQ?oc=5",
+      "date": "2026-12-31T16:40:00+09:00",
+      "source": "Chosunbiz",
+      "sector": "AI",
+      "topic": "모델·연구",
+      "curated": true
+    },
+    {
+      "title": "카카오, AI 안전 기준 강화…\"결제·계약 전 사람 승인 필수\"",
+      "url": "https://www.yna.co.kr/view/AKR20261231057000017",
+      "date": "2026-12-31T10:42:00+09:00",
+      "source": "연합뉴스",
+      "sector": "AI",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "컴투스엔, 생성형 AI 기반 사전시각화 도구 개발… 영화·OTT 현장 활용성 평가 추진",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NT284ZF93MFI4RHRRNFB5WjEySldoamxnUVo3S2lzZzA2TVJEdjVUQ3dCTThiUVRvY2EyQkwtNTRYMTl3NGJja1RudGRjZTk0UV9LbXhR?oc=5",
+      "date": "2026-12-31T09:06:43+09:00",
+      "source": "중앙일보",
+      "sector": "AI",
+      "topic": "콘텐츠 제작",
+      "curated": true
+    },
+    {
+      "title": "개인용 AI 에이전트 확산...은행들은 계좌 접근 제한",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UZmlwZ0FUampsY05xdmYxVzVWdkN4Q3NJdVg0UnNtQWNrdTV6UTMwcHRzLXJFTlFHc0NYLWE1ZWZaTnZXbWJqMHZwaVU4MHM3VXdSUlBoNzZRTWk1bWxwSHZhN19XdGJrNGdlRUxYNzdxdUE?oc=5",
+      "date": "2027-01-01T06:31:30+09:00",
+      "source": "디지털투데이",
+      "sector": "AI",
+      "topic": "에이전트",
+      "curated": true
+    },
+    {
+      "title": "[해외 크리에이티브] 히말라야를 떠난 레고의 예티, 뉴욕 록펠러센터에 나타났다",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30225",
+      "date": "2027-01-01T00:00:00+09:00",
+      "source": "매드타임스",
+      "sector": "옥외광고",
+      "topic": "집행 사례",
+      "curated": true
+    },
+    {
+      "title": "211개 지자체, 옥외광고물·경관심의 규제 631건 개선",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWOVo0UDU2RE5aV0w0ZG1lOTl4N3g4THl0NURuQUFxLWJrdHpicHlTamUwMjJPRWszUzdjSmtiWWNqRzkzd0Z3VnlVRkRETlQyRlpNQ0FVX0ZvdXBDM01Nci1UTkNkYkFvNHdoUVF3?oc=5",
+      "date": "2026-12-30T16:37:54+09:00",
+      "source": "아시아투데이",
       "sector": "옥외광고",
       "topic": "정책·규제",
       "curated": true
@@ -44,105 +179,6 @@
       "source": "매드타임스",
       "sector": "옥외광고",
       "topic": "기술·측정",
-      "curated": true
-    },
-    {
-      "title": "TV·유료방송 줄고 OTT 늘었다…달라진 시청 습관",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hbGVNbG45OFFuaGswc1VKSVVzeEQwSmZZWW5zTm9IZ29JUWdPUWRkLVVlQ1hkRUNEN2ptbzhldlkzU2dkRTBteFVlVQ?oc=5",
-      "date": "2026-12-30T14:25:00+09:00",
-      "source": "재경일보",
-      "sector": "광고·마케팅",
-      "topic": "미디어 이용",
-      "curated": true
-    },
-    {
-      "title": "광고 클릭은 늘었는데 문의가 ‘0건’인 이유",
-      "source": "매드타임스",
-      "date": "2026-12-31T00:00:00+09:00",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30219",
-      "sector": "광고·마케팅",
-      "topic": "효과·측정",
-      "curated": true
-    },
-    {
-      "title": "[현장] AI 검색 시대 '선택받는 브랜드'가 되려면? GEO 마케팅 전략 A to Z",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54R2dTQ3RyeW5QdjZFTFpQbndFSDAzaG9BQXNULXJ4eGt6blZaQ0lHb2d5bmRGcUFLTmVUSkpla2VRMTNybFVEUE9EZnQ3MDU1N2pkSjVLWENRLTZ4anJKTF85Z1NKMTN0VkxocQ?oc=5",
-      "date": "2026-12-30T11:04:25+09:00",
-      "source": "브랜드뉴스",
-      "sector": "광고·마케팅",
-      "topic": "전략 분석",
-      "curated": true
-    },
-    {
-      "title": "[2026 소비 트렌드 결산 PART 2] 줄 서고, 구하러 다니고, 식감으로 고른 '작게 즐기는 소비'",
-      "source": "오픈애즈",
-      "date": "2026-12-30T11:00:00+09:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BSWxwN2Uzb3BIa1FXQVpOOGhjZE5OMHFBelJ0RjJTMkMyU2ltZWxScnZxM3dPeDV0T3NhZXlEYjFvSWRVajJidUc4V21Ec0tnTkN0b0xfSEVDbkFuNm5NRDdMdzFNZW9MdTFFTmRn?oc=5",
-      "sector": "광고·마케팅",
-      "topic": "소비자 행동",
-      "curated": true
-    },
-    {
-      "title": "디지털 광고 시장 11조원, 성장 속도 못따라가는 인프라… \"광고주·대행사·매체사 '협업' 필요\"",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UR0JFMGZQZUJIdVpmWnlaVGhsYzZ6YnRMcVpSZENUbjBZb2lRVWg4STMyN2FzYmlPdmd3Z0NmS096cENGZ3hjYy1wa2R3enhLMlFodGU0ZUdGYTlZamozbUtIQlNWX05CQnVDRUZpY0VmbVVnTXBYbUxhaTFRdw?oc=5",
-      "date": "2026-12-30T08:00:00+09:00",
-      "source": "브랜드브리프",
-      "sector": "광고·마케팅",
-      "topic": "광고 시장",
-      "curated": true
-    },
-    {
-      "title": "민관 9조원 이상 투입 세계 최상위AI 개발…내년 합작기업 출범",
-      "source": "연합뉴스",
-      "date": "2026-12-30T16:00:01+09:00",
-      "url": "https://www.yna.co.kr/view/AKR20261230120400017",
-      "sector": "AI",
-      "topic": "정책·규제",
-      "curated": true
-    },
-    {
-      "title": "X 광고, 클로드와 챗GPT로 집행…AI가 쓰는 기능 23개서 101개로",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtU3BtRVQtRmx0SjF2cEtLakFQTUoyQjdXZ193YURXOHo1TGotbmdmaXpaMGs2X2RnenZkN0t0NzRnckFfeXV4bkNPN0F2U3hKdEdWaw?oc=5",
-      "date": "2026-12-30T10:04:40+09:00",
-      "source": "AI 매터스",
-      "sector": "AI",
-      "topic": "도구·서비스",
-      "curated": true
-    },
-    {
-      "title": "[인터뷰] “AI 시대, 광고의 형식에는 더 이상 한계가 없습니다” 이한규 먼프 공동대표 이것 어떤 게 더 좋을까?",
-      "source": "매드타임스",
-      "date": "2026-12-31T00:00:00+09:00",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30218",
-      "sector": "AI",
-      "topic": "콘텐츠 제작",
-      "curated": true
-    },
-    {
-      "title": "금융도 'AI 비서' 시대 열린다…사람 대신 카드결제·계좌이체",
-      "url": "https://www.hankyung.com/article/2026123018271",
-      "date": "2026-12-30T17:30:07+09:00",
-      "source": "한국경제",
-      "sector": "AI",
-      "topic": "에이전트",
-      "curated": true
-    },
-    {
-      "title": "힉스필드, 아르투와 한국 독점 파트너십…AI 영상 콘텐츠 제작 지원",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBieXFOZ0t4RTFkdEF1VEpUWVJaZGs2NkFpcE80R3pFdXZUTDV2S2hBUUExUVFQMjBLdVF6SGtONkVZMTk1NXBOa2RCWS01NEJFS1RkM2dXUm9NV29yOE1DMUZ1eThQbDBp?oc=5",
-      "date": "2026-12-31T00:48:34+09:00",
-      "source": "IT타임스",
-      "sector": "AI",
-      "topic": "콘텐츠 제작",
-      "curated": true
-    },
-    {
-      "title": "용인특례시, 포은아트홀 미디어파사드 새해맞이 영상 송출",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6dnEwZm41M2Z0ckVkSE95UWNuRkpUMFExT2dIY3I4ZDZvZHlaWW5sM0lOLTdaNlBDLWp4N0c0TlhFT0NFWjN1T0RzaW5fbkFZZXFHaC0wUXh6YW5mY2NsSURn?oc=5",
-      "date": "2026-12-30T08:10:04+09:00",
-      "source": "경기남부뉴스",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
       "curated": true
     },
     {
@@ -188,15 +224,6 @@
       "source": "한국IT산업뉴스",
       "sector": "옥외광고",
       "topic": "매체 동향",
-      "curated": true
-    },
-    {
-      "title": "서울 보신각 제야의 종 타종행사, '붉은 양' 미디어파사드로 새해 맞이",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pcVY4TUp2dEpaNW1vRkxPT0RZZ0wxZHNMQ3ExU0R2R1o0aGQ0bHkyUWxRdWdjc1ZOQlF4LUltZXFjYlRBQ2Y3SHlQRWhQaW5rOGEwNHlDRWpsZw?oc=5",
-      "date": "2026-12-27T11:15:00+09:00",
-      "source": "아주경제",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
       "curated": true
     },
     {
@@ -299,15 +326,6 @@
       "curated": true
     },
     {
-      "title": "롯데百, 명동 미디어파사드에서 새해맞이 카운트다운…명동·잠실서 불꽃축제·레이저 쇼 펼친다",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwU0NGcDRHWE5uRnhDNEYzRERjTGRwTEQwcWJLY2FkMGktTVB5aHpDTGhjOTUxSllnOXR3aDBXQl9EWkR5RmdVdUJnZzkzTnVZUWdlWg?oc=5",
-      "date": "2026-12-23T15:38:26+09:00",
-      "source": "세계일보",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
-      "curated": true
-    },
-    {
       "title": "해운대스퀘어 초대형 전광판에 ‘내 모습’이 뜬다… 겨울맞이 ‘조곰이 매직쇼’ 가동",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvYndfUTVRbU1vMGNCSDJPbjFSbG9NSDdCYnZtSE5oOF9icU9TTHVLc1JvRlBvREJNNEd4TjR5dHJvYi1BYU5fSWxkU1NlR0NjbGhoT0lxSWZUczZEMWhyYjliZGN3QVk?oc=5",
       "date": "2026-12-23T15:50:26+09:00",
@@ -366,15 +384,6 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4QnNNQ0dXSFQ0d1FIb1c4N1RkRm8wZHJ5N0d2V0ozc0FTajByQzhqMnY1NXpneEZOM3hxMW9BdVRjblUzVk52eDI5TTBKc1JMMFdHZk5Sckd3TTFkSGxqUER4NGM3bFJoUjJBQ3JvSHgyZGEwWFVSUFlpQ0oxZw?oc=5",
       "date": "2026-12-22T08:00:00+09:00",
       "source": "브랜드브리프",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
-      "curated": true
-    },
-    {
-      "title": "“스키즈, 팬덤 파워도 역대급”…결성 9주년 기념 합정역 달군다",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4yT3dIa01wdHBpUC1pNUd3N0pDZmVQZ1h6cDZhcmxJZ2xXZmZ1Wl9zYy1nM0VFR042TWs3d2R6a2ZGWlNtcVE?oc=5",
-      "date": "2026-12-22T08:45:28+09:00",
-      "source": "매일경제",
       "sector": "옥외광고",
       "topic": "집행 사례",
       "curated": true
@@ -467,15 +476,6 @@
       "source": "저스트 이코노믹스",
       "sector": "옥외광고",
       "topic": "매체 동향",
-      "curated": true
-    },
-    {
-      "title": "버스데이, ‘서울라이트 DDP 2026 겨울’서 연말 맞이 미디어아트 선보인다",
-      "url": "https://www.newswire.co.kr/newsRead.php?no=1049689&sourceType=rss",
-      "date": "2026-12-17T14:24:29+09:00",
-      "source": "뉴스와이어",
-      "sector": "옥외광고",
-      "topic": "집행 사례",
       "curated": true
     },
     {
@@ -641,6 +641,105 @@
       "curated": true
     },
     {
+      "title": "올리브영 구매 회원 연평균 10회 결제…온·오프라인 병행",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SOEdGYUlORUw1U1VjY2EwSXJyVk1fbnN2Sm5TdkI5Z0hzeVAzbXBJR3pSQXpZek8wVm1kdWFlM2p6N3d5QVNtQjVOS3hFbFUzX2hWYmg3QTFzMHU5RjF6U2VHV3V5Sm5BWGZV?oc=5",
+      "date": "2026-12-31T11:31:37+09:00",
+      "source": "라이센스뉴스",
+      "sector": "광고·마케팅",
+      "topic": "구매 행동",
+      "curated": true
+    },
+    {
+      "title": "[詳報-2026식품소비행태] ① 고물가 시대 식품 소비의 역설…무조건 줄이지 않고 선택적으로 바꾼다",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EY0NTZWlJaGlJU21wN2tIZWk3QjdDbW9qTlBPamc5YWNvdTNXck8yeFpXXzZZMXhjNFNaZFFXZml3R29QU0VnR2sySGlnODdDaFJReGQ5OWl6SVp5dWFnMGkwbWRpUk55TGJ0dg?oc=5",
+      "date": "2026-12-31T19:47:00+09:00",
+      "source": "푸드아이콘",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "생활비 아끼고 취향 맞추고…2026 인기 카드 보니",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQSEU2UVVKbFM0YktiUHU5TE1fNThLbkNKeFhKVGlPaDlSQ0FTVkVlNHdBTmRSdE5OUWdDQWhzUWN1VUtHTmxkZ3VmU3MxbkhPY3JvZQ?oc=5",
+      "date": "2026-12-31T14:20:49+09:00",
+      "source": "매일경제",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "2027 올영세일, 예상 일정 및 광고 전략 총정리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0T2ZWRHZBVnFwamdfTk9wVFk0VkQ5ZHQtX1JVT29aeDFYZndBb3BRVmVmbGlHOE9wT0FBRU1EeEt1VW1SR0hCMFI5VjhLQzRUZmpRUUNaY3kzZzhYczNzbnh1S2hkSkNFWFdLS2Fn?oc=5",
+      "date": "2026-12-31T08:40:00+09:00",
+      "source": "오픈애즈",
+      "sector": "광고·마케팅",
+      "topic": "전략 분석",
+      "curated": true
+    },
+    {
+      "title": "[임실근의 단상] 2027년 소비 트렌드와 유통산업의 변화",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVo3QVZobmFvM1lscnRXbEdVOVliZ2hRR2hkblQ2dThnMXhkdlYxUEJXRVpQMnBJdS1QT1dHdFRSNFdWNk9GMHJRVDkzQ2d6U2JqWm5maWxvSm96Vm1xWF9qOWhTTkI0MjhRcElQVWYweGFqUkUyY2t6blVsZ0N0enRZREc?oc=5",
+      "date": "2026-12-31T14:08:56+09:00",
+      "source": "글로벌이코노믹",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "가맹점주 협상력 커진다…10% 모이면 광고비·물품값 협의",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzdHkxaC1hV3VNSy01NWpaenpZb3c2U0hrVHVkTzdaV3I5ak84OGh4azlTdFU3eHFFSUJNcFdLaXczdXlEX0hRdS1HVmtWN0FDQTM5OGRsOW4xYUQ3OXV0MERFY21Na0lIX3ZtdV9oMNIBc0FVX3lxTFBIT09pTmE3QUpIMU9PbUREMUIyMFNfU0luR3U2UUdUcDZyOHVWc3pSWGFBS0JCUkQtekFBaWVuZGg5Smg3bWxsZlVaQ3hyVE5mX3JtSml5eEtWMWpFM0QtS3pkdllvTE9hUE5aT3czTXVBRGM?oc=5",
+      "date": "2026-12-29T14:59:25+09:00",
+      "source": "시사저널",
+      "sector": "광고·마케팅",
+      "topic": "광고 시장",
+      "curated": true
+    },
+    {
+      "title": "TV·유료방송 줄고 OTT 늘었다…달라진 시청 습관",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hbGVNbG45OFFuaGswc1VKSVVzeEQwSmZZWW5zTm9IZ29JUWdPUWRkLVVlQ1hkRUNEN2ptbzhldlkzU2dkRTBteFVlVQ?oc=5",
+      "date": "2026-12-30T14:25:00+09:00",
+      "source": "재경일보",
+      "sector": "광고·마케팅",
+      "topic": "미디어 이용",
+      "curated": true
+    },
+    {
+      "title": "광고 클릭은 늘었는데 문의가 ‘0건’인 이유",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30219",
+      "date": "2026-12-31T00:00:00+09:00",
+      "source": "매드타임스",
+      "sector": "광고·마케팅",
+      "topic": "효과·측정",
+      "curated": true
+    },
+    {
+      "title": "[현장] AI 검색 시대 '선택받는 브랜드'가 되려면? GEO 마케팅 전략 A to Z",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54R2dTQ3RyeW5QdjZFTFpQbndFSDAzaG9BQXNULXJ4eGt6blZaQ0lHb2d5bmRGcUFLTmVUSkpla2VRMTNybFVEUE9EZnQ3MDU1N2pkSjVLWENRLTZ4anJKTF85Z1NKMTN0VkxocQ?oc=5",
+      "date": "2026-12-30T11:04:25+09:00",
+      "source": "브랜드뉴스",
+      "sector": "광고·마케팅",
+      "topic": "전략 분석",
+      "curated": true
+    },
+    {
+      "title": "[2026 소비 트렌드 결산 PART 2] 줄 서고, 구하러 다니고, 식감으로 고른 '작게 즐기는 소비'",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BSWxwN2Uzb3BIa1FXQVpOOGhjZE5OMHFBelJ0RjJTMkMyU2ltZWxScnZxM3dPeDV0T3NhZXlEYjFvSWRVajJidUc4V21Ec0tnTkN0b0xfSEVDbkFuNm5NRDdMdzFNZW9MdTFFTmRn?oc=5",
+      "date": "2026-12-30T11:00:00+09:00",
+      "source": "오픈애즈",
+      "sector": "광고·마케팅",
+      "topic": "소비자 행동",
+      "curated": true
+    },
+    {
+      "title": "디지털 광고 시장 11조원, 성장 속도 못따라가는 인프라… \"광고주·대행사·매체사 '협업' 필요\"",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UR0JFMGZQZUJIdVpmWnlaVGhsYzZ6YnRMcVpSZENUbjBZb2lRVWg4STMyN2FzYmlPdmd3Z0NmS096cENGZ3hjYy1wa2R3enhLMlFodGU0ZUdGYTlZamozbUtIQlNWX05CQnVDRUZpY0VmbVVnTXBYbUxhaTFRdw?oc=5",
+      "date": "2026-12-30T08:00:00+09:00",
+      "source": "브랜드브리프",
+      "sector": "광고·마케팅",
+      "topic": "광고 시장",
+      "curated": true
+    },
+    {
       "title": "“앉아서 월 25만원씩 번다”…AI비서가 알아서 경품 싹쓸이",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NTXdoSFhrTGVLUmhMdHF4T1BjSWdocW5HQXJuRkxHcUVFMDU4M1h4RjBCMktJOUtyWXVod2VFS2N0bUJVdFlZX1ZhN0FOZUdyeXRibVRn?oc=5",
       "date": "2026-12-31T00:25:03+09:00",
@@ -660,36 +759,36 @@
     },
     {
       "title": "“AI 시대, 데이터가 경쟁력이라면서” 예산 삭감으로 28년 역사의 광고정보센터가 문 닫는다",
-      "source": "매드타임스",
-      "date": "2026-12-30T11:09:00+09:00",
       "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30216",
+      "date": "2026-12-30T11:09:00+09:00",
+      "source": "매드타임스",
       "sector": "광고·마케팅",
       "topic": "광고 시장",
       "curated": true
     },
     {
       "title": "미국 틱톡샵 광고비 새해엔 어떤 상품에 써야 할까",
-      "source": "오픈애즈",
-      "date": "2026-12-30T14:48:00+09:00",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jVS11dGNWT2R2d2cyemt1bUs2V0lJVnFkTVJiRk0wMFJNZnlOUWdFd09OQUlMaWwzQlRFb3JnQ3Y0SnJldXZHZm53NExqRVBqYjVMZUVKR2RkSnBjenVGaWhqNm5MZkN4eUk0Y0ln?oc=5",
+      "date": "2026-12-30T14:48:00+09:00",
+      "source": "오픈애즈",
       "sector": "광고·마케팅",
       "topic": "광고 시장",
       "curated": true
     },
     {
       "title": "[해외 크리에이티브] 하쿠호도 퍼스트와 토요타는 왜 자동차를 없애고 속도만 남겼을까?",
-      "source": "매드타임스",
-      "date": "2026-12-31T00:00:00+09:00",
       "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30214",
+      "date": "2026-12-31T00:00:00+09:00",
+      "source": "매드타임스",
       "sector": "광고·마케팅",
       "topic": "전략 분석",
       "curated": true
     },
     {
       "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
-      "source": "한국경제",
-      "date": "2026-12-30T20:00:04+09:00",
       "url": "https://www.hankyung.com/article/202612299525i",
+      "date": "2026-12-30T20:00:04+09:00",
+      "source": "한국경제",
       "sector": "광고·마케팅",
       "topic": "전략 분석",
       "curated": true
@@ -1236,9 +1335,9 @@
     },
     {
       "title": "\"연간 1600회 방문부터 5천만원 구매까지\"…CU, 고객 데이터로 본 편의점 소비 트렌드",
-      "source": "스마트경제",
-      "date": "2026-12-24T11:15:00+09:00",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fTTExWnhFM2lobHFMNkdEUkFNY2dCa0lQNXF6T0NpVDU4Z25pYmhhMXBmcVFvY3owelFXeTltRFpCLVBGYVFCSDZsYTdHc3hQRFlWTGFTMEdmem5wa3QwQy1OMDlRdWYxUnJtaDVIeUY?oc=5",
+      "date": "2026-12-24T11:15:00+09:00",
+      "source": "스마트경제",
       "sector": "광고·마케팅",
       "topic": "소비자 행동",
       "curated": true
@@ -1425,9 +1524,9 @@
     },
     {
       "title": "bhc, 2026년 판매 데이터로 본 치킨 소비 트렌드 공개",
-      "source": "스페셜타임스",
-      "date": "2026-12-21T10:36:58+09:00",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSmdLU0Y0WlpGU1lCU2pNQWZ4NThQOG5odFA2Sks5MThCTFBQWXFlLWJIRU50Qmd4cFdJS1ZlNUIzdkdRSkVONlJNTVYzcjRlekJsNjhzcXVkZWpIUjN6bF9FUTNZbG1Rdl9CQkNYaTdUUQ?oc=5",
+      "date": "2026-12-21T10:36:58+09:00",
+      "source": "스페셜타임스",
       "sector": "광고·마케팅",
       "topic": "소비자 행동",
       "curated": true
@@ -1910,15 +2009,6 @@
       "curated": true
     },
     {
-      "title": "에비퀴티·시스템1, 같은 광고비 다른 성과… 차이를 만드는 크리에이티브",
-      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=29962",
-      "date": "2026-12-11T00:00:00+09:00",
-      "source": "매드타임스",
-      "sector": "광고·마케팅",
-      "topic": "광고 시장",
-      "curated": true
-    },
-    {
       "title": "[데이터로 본 트로트 경제학 ②] 5060 시니어 팬덤은 어떻게 음원·광고 시장의 ‘큰손’이 됐나",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55WWRleWFER0hNOE1JbTlVREk0SjJUU1I1WDJqQkRMbjl4eGE3V1c3UjM0OUJDaFJSMlMwdmJlNERBWnRrUE50NUppSlNIdlZTaC01OUYzTExnTzNzMjlUckFfUWFHZjdTbGtlOA?oc=5",
       "date": "2026-12-12T08:40:34+09:00",
@@ -1934,6 +2024,213 @@
       "source": "지디넷코리아",
       "sector": "광고·마케팅",
       "topic": "광고 시장",
+      "curated": true
+    },
+    {
+      "title": "네이버 AI 에이전트 ‘버드’가 플레이스 사업주 비서 역할도 톡톡…쿠폰 발급부터 리뷰 답글 제안까지",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00NlFHRjVQU2xETUFtemxZMXhpUVJpTUZLN0o1cXhPZzE1bXd0SzJlemh5NGNDTVMzZ0hQRm1NMDd2T1VxMHVfV0hqalNUbDNvelpyV1JqZ0ZSSEZyakhWaXFtWWlpRGxVYTBaLUp2aDVLUQ?oc=5",
+      "date": "2026-12-31T09:05:30+09:00",
+      "source": "Navercorp",
+      "sector": "AI",
+      "topic": "에이전트",
+      "curated": true
+    },
+    {
+      "title": "KT, 토큰팩토리 출시 두 달 만에 AI 모델 2종 제공 중단",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zQXlOd19MMXc4N0JiQkV4Z0FQb0lKZkRFc1N6SzlibGlrQjBoSlpYeC02SVVBbjJQTVFOT3JOT0ZEb3BVeXZ1N3NVaHp5UldmMXZnRVgzUzdDNTkyWFd5dmllU1JwOFE5?oc=5",
+      "date": "2027-01-01T06:00:00+09:00",
+      "source": "www.ebn.co.kr",
+      "sector": "AI",
+      "topic": "도구·서비스",
+      "curated": true
+    },
+    {
+      "title": "\"제작기간 75% 단축\"…에피소드컴퍼니, AI 영상 제작 플랫폼 공개",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qelRZSElRVzBBc3hNMXBodk9RemhBbTd3ZHc3a2VWYWJDTEwyYllFUl80anc1a0VvY2dYVUtlS3pBa2N6cE5fLW91MlRFU3R1eHZtcW9FVi1hSnJYMGRDbGQ5eDh4ZW920gFuQVVfeXFMTmZiS0ZLVENxNjAwMlB1SURSdzU1QjNWZjg0a3lYN0JFSzBhNTlLNG1QdjExOVdpZDRZSHhKanlBbWMwOUlWRVI2S1ZRRWh6QVQ4OHliSFh5N3JfbkRncFlZcW1ZWk1Ec29PSXoyX0E?oc=5",
+      "date": "2026-12-31T14:25:16+09:00",
+      "source": "머니투데이",
+      "sector": "AI",
+      "topic": "콘텐츠 제작",
+      "curated": true
+    },
+    {
+      "title": "SBS, 생성형 AI로 인한 오보 막는다…스틸컷 AI 탐지 솔루션 도입",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NU09HVTR6d0dlZUpVWktOUmxyTEFwM0ZaUVljNXVrSnBHWFk4VjNYWm1XNjZmdlZKUkFIbm1YTHJZRWUyZHVKNEhGVXVwTkhDLUdCTld2MVlvQzlLbU9YU2E4VWZMdGEx?oc=5",
+      "date": "2026-12-31T09:19:40+09:00",
+      "source": "테크월드",
+      "sector": "AI",
+      "topic": "도입·활용",
+      "curated": true
+    },
+    {
+      "title": "[송년뉴스⑯] 생성형 AI, 영상 시안·편집에 적용 ··· 소재 검수까지 제작 공정 포함",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRFVpNWF3Tm90NnV6d1R1YXRpMEdQSVZyZWdCQmJDQU9qbFVTSm8zQWZfeUVXRUhVU2xMWm5PVEtTVnpTRDZvQ0d1el9BSzJfb1RqSjdEZUZOVFJZbHpDX0xTY29QU2FSWW1aUw?oc=5",
+      "date": "2026-12-31T11:00:00+09:00",
+      "source": "데이터넷",
+      "sector": "AI",
+      "topic": "콘텐츠 제작",
+      "curated": true
+    },
+    {
+      "title": "오유경 식약처장 \"AI 모니터링 센터 구축해 부당광고 감시\"",
+      "url": "https://www.yna.co.kr/view/AKR20261231057200017",
+      "date": "2027-01-01T00:00:12+09:00",
+      "source": "연합뉴스",
+      "sector": "AI",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표",
+      "url": "https://www.etnews.com/20261231000024",
+      "date": "2026-12-31T09:49:22+09:00",
+      "source": "전자신문",
+      "sector": "AI",
+      "topic": "도입·활용",
+      "curated": true
+    },
+    {
+      "title": "KT '이음큐브', KTX 승차권 예매·결제까지…생활형 AI 서비스 확대",
+      "url": "https://www.hankyung.com/article/202612313802i",
+      "date": "2026-12-31T15:46:34+09:00",
+      "source": "한국경제",
+      "sector": "AI",
+      "topic": "도구·서비스",
+      "curated": true
+    },
+    {
+      "title": "요기요, AI 에이전트 '피클' 협력…대화형 주문·결제 연동 추진",
+      "url": "https://www.yna.co.kr/view/AKR20261231081800030",
+      "date": "2026-12-31T12:08:11+09:00",
+      "source": "연합뉴스",
+      "sector": "AI",
+      "topic": "에이전트",
+      "curated": true
+    },
+    {
+      "title": "텐센트 클라우드 AI 게이트웨이, 한 진입점에서 AI 호출을 통합 관리하는 새 버전 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261231181013",
+      "date": "2026-12-31T18:10:13+09:00",
+      "source": "지디넷코리아",
+      "sector": "AI",
+      "topic": "도구·서비스",
+      "curated": true
+    },
+    {
+      "title": "‘AI 에이전트’ 대세 입증…올해 깃허브 톱10 싹쓸이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdHlmWVdad3diUk5tQ09JRkxZY2daVF9NdUFmTnZQeTNfY0p4N0NpYkk0ckJjdGFhYWlKZnE5QnpBM3BCRzltMG92NmhZVlNiNWVzaUNKY3VaZTFqVUJzMWtLalYxTWtrbnpDZW5zS27SAXRBVV95cUxNMmZWVVgxbnRPNE1yVlZmczB0TTI2UlJ6clR0TVRPQzVlS05nVmFqempHQlhjWkp3Q0JpeE1FYlFxR01QQzRVZnBhbFJHazF6dXVMZlhkZ2diMk1URktoSWNpS0IxN0dQMWVjOHNQNU8xakpfcw?oc=5",
+      "date": "2026-12-31T16:13:26+09:00",
+      "source": "IT조선",
+      "sector": "AI",
+      "topic": "에이전트",
+      "curated": true
+    },
+    {
+      "title": "\"세차장 가는데 차 두고 가라니\"…황당한 답변에 '헛웃음' [AI비서 실력고사⑥]",
+      "url": "https://www.hankyung.com/article/202612313294g",
+      "date": "2026-12-31T20:00:01+09:00",
+      "source": "한국경제",
+      "sector": "AI",
+      "topic": "에이전트",
+      "curated": true
+    },
+    {
+      "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열",
+      "url": "https://zdnet.co.kr/view/?no=20261231141357",
+      "date": "2026-12-31T14:31:53+09:00",
+      "source": "지디넷코리아",
+      "sector": "AI",
+      "topic": "모델·연구",
+      "curated": true
+    },
+    {
+      "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+      "url": "https://www.etnews.com/20261230000414",
+      "date": "2026-12-31T11:00:00+09:00",
+      "source": "전자신문",
+      "sector": "AI",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "'AI 국가유산 해설사'와 함께 만나는 경복궁…해설 시범 운영",
+      "url": "https://www.yna.co.kr/view/AKR20261231098700005",
+      "date": "2026-12-31T14:18:55+09:00",
+      "source": "연합뉴스",
+      "sector": "AI",
+      "topic": "도입·활용",
+      "curated": true
+    },
+    {
+      "title": "가입도 안 했는데 내 말이 저장?…AI 비서 '피클', 개인정보 보호 대응책은?",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3NmJmY3J0NHBObUhRTWNHTlN0V3hUcHZRUEFSY2lFMTZNbFVRTE9jY3NBOVRHSWVvaEluYTBOTVIyMEJkMjZ3eHNjRHBZa0dUWm9QNHFuWnlrQQ?oc=5",
+      "date": "2026-12-31T11:09:50+09:00",
+      "source": "파이낸셜뉴스",
+      "sector": "AI",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "초·중·고등학교를 위한 생성형 AI 안전하고 올바르게 활용해요! - 전체 | 카드/한컷 | 멀티미디어",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGZtRHJwSU1RaEFHLXc3MVg1Q2RJRFJLRm1ia0dGMW40dVR5UE5FSWtRWklIbnFMeUVFSlBmeVUtaDZHc09idGIwV1Nid1hpdWwwNldMM1Jacl9NZ1JSOGtkb2JhTU1KMmRvRkM0LWM1ZVhhcUNCMnJNWEg2eFdocXdfU1I1SGhTOEVr?oc=5",
+      "date": "2026-12-31T11:42:36+09:00",
+      "source": "대한민국 정책브리핑",
+      "sector": "AI",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WemtjLVRrUU93NWhJdEdIYmNtUzI1b2xzbVFjS1NCTHFtNXhaYUotZVBacHJnOGFualdYdmVUZlFRMmkxc21NR19FVGFFLTBwWENSYWpjdUtwZlhFWE1NNC01VkZDMFFzX0E?oc=5",
+      "date": "2026-12-30T18:37:07+09:00",
+      "source": "AI타임스",
+      "sector": "AI",
+      "topic": "모델·연구",
+      "curated": true
+    },
+    {
+      "title": "민관 9조원 이상 투입 세계 최상위AI 개발…내년 합작기업 출범",
+      "url": "https://www.yna.co.kr/view/AKR20261230120400017",
+      "date": "2026-12-30T16:00:01+09:00",
+      "source": "연합뉴스",
+      "sector": "AI",
+      "topic": "정책·규제",
+      "curated": true
+    },
+    {
+      "title": "X 광고, 클로드와 챗GPT로 집행…AI가 쓰는 기능 23개서 101개로",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtU3BtRVQtRmx0SjF2cEtLakFQTUoyQjdXZ193YURXOHo1TGotbmdmaXpaMGs2X2RnenZkN0t0NzRnckFfeXV4bkNPN0F2U3hKdEdWaw?oc=5",
+      "date": "2026-12-30T10:04:40+09:00",
+      "source": "AI 매터스",
+      "sector": "AI",
+      "topic": "도구·서비스",
+      "curated": true
+    },
+    {
+      "title": "[인터뷰] “AI 시대, 광고의 형식에는 더 이상 한계가 없습니다” 이한규 먼프 공동대표 이것 어떤 게 더 좋을까?",
+      "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30218",
+      "date": "2026-12-31T00:00:00+09:00",
+      "source": "매드타임스",
+      "sector": "AI",
+      "topic": "콘텐츠 제작",
+      "curated": true
+    },
+    {
+      "title": "금융도 'AI 비서' 시대 열린다…사람 대신 카드결제·계좌이체",
+      "url": "https://www.hankyung.com/article/2026123018271",
+      "date": "2026-12-30T17:30:07+09:00",
+      "source": "한국경제",
+      "sector": "AI",
+      "topic": "에이전트",
+      "curated": true
+    },
+    {
+      "title": "힉스필드, 아르투와 한국 독점 파트너십…AI 영상 콘텐츠 제작 지원",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBieXFOZ0t4RTFkdEF1VEpUWVJaZGs2NkFpcE80R3pFdXZUTDV2S2hBUUExUVFQMjBLdVF6SGtONkVZMTk1NXBOa2RCWS01NEJFS1RkM2dXUm9NV29yOE1DMUZ1eThQbDBp?oc=5",
+      "date": "2026-12-31T00:48:34+09:00",
+      "source": "IT타임스",
+      "sector": "AI",
+      "topic": "콘텐츠 제작",
       "curated": true
     },
     {
@@ -1956,9 +2253,9 @@
     },
     {
       "title": "'AI 직원'에 사번까지 준 동원",
-      "source": "한국경제",
-      "date": "2026-12-30T17:58:17+09:00",
       "url": "https://www.hankyung.com/article/2026123019071",
+      "date": "2026-12-30T17:58:17+09:00",
+      "source": "한국경제",
       "sector": "AI",
       "topic": "도입·활용",
       "curated": true
@@ -1983,18 +2280,18 @@
     },
     {
       "title": "구글 최신AI ‘제미나이4’ 해킹에 털렸다… FBI, 수사 착수",
-      "source": "동아일보",
-      "date": "2026-12-31T04:30:00+09:00",
       "url": "https://www.donga.com/news/Economy/article/all/20261231/135294785/2",
+      "date": "2026-12-31T04:30:00+09:00",
+      "source": "동아일보",
       "sector": "AI",
       "topic": "모델·보안",
       "curated": true
     },
     {
       "title": "블로그·카페 글도 경쟁력…네이버, AI 데이터 관리 강화",
-      "source": "디지털투데이",
-      "date": "2026-12-30T07:30:00+09:00",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wLWFNNjhSRHpvZjZjRlphQVBfNzYwOU92TDVrQ1JOOFYzWHhkX0lTanljOEFncTNIXzBNOWgtYWE5SllhQkItQkJONVoxQ1VkV0VHU0JtTE92b3pacnlNQ09pam8wSkJ3blpDeU9iZ1dUZXc?oc=5",
+      "date": "2026-12-30T07:30:00+09:00",
+      "source": "디지털투데이",
       "sector": "AI",
       "topic": "정책·규제",
       "curated": true
@@ -2028,9 +2325,9 @@
     },
     {
       "title": "네이버로직스, 딜리버스 인수…AI로 경로 짜고 도착시간 예측",
-      "source": "연합뉴스",
-      "date": "2026-12-30T09:00:01+09:00",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GWXA3VDI4UGpuUHo3TjJMZzlWUmJuLTZqNUR3TmM0cnA5LWQ1bndUdmRSZ0tBSmJ2SHNhS3VfaDlKcVowUXBiM2dVczluWlRxNVNLVmYzUC1BQlnSAWBBVV95cUxPcHJubkk4RFF4NFZrYV9EeDJQcmdiU3dCeE1fdXplODFiU1MxcEwxR0VHek1aUThoY1A3cGYwQ0JydXEyZHozMzlBdHVZa0JDSGhPSXJIeWpHR1FUQ0I3NHg?oc=5",
+      "date": "2026-12-30T09:00:01+09:00",
+      "source": "연합뉴스",
       "sector": "AI",
       "topic": "도입·활용",
       "curated": true
@@ -2082,9 +2379,9 @@
     },
     {
       "title": "[제조 AX, 산업을 깨우다]<하>삼성정밀, 불량 찾아내는 AI에서 불량 예방하는 AI로",
-      "source": "전자신문",
-      "date": "2026-12-30T14:00:00+09:00",
       "url": "https://www.etnews.com/20261230000146",
+      "date": "2026-12-30T14:00:00+09:00",
+      "source": "전자신문",
       "sector": "AI",
       "topic": "도입·활용",
       "curated": true
@@ -2316,9 +2613,9 @@
     },
     {
       "title": "쏟아지는 ‘AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열",
-      "source": "동아일보",
-      "date": "2026-12-26T01:40:00+09:00",
       "url": "https://www.donga.com/news/Economy/article/all/20261225/135267573/2",
+      "date": "2026-12-26T01:40:00+09:00",
+      "source": "동아일보",
       "sector": "AI",
       "topic": "에이전트",
       "curated": true
